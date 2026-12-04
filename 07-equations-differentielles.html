@@ -1022,12 +1022,102 @@ A = \begin{pmatrix}
 </ol></li>
 </ol>
 </div>
+<details>
+<summary>Correction</summary>
+<div>
+<ol type="1">
+<li><p>Il s’agit d’une <em>équation différentielle linéaire homogène d’ordre <span class="math inline">\(1\)</span> à coefficients constants</em>. Les solutions sont <span class="math inline">\(\left\{t\mapsto Ae^{-at},\
+A\in\mathbb{R}\right\}\)</span>.</p></li>
+<li><p>On utilise méthode de la <em>variation de la constante</em>. On obtient<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> comme ensemble de solutions <span class="math display">\[
+t\mapsto
+e^{-at}\left(A + \int_0^te^{as}h(s)ds\right),\ A\in\mathbb{R}.
+\]</span></p></li>
+<li><ol type="a">
+<li><p>Si <span class="math inline">\(a\geqslant 0\)</span>, les solutions ne sont pas toutes bornées ; il suffit par exemple de prendre <span class="math inline">\(a=0\)</span> et de considérer la fonction <span class="math inline">\(h\)</span> constante égale à <span class="math inline">\(1\)</span>.</p></li>
+<li><p>La question précédente montre qu’une condition nécessaire est <span class="math inline">\(a&lt;0\)</span>. Montrons que cette condition est aussi suffisante. Supposons donc <span class="math inline">\(a&lt;0\)</span> et considérons une fonction <span class="math inline">\(h\)</span> bornée. Il existe donc une constante <span class="math inline">\(M\geqslant 0\)</span> telle que</p>
+<p><span class="math display">\[
+\forall t\in\mathbb{R},\ |h(t)|\leqslant M.
+\]</span></p>
+<p>On a donc, pour tout <span class="math inline">\(t\geqslant 0\)</span> et <span class="math inline">\(A\in\mathbb{R}\)</span></p>
+<p><span class="math display">\[
+\begin{aligned}
+      \left\lvert e^{-at}\left(A + \int_0^te^{as}h(s)ds\right)\right\rvert&amp;\leqslant e^{-at}\left(\lvert A\lvert  + \int_0^t Me^{as}ds\right)\\
+      &amp;\leqslant e^{-at}\left(|A| + \frac{M}{a}(e^{at} - 1)\right)\\
+      &amp;\leqslant e^{-at}|A| + \frac{M}{a}(1-e^{-at}),\\
+      &amp;\leqslant |A| + \frac{M}{a} \quad \text{car $e^{-at}\geqslant 1$
+et $e^{-at}\geqslant 0$. }
+  \end{aligned}
+\]</span></p>
+<p>Les solutions sont donc toutes bornées si <span class="math inline">\(a&gt;0\)</span>.</p>
+<p>Une condition nécessaire et suffisante est donc <span class="math inline">\(a&lt;0\)</span>.</p></li>
+</ol></li>
+<li><ol type="a">
+<li><p>Puisque <span class="math inline">\(h\)</span> est bornée, il existe <span class="math inline">\(M\geqslant 0\)</span> tel que</p>
+<p><span class="math display">\[
+  \forall t\geqslant 0,\ |h(t)e^{at}|\leqslant Me^{at}
+\]</span></p>
+<p>Puisque <span class="math inline">\(a&lt;0\)</span>, la fonction <span class="math inline">\(t\mapsto e^{at}\)</span> est intégrable sur <span class="math inline">\([0,+\infty[\)</span>. Par <em>comparaison</em>, la fonction <span class="math inline">\(t\mapsto h(t)e^{at}\)</span> est également intégrable sur <span class="math inline">\([0,+\infty[\)</span>. Donc l’intégrale <span class="math inline">\(\int_0^{+\infty}h(t)e^{at}dt\)</span> converge absolument, donc converge.</p></li>
+<li><p>On procède par <em>analyse synthèse</em>. Soit <span class="math inline">\(y\)</span> une solution bornée sur <span class="math inline">\(\mathbb{R}_+\)</span>. La fonction <span class="math inline">\(y\)</span> est de la forme</p>
+<p><span class="math display">\[
+\forall t\in [0,+\infty[,\quad y(t) = e^{at}\left(A + \int_0^{t}e^{as}h(s)ds\right),\quad A\in\mathbb{R}
+\]</span></p>
+<p>Puisque <span class="math inline">\(e^{at}\to +\infty\)</span> quand <span class="math inline">\(t\to +\infty\)</span> et</p>
+<p><span class="math display">\[
+A +\int_0^te^{as}h(s)ds\to A + \int_0^{+\infty}e^{as}h(s)ds \quad
+\text{(l'intégrale converge)},
+\]</span> il faut nécessairement que <span class="math display">\[A = -\int_{0}^{+\infty}e^{as}h(s)ds\]</span> sinon <span class="math inline">\(h(t)\to
+\pm \infty\)</span> quand <span class="math inline">\(t\to +\infty\)</span>.</p>
+<p>Montrons réciproquement que cette condition est suffisante. Pour cette valeur de <span class="math inline">\(A\)</span>, on a par Chasles (l’intégrale converge) :</p>
+<p><span class="math display">\[
+\forall t\geqslant 0,\ y(t) = -e^{-at}\int_t^{+\infty}e^{as}h(s)ds.
+\]</span></p>
+<p>Puisque <span class="math inline">\(h\)</span> est bornée, on a</p>
+<p><span class="math display">\[
+\forall t \geqslant 0,\ |y(t)|\leqslant e^{-at}\int_t^{+\infty}Me^{as}ds.
+\]</span></p>
+<p>Un calcul direct donne (puisque <span class="math inline">\(a&lt;0\)</span>)</p>
+<p><span class="math display">\[
+  \int_t^{+\infty}e^{as}ds = e^{at}-0 = e^{at}.
+\]</span></p>
+<p>Donc</p>
+<p><span class="math display">\[
+\forall t \geqslant 0,\ |y(t)| \leqslant M.
+\]</span></p>
+<p>Donc l’unique solution bornée est <span class="math inline">\(t\mapsto
+-e^{-at}\int_t^{+\infty}h(s)e^{as}ds\)</span>.</p></li>
+<li><p><em>Cette question est rare en TSI : elle demande de revenir à la définition d’une limite avec des <span class="math inline">\(\varepsilon\)</span></em>.</p></li>
+</ol>
+<p>Soit <span class="math inline">\(\varepsilon&gt;0\)</span>. On doit montrer<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> que pour <span class="math inline">\(t\)</span> assez grand, on a <span class="math inline">\(|y(t)|\leqslant \varepsilon\)</span> i.e.&nbsp;on doit montrer l’existence de <span class="math inline">\(T \geqslant 0\)</span> tel que</p>
+<p><span class="math display">\[
+\forall t \geqslant T,\ |y(t)| \leqslant
+\varepsilon.
+\]</span></p>
+<p>Puisque <span class="math inline">\(h\)</span> tend vers <span class="math inline">\(0\)</span> en <span class="math inline">\(+\infty\)</span>, il existe <span class="math inline">\(T \geqslant 0\)</span> tel que</p>
+<p><span class="math display">\[
+   \forall t \geqslant T,\ |h(t)|\leqslant \varepsilon.
+\]</span></p>
+<p>De même que dans la question 4.b (en remplaçant <span class="math inline">\(M\)</span> par <span class="math inline">\(\varepsilon\)</span>), on montre alors que</p>
+<p><span class="math display">\[
+\forall t \geqslant T,\ |y(t)|\leqslant \varepsilon
+\]</span></p>
+<p>Donc par définition, <span class="math inline">\(y(t) \to 0\)</span> quand <span class="math inline">\(t \to +\infty\)</span>.</p></li>
+</ol>
+</div>
+</details>
 <div id="exr-07-ordre3" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercice 7.16 (<span class="math inline">\(\star\)</span>)</strong></span> Résoudre sur <span class="math inline">\(\mathbb{R}\)</span> l’équation différentielle <span class="math inline">\(y^{(3)} = y\)</span>.</p>
 </div>
 
 
 </section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn1"><p>Noter l’utilisation de l’intégrale pour exprimer une primitive sur <span class="math inline">\(\mathbb{R}\)</span> de la fonction <span class="math inline">\(t\mapsto e^{at}h(t)\)</span>.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Par définition, la fonction <span class="math inline">\(y\)</span> tend vers <span class="math inline">\(0\)</span> en <span class="math inline">\(+\infty\)</span> si pour tout <span class="math inline">\(\varepsilon&gt;0\)</span>, il existe <span class="math inline">\(T \geqslant
+0\)</span> tel que <span class="math display">\[\forall t \geqslant T,\ |y(t)|\leqslant \varepsilon.\]</span><a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
 </section>
 
 </main> <!-- /main -->
