@@ -213,6 +213,12 @@ window.Quarto = {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./08-espaces-prehilbertiens-reels.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Espaces préhilbertiens réels</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./colles.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Programmes de colle</span></a>
   </div>
@@ -302,7 +308,7 @@ window.Quarto = {
 <section id="sec-05-rappels" class="level2" data-number="5.1">
 <h2 data-number="5.1" class="anchored" data-anchor-id="sec-05-rappels"><span class="header-section-number">5.1</span> Rappels d’algèbre linéaire</h2>
 <div id="def-matrice" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 5.1 (Matrice dans une base)</strong></span> Soit <span class="math inline">\(\mathcal{B}=(e_{1},\dots,e_{n})\)</span> une base de <span class="math inline">\(E\)</span> et <span class="math inline">\(f \in
+<p><span class="theorem-title"><strong>Définition 5.1</strong></span> Soit <span class="math inline">\(\mathcal{B}=(e_{1},\dots,e_{n})\)</span> une base de <span class="math inline">\(E\)</span> et <span class="math inline">\(f \in
 \mathcal{L}(E)\)</span>. La <strong>matrice de <span class="math inline">\(f\)</span> dans la base <span class="math inline">\(\mathcal{B}\)</span></strong> est la matrice dont les colonnes sont constituées de <em>coordonnées</em> des images <span class="math inline">\(f(e_{1}),\dots,f(e_{n})\)</span> dans la base <span class="math inline">\(\mathcal{B}\)</span>.</p>
 <p><span class="math display">\[
 \mathcal{M}_{\mathcal{B}}(f) = \begin{array}{cccc}
@@ -315,7 +321,7 @@ window.Quarto = {
 \]</span></p>
 </div>
 <div id="def-matrice-passage" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 5.2 (Matrice de passage)</strong></span> Soit <span class="math inline">\(\mathcal{B}=(e_1,\dots,e_n)\)</span> et <span class="math inline">\(\mathcal{B}'=(\varepsilon_1,\dots,\varepsilon_n)\)</span> deux bases de <span class="math inline">\(E\)</span>. La <strong>matrice de passage</strong> de <span class="math inline">\(\mathcal{B}\)</span> à <span class="math inline">\(\mathcal{B}'\)</span> est la matrice <span class="math inline">\(P_{\mathcal{B}\to \mathcal{B}'}\)</span> dont les colonnes sont constituées des coordonnées des <em>nouveaux</em> vecteurs <span class="math inline">\((\varepsilon_1',\dots,\varepsilon_n')\)</span> dans l’<em>ancienne</em> base <span class="math inline">\((e_1,\dots,e_n)\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 5.2</strong></span> Soit <span class="math inline">\(\mathcal{B}=(e_1,\dots,e_n)\)</span> et <span class="math inline">\(\mathcal{B}'=(\varepsilon_1,\dots,\varepsilon_n)\)</span> deux bases de <span class="math inline">\(E\)</span>. La <strong>matrice de passage</strong> de <span class="math inline">\(\mathcal{B}\)</span> à <span class="math inline">\(\mathcal{B}'\)</span> est la matrice <span class="math inline">\(P_{\mathcal{B}\to \mathcal{B}'}\)</span> dont les colonnes sont constituées des coordonnées des <em>nouveaux</em> vecteurs <span class="math inline">\((\varepsilon_1',\dots,\varepsilon_n')\)</span> dans l’<em>ancienne</em> base <span class="math inline">\((e_1,\dots,e_n)\)</span>.</p>
 <p><span class="math display">\[
     P_{\mathcal{B}\to \mathcal{B}'} =
 \begin{array}{cccc}
@@ -363,7 +369,7 @@ Astuce&nbsp;5.2
 </div>
 <p>La relation apparaissant entre les matrices <span class="math inline">\(\mathcal{M}_{\mathcal{B}}(f)\)</span> et <span class="math inline">\(\mathcal{M}_{\mathcal{B}'}(f)\)</span> motive la définition suivante :</p>
 <div id="def-matrice-semblable" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 5.3 (Matrices semblables)</strong></span> Deux matrices <span class="math inline">\(A,B \in \mathcal{M}_{n}(\mathbb{K})\)</span> sont dites <strong>semblables</strong> s’il existe une matrice inversible <span class="math inline">\(P \in \operatorname{GL}_{n}(\mathbb{K})\)</span> telle que</p>
+<p><span class="theorem-title"><strong>Définition 5.3</strong></span> Deux matrices <span class="math inline">\(A,B \in \mathcal{M}_{n}(\mathbb{K})\)</span> sont dites <strong>semblables</strong> s’il existe une matrice inversible <span class="math inline">\(P \in \operatorname{GL}_{n}(\mathbb{K})\)</span> telle que</p>
 <p><span class="math display">\[
     B =P^{-1}AP.
 \]</span></p>
@@ -391,7 +397,7 @@ Note&nbsp;5.1
 </div>
 <p>Etant donnée une matrice <span class="math inline">\(A \in \mathcal{M}_{n}(\mathbb{K})\)</span>, on peut réciproquement se poser la question suivante : existe-t-il un endomorphisme <em>naturel</em> dont la matrice serait <span class="math inline">\(A\)</span> ? La réponse est positive, et d’usage constant :</p>
 <div id="def-endomorphisme-canoniquement-associe" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 5.4 (Endomorphisme canoniquement associé à <span class="math inline">\(A\)</span>)</strong></span> Soit <span class="math inline">\(A \in \mathcal{M}_{n}(\mathbb{K})\)</span>. L’endomorphisme <strong>canoniquement associé à <span class="math inline">\(A\)</span></strong> est l’endomorphisme</p>
+<p><span class="theorem-title"><strong>Définition 5.4</strong></span> Soit <span class="math inline">\(A \in \mathcal{M}_{n}(\mathbb{K})\)</span>. L’endomorphisme <strong>canoniquement associé à <span class="math inline">\(A\)</span></strong> est l’endomorphisme</p>
 <p><span class="math display">\[
 \begin{array}{cccc}
 f_A : &amp;\mathcal{M}_{n,1}(\mathbb{K})&amp;\to&amp;\mathcal{M}_{n,1}(\mathbb{K})\\
@@ -421,7 +427,7 @@ Note&nbsp;5.2
 <section id="valeurs-propres-vecteurs-propres-sous-espaces-propres" class="level3" data-number="5.2.1">
 <h3 data-number="5.2.1" class="anchored" data-anchor-id="valeurs-propres-vecteurs-propres-sous-espaces-propres"><span class="header-section-number">5.2.1</span> Valeurs propres, vecteurs propres, sous espaces propres</h3>
 <div id="def-valeur-propre" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 5.5 (Valeurs propres)</strong></span> Soit <span class="math inline">\(f \in \mathcal{L}(E)\)</span> et <span class="math inline">\(\lambda \in \mathbb{K}\)</span>. On dit que <span class="math inline">\(\lambda\)</span> est une <strong>valeur propre</strong> de <span class="math inline">\(f\)</span> s’il existe un vecteur <em>non nul</em> v de <span class="math inline">\(E\)</span> tel que <span class="math inline">\(f(v) = \lambda v\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 5.5</strong></span> Soit <span class="math inline">\(f \in \mathcal{L}(E)\)</span> et <span class="math inline">\(\lambda \in \mathbb{K}\)</span>. On dit que <span class="math inline">\(\lambda\)</span> est une <strong>valeur propre</strong> de <span class="math inline">\(f\)</span> s’il existe un vecteur <em>non nul</em> v de <span class="math inline">\(E\)</span> tel que <span class="math inline">\(f(v) = \lambda v\)</span>.</p>
 </div>
 <div id="nte-non-null" class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -437,17 +443,17 @@ Note&nbsp;5.3
 </div>
 </div>
 <div id="def-vecteur-propre" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 5.6 (Vecteurs propres)</strong></span> Soit <span class="math inline">\(f \in \mathcal{L}(E)\)</span>. On dit que <span class="math inline">\(v\)</span> est un <strong>vecteur propre</strong> de <span class="math inline">\(f\)</span> <em>associé</em> à la valeur propre <span class="math inline">\(\lambda \in \mathbb{K}\)</span> si</p>
+<p><span class="theorem-title"><strong>Définition 5.6</strong></span> Soit <span class="math inline">\(f \in \mathcal{L}(E)\)</span>. On dit que <span class="math inline">\(v\)</span> est un <strong>vecteur propre</strong> de <span class="math inline">\(f\)</span> <em>associé</em> à la valeur propre <span class="math inline">\(\lambda \in \mathbb{K}\)</span> si</p>
 <ol type="1">
 <li><p><span class="math inline">\(v \neq 0_{E}\)</span>,</p></li>
 <li><p><span class="math inline">\(f(v) = \lambda v\)</span>.</p></li>
 </ol>
 </div>
 <div id="def-spectre" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 5.7 (Spectre)</strong></span> Le <strong>spectre</strong> d’un endomorphisme <span class="math inline">\(f \in \mathcal{L}(E)\)</span> est l’ensemble de ses valeurs propres. On ne note <span class="math inline">\(\operatorname{Sp}f\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 5.7</strong></span> Le <strong>spectre</strong> d’un endomorphisme <span class="math inline">\(f \in \mathcal{L}(E)\)</span> est l’ensemble de ses valeurs propres. On ne note <span class="math inline">\(\operatorname{Sp}f\)</span>.</p>
 </div>
 <div id="def-sous-espace-propre" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 5.8 (Sous espaces propres)</strong></span> Soit <span class="math inline">\(f \in \mathcal{L}(E)\)</span> et <span class="math inline">\(\lambda \in \operatorname{Sp}(f)\)</span>. Le <strong>sous espace propre</strong> associé à la valeur propre <span class="math inline">\(\lambda\)</span> est l’ensemble</p>
+<p><span class="theorem-title"><strong>Définition 5.8</strong></span> Soit <span class="math inline">\(f \in \mathcal{L}(E)\)</span> et <span class="math inline">\(\lambda \in \operatorname{Sp}(f)\)</span>. Le <strong>sous espace propre</strong> associé à la valeur propre <span class="math inline">\(\lambda\)</span> est l’ensemble</p>
 <p><span class="math display">\[
     E_{\lambda}(f) = \{v \in E,\ f(v) = \lambda v\} = \ker (f- \lambda
 \operatorname{Id}_E).
@@ -640,7 +646,7 @@ Note&nbsp;5.6
 <h3 data-number="5.2.2" class="anchored" data-anchor-id="polynôme-caractéristique"><span class="header-section-number">5.2.2</span> Polynôme caractéristique</h3>
 <p>Une question demeure ; comment trouver les valeurs propres d’un endomorphisme ? En dimension finie, une réponse est apportée par le <em>polynôme caractéristique</em>. Elle n’est pas miraculeuse car elle revient à chercher les racines d’un polynôme de degré <span class="math inline">\(\dim E\)</span> ; au dela du degré <span class="math inline">\(4\)</span> inclu, il n’existe malheureusement plus de formule par radicaux permettant de calculer systématiquement les racines d’un polynôme<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>.</p>
 <div id="def-polynome-caracteristique-matrice" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 5.9 (Polynôme caractéristique)</strong></span> Soit <span class="math inline">\(A \in \mathcal{M}_{n}(\mathbb{K})\)</span>. Le <strong>polynôme caractéristique</strong> de <span class="math inline">\(A\)</span> est le polynôme</p>
+<p><span class="theorem-title"><strong>Définition 5.9</strong></span> Soit <span class="math inline">\(A \in \mathcal{M}_{n}(\mathbb{K})\)</span>. Le <strong>polynôme caractéristique</strong> de <span class="math inline">\(A\)</span> est le polynôme</p>
 <p><span class="math display">\[
     P_{A}(X) = \det(X \operatorname{I}_{n}-A).
 \]</span></p>
@@ -712,7 +718,7 @@ Note&nbsp;5.7
 <p><span class="theorem-title"><strong>Proposition 5.8 (Invariance par similitude)</strong></span> Deux matrices semblables ont même polynôme caractéristique.</p>
 </div>
 <div id="def-polynome-caractéristique-endomorphisme" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 5.10 (Polynôme caractéristique d’un endomorphisme)</strong></span> Le <strong>polynôme caractéristique</strong> d’un <em>endomorphisme</em> <span class="math inline">\(f \in \mathcal{L}(E)\)</span> est le polynôme caractéristique de n’importe quelle matrice représentant <span class="math inline">\(f\)</span> dans une base <span class="math inline">\(\mathcal{B}\)</span> de <span class="math inline">\(E\)</span>. On le note <span class="math inline">\(P_{f}(X)\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 5.10</strong></span> Le <strong>polynôme caractéristique</strong> d’un <em>endomorphisme</em> <span class="math inline">\(f \in \mathcal{L}(E)\)</span> est le polynôme caractéristique de n’importe quelle matrice représentant <span class="math inline">\(f\)</span> dans une base <span class="math inline">\(\mathcal{B}\)</span> de <span class="math inline">\(E\)</span>. On le note <span class="math inline">\(P_{f}(X)\)</span>.</p>
 </div>
 <div id="prp-racine-endo" class="theorem proposition">
 <p><span class="theorem-title"><strong>Proposition 5.9</strong></span> Les valeurs propres d’un endomorphisme <span class="math inline">\(f \in \mathcal{L}(E)\)</span> sont exactement les racines de son polynôme caractéristique.</p>
@@ -739,7 +745,7 @@ M = \begin{pmatrix}
 <p>Les seules valeurs propres d’un projecteur sont donc <span class="math inline">\(1\)</span> et <span class="math inline">\(0\)</span>.</p>
 </div>
 <div id="def-multiplicite" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 5.11 (Multiplicite algebrique d’une valeur propre)</strong></span> Si <span class="math inline">\(\lambda\in \operatorname{Sp}f\)</span>, l’<strong>ordre de multiplicité</strong> de <span class="math inline">\(\lambda\)</span> est l’ordre de multiplicité de <span class="math inline">\(\lambda\)</span> en tant que racine de <span class="math inline">\(P_{f}(X)\)</span> i.e. le plus grand entier <span class="math inline">\(k\in\mathbb{N}^*\)</span> tel que <span class="math inline">\((X-\lambda)^k\)</span> divise <span class="math inline">\(P_{f}(X)\)</span>. On le note <span class="math inline">\(m(\lambda)\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 5.11</strong></span> Si <span class="math inline">\(\lambda\in \operatorname{Sp}f\)</span>, l’<strong>ordre de multiplicité</strong> de <span class="math inline">\(\lambda\)</span> est l’ordre de multiplicité de <span class="math inline">\(\lambda\)</span> en tant que racine de <span class="math inline">\(P_{f}(X)\)</span> i.e. le plus grand entier <span class="math inline">\(k\in\mathbb{N}^*\)</span> tel que <span class="math inline">\((X-\lambda)^k\)</span> divise <span class="math inline">\(P_{f}(X)\)</span>. On le note <span class="math inline">\(m(\lambda)\)</span>.</p>
 </div>
 <div id="exm-multiplicite-projecteur" class="theorem example">
 <p><span class="theorem-title"><strong>Exemple 5.9</strong></span> Si <span class="math inline">\(p\)</span> est le projecteur sur <span class="math inline">\(F\)</span> parallèlement à <span class="math inline">\(G\)</span>, alors <span class="math inline">\(0\)</span> est valeur propre d’ordre <span class="math inline">\(\dim G\)</span>, et <span class="math inline">\(1\)</span> est valeur propre d’ordre <span class="math inline">\(\dim F\)</span>.</p>
@@ -853,7 +859,7 @@ Astuce&nbsp;5.4
 <section id="le-cas-des-endomorphismes" class="level3" data-number="5.3.1">
 <h3 data-number="5.3.1" class="anchored" data-anchor-id="le-cas-des-endomorphismes"><span class="header-section-number">5.3.1</span> Le cas des endomorphismes</h3>
 <div id="def-endomorphisme-diag" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 5.12 (Endomorphisme diagonalisable)</strong></span> Un endomorphisme <span class="math inline">\(f \in \mathcal{L}(E)\)</span> est <strong>diagonalisable</strong> s’il existe une base <span class="math inline">\(\mathcal{B}\)</span> de <span class="math inline">\(E\)</span> dans laquelle la matrice de <span class="math inline">\(f\)</span> est diagonale. Une telle base s’appelle alors une <strong>base de diagonalisation</strong> de <span class="math inline">\(f\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 5.12</strong></span> Un endomorphisme <span class="math inline">\(f \in \mathcal{L}(E)\)</span> est <strong>diagonalisable</strong> s’il existe une base <span class="math inline">\(\mathcal{B}\)</span> de <span class="math inline">\(E\)</span> dans laquelle la matrice de <span class="math inline">\(f\)</span> est diagonale. Une telle base s’appelle alors une <strong>base de diagonalisation</strong> de <span class="math inline">\(f\)</span>.</p>
 </div>
 <div id="nte-endo-diag" class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -930,7 +936,7 @@ Note&nbsp;5.9
 <h3 data-number="5.3.2" class="anchored" data-anchor-id="le-cas-des-matrices-1"><span class="header-section-number">5.3.2</span> Le cas des matrices</h3>
 <p>On commence par donner la définition d’une matrice diagonalisable sans faire référence à l’endomorphisme canoniquement associé. On effectue ensuite le lien entre matrices et endomorphismes (via la formule de changement de base.)</p>
 <div id="def-matrice-diag" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 5.13 (Matrice diagonalisable)</strong></span> Une matrice <span class="math inline">\(A \in \mathcal{M}_{n}(\mathbb{K})\)</span> est <strong>diagonalisable</strong> si <span class="math inline">\(A\)</span> est semblable à une matrice diagonale.</p>
+<p><span class="theorem-title"><strong>Définition 5.13</strong></span> Une matrice <span class="math inline">\(A \in \mathcal{M}_{n}(\mathbb{K})\)</span> est <strong>diagonalisable</strong> si <span class="math inline">\(A\)</span> est semblable à une matrice diagonale.</p>
 </div>
 <div id="exm-matrice-diag" class="theorem example">
 <p><span class="theorem-title"><strong>Exemple 5.16</strong></span> Une matrice diagonale est diagonalisable ; elle est semblable à elle-même !</p>
@@ -1056,7 +1062,7 @@ Avertissement&nbsp;5.1
 <section id="endomorphismes-trigonalisables" class="level3" data-number="5.4.1">
 <h3 data-number="5.4.1" class="anchored" data-anchor-id="endomorphismes-trigonalisables"><span class="header-section-number">5.4.1</span> Endomorphismes trigonalisables</h3>
 <div id="def-endo-trig" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 5.14 (Endomorphismes trigonalisables)</strong></span> Un endomorphisme <span class="math inline">\(f \in \mathcal{L}(E)\)</span> est dit <strong>trigonalisable</strong> s’il existe une base <span class="math inline">\(\mathcal{B}\)</span> de <span class="math inline">\(E\)</span> dans laquelle la matrice de <span class="math inline">\(f\)</span> est triangulaire (supérieure). Une telle base s’appelle une <strong>base de trigonalisation</strong> de <span class="math inline">\(f\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 5.14</strong></span> Un endomorphisme <span class="math inline">\(f \in \mathcal{L}(E)\)</span> est dit <strong>trigonalisable</strong> s’il existe une base <span class="math inline">\(\mathcal{B}\)</span> de <span class="math inline">\(E\)</span> dans laquelle la matrice de <span class="math inline">\(f\)</span> est triangulaire (supérieure). Une telle base s’appelle une <strong>base de trigonalisation</strong> de <span class="math inline">\(f\)</span>.</p>
 </div>
 <div id="prp-base-trig" class="theorem proposition">
 <p><span class="theorem-title"><strong>Proposition 5.13</strong></span> Une base <span class="math inline">\(\mathcal{B}=(u_1,\dots,u_{n})\)</span> est une base de trigonalisation de <span class="math inline">\(f
@@ -1073,7 +1079,7 @@ Avertissement&nbsp;5.1
 <section id="matrices-trigonalisables" class="level3" data-number="5.4.2">
 <h3 data-number="5.4.2" class="anchored" data-anchor-id="matrices-trigonalisables"><span class="header-section-number">5.4.2</span> Matrices trigonalisables</h3>
 <div id="def-matrice-trig" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 5.15 (Matrices trigonalisables)</strong></span> Une matrice <span class="math inline">\(A \in \mathcal{M}_{n}(\mathbb{K})\)</span> est trigonalisable si elle est semblable à une matrice triangulaire.</p>
+<p><span class="theorem-title"><strong>Définition 5.15</strong></span> Une matrice <span class="math inline">\(A \in \mathcal{M}_{n}(\mathbb{K})\)</span> est <strong>trigonalisable</strong> si elle est semblable à une matrice triangulaire.</p>
 </div>
 <div id="prp-lien-matrice-endo-trig" class="theorem proposition">
 <p><span class="theorem-title"><strong>Proposition 5.14</strong></span> Soit <span class="math inline">\(f \in \mathcal{L}(E)\)</span> et <span class="math inline">\(\mathcal{B}\)</span> une base de <span class="math inline">\(E\)</span>. Alors <span class="math inline">\(f\)</span> est trigonalisable ssi <span class="math inline">\(\mathcal{M}_{\mathcal{B}}(f)\)</span> est trigonalisable.</p>
@@ -1116,7 +1122,7 @@ Astuce&nbsp;5.5
 <section id="polynômes-de-matrices" class="level3" data-number="5.5.1">
 <h3 data-number="5.5.1" class="anchored" data-anchor-id="polynômes-de-matrices"><span class="header-section-number">5.5.1</span> Polynômes de matrices</h3>
 <div id="def-polynome" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 5.16 (Polynômes de matrices)</strong></span> Pour tout polynôme <span class="math inline">\(P= \sum_{k=0}^{n}a_{k}X^{k}\in \mathbb{K}[X]\)</span>, et toute matrice <span class="math inline">\(A \in
+<p><span class="theorem-title"><strong>Définition 5.16</strong></span> Pour tout polynôme <span class="math inline">\(P= \sum_{k=0}^{n}a_{k}X^{k}\in \mathbb{K}[X]\)</span>, et toute matrice <span class="math inline">\(A \in
 \mathcal{M}_{n}(\mathbb{K})\)</span>, on pose</p>
 <p><span class="math display">\[
     P(A)= \sum_{k=0}^{n} a_{k}A^{k}
@@ -1131,7 +1137,7 @@ Astuce&nbsp;5.5
 </ol>
 </div>
 <div id="def-annulateur" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 5.17 (Polynôme annulateur)</strong></span> On dit que <span class="math inline">\(P \in \mathbb{K}[X]\)</span> est un <strong>polynome annulateur</strong> de <span class="math inline">\(A \in
+<p><span class="theorem-title"><strong>Définition 5.17</strong></span> On dit que <span class="math inline">\(P \in \mathbb{K}[X]\)</span> est un <strong>polynôme annulateur</strong> de <span class="math inline">\(A \in
 \mathcal{M}_{n}(\mathbb{K})\)</span> si <span class="math inline">\(P(A)=0_{\mathcal{M}_{n}(\mathbb{K})}\)</span>.</p>
 </div>
 <div id="prp-localisation-spectre" class="theorem proposition">
@@ -1221,12 +1227,12 @@ Note&nbsp;5.13: Cas d’une matrice diagonalisable
 \]</span></p>
 <p>alors :</p>
 <ol type="1">
-<li>si <span class="math inline">\((e)\)</span> possède deux racines distinctes <span class="math inline">\(\lambda_{1},\lambda_{2}\in \mathbb{C}\)</span>, on a <span class="math display">\[
+<li><p>si <span class="math inline">\((e)\)</span> possède deux racines distinctes <span class="math inline">\(\lambda_{1},\lambda_{2}\in \mathbb{C}\)</span>, on a <span class="math display">\[
 \mathcal{F} = \operatorname{Vect}(\lambda_{1}^{n},\lambda_{2}^{n}),
-\]</span></li>
-<li>si <span class="math inline">\((e)\)</span> possède une racine double <span class="math inline">\(\lambda \in \mathbb{C}\)</span>, on a <span class="math display">\[
+\]</span></p></li>
+<li><p>si <span class="math inline">\((e)\)</span> possède une racine double <span class="math inline">\(\lambda \in \mathbb{C}\)</span>, on a <span class="math display">\[
 \mathcal{F} = \operatorname{Vect}(\lambda^{n},n \lambda^{n}).
-\]</span></li>
+\]</span></p></li>
 </ol>
 </div>
 <div id="nte-ci" class="callout callout-style-default callout-note callout-titled">
@@ -1670,7 +1676,7 @@ A = \begin{pmatrix}
 </div>
 <div id="exr-05-similitude" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercice 5.29</strong></span> (Similitude). Soit <span class="math inline">\(A \in \mathcal{M}_{2}(\mathbb{R})\)</span>. On suppose que <span class="math inline">\(A\)</span> possède deux valeurs propres complexes conjuguées distinctes <span class="math inline">\(\lambda=a+ib\)</span> et <span class="math inline">\(\bar{\lambda}\)</span>, <span class="math inline">\(a,b \in \mathbb{R}\)</span>.</p>
-<p>En utilisant l’exercice <a href="#exr-05-vp-complexe" class="quarto-xref">Exercice&nbsp;<span>5.6</span></a>, montrer que <span class="math inline">\(A\)</span> est semblable à la matrice <span class="math inline">\(\begin{pmatrix}
+<p>En utilisant l’<a href="#exr-05-vp-complexe" class="quarto-xref">Exercice&nbsp;<span>5.6</span></a>, montrer que <span class="math inline">\(A\)</span> est semblable à la matrice <span class="math inline">\(\begin{pmatrix}
     a&amp;-b\\
     b&amp;a
 \end{pmatrix}\)</span>.</p>

@@ -36,7 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./colles.html" rel="next">
+<link href="./08-espaces-prehilbertiens-reels.html" rel="next">
 <link href="./06-series-entieres.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -213,6 +213,12 @@ window.Quarto = {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./08-espaces-prehilbertiens-reels.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Espaces préhilbertiens réels</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./colles.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Programmes de colle</span></a>
   </div>
@@ -272,7 +278,7 @@ window.Quarto = {
 <section id="sec-07-ordre1" class="level2" data-number="7.1">
 <h2 data-number="7.1" class="anchored" data-anchor-id="sec-07-ordre1"><span class="header-section-number">7.1</span> Équations différentielles linéaires d’ordre <span class="math inline">\(1\)</span></h2>
 <div id="def-edl1" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 7.1 (Équation différentielle linéaire d’ordre <span class="math inline">\(1\)</span>)</strong></span> On appelle <em>équation différentielle linéaire d’ordre <span class="math inline">\(1\)</span></em> une équation de la forme</p>
+<p><span class="theorem-title"><strong>Définition 7.1</strong></span> On appelle <strong>équation différentielle linéaire d’ordre <span class="math inline">\(1\)</span></strong> une équation de la forme</p>
 <p><span class="math display">\[\label{E1}
 \forall t \in I,\quad y'(t) + a(t)y(t) = b(t) \tag{E1}
 \]</span></p>
@@ -290,7 +296,7 @@ window.Quarto = {
 <p>représentent la même équation différentielle.</p>
 </div>
 <div id="def-solution-ordre-1" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 7.2 (Solution)</strong></span> Une <em>solution</em> de <span class="math inline">\(\eqref{E1}\)</span> est une fonction <span class="math inline">\(y:I \to \mathbb{K}\)</span> <em>dérivable</em>, telle que</p>
+<p><span class="theorem-title"><strong>Définition 7.2</strong></span> Une <strong>solution</strong> de <span class="math inline">\(\eqref{E1}\)</span> est une fonction <span class="math inline">\(y:I \to \mathbb{K}\)</span> <em>dérivable</em>, telle que</p>
 <p><span class="math display">\[
     \forall t \in I,\ y'(t) + a(t)y(t) = b(t).
 \]</span></p>
@@ -303,7 +309,7 @@ window.Quarto = {
 <p>montre que <span class="math inline">\(y'\)</span> est continue sur <span class="math inline">\(I\)</span>, donc <span class="math inline">\(y\)</span> est de classe <span class="math inline">\(C^{1}\)</span> sur <span class="math inline">\(I\)</span> par somme et produit. La même égalité montre alors que <span class="math inline">\(y'\)</span> est de classe <span class="math inline">\(C^{1}\)</span> sur <span class="math inline">\(I\)</span> i.e.&nbsp;que <span class="math inline">\(y\)</span> est de classe <span class="math inline">\(C^{2}\)</span> sur <span class="math inline">\(I\)</span>, etc.</p>
 </div>
 <div id="def-h1" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 7.3 (Équation homogène associée)</strong></span> L’<em>équation homogène</em> associée à l’équation <span class="math inline">\(\eqref{E1}\)</span> est l’équation différentielle</p>
+<p><span class="theorem-title"><strong>Définition 7.3</strong></span> L’<strong>équation homogène</strong> associée à l’équation <span class="math inline">\(\eqref{E1}\)</span> est l’équation différentielle</p>
 <p><span class="math display">\[\label{H1}
 \forall t \in I,\quad y'(t) + a(t)y(t) = 0. \tag{H1}
 \]</span></p>
@@ -460,7 +466,7 @@ Note&nbsp;7.1
 <p>admet une unique solution sur <span class="math inline">\(I\)</span>.</p>
 </div>
 <div id="def-courbe-integrale" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 7.4 (Courbe intégrale)</strong></span> Le graphe d’une solution de <span class="math inline">\(\eqref{E1}\)</span> s’appelle une <em>courbe intégrale</em> de <span class="math inline">\(\eqref{E1}\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 7.4</strong></span> Le graphe d’une solution de <span class="math inline">\(\eqref{E1}\)</span> s’appelle une <strong>courbe intégrale</strong> de <span class="math inline">\(\eqref{E1}\)</span>.</p>
 </div>
 <div id="nte-cauchy-lipschitz-1" class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -489,7 +495,7 @@ Figure&nbsp;7.2: Courbes intégrales de l’équation <span class="math inline">
 <section id="sec-07-systemes" class="level2" data-number="7.2">
 <h2 data-number="7.2" class="anchored" data-anchor-id="sec-07-systemes"><span class="header-section-number">7.2</span> Systèmes différentiels linéaires homogènes à coefficients constants</h2>
 <div id="def-systeme" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 7.5 (Système différentiel linéaire homogène à coefficients constants)</strong></span> Un <em>système différentiel linéaire homogène à coefficients constants</em> est un système du type</p>
+<p><span class="theorem-title"><strong>Définition 7.5</strong></span> Un <strong>système différentiel linéaire homogène à coefficients constants</strong> est un système du type</p>
 <p><span class="math display">\[\label{S}
 \forall t \in I,\quad
 \left\{\begin{array}{clc}
@@ -704,14 +710,14 @@ A = \begin{pmatrix}
 <section id="sec-07-ordre2" class="level2" data-number="7.3">
 <h2 data-number="7.3" class="anchored" data-anchor-id="sec-07-ordre2"><span class="header-section-number">7.3</span> Équations différentielles linéaires d’ordre <span class="math inline">\(2\)</span></h2>
 <div id="def-edl2" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 7.6 (Équation différentielle linéaire d’ordre <span class="math inline">\(2\)</span>)</strong></span> Une <strong>équation différentielle linéaire d’ordre <span class="math inline">\(2\)</span></strong> est une équation de la forme</p>
+<p><span class="theorem-title"><strong>Définition 7.6</strong></span> Une <strong>équation différentielle linéaire d’ordre <span class="math inline">\(2\)</span></strong> est une équation de la forme</p>
 <p><span class="math display">\[
 \forall t \in I,\quad y''(t) + a(t)y'(t) + b(t)y(t) = c(t) \tag{E2}
 \]</span></p>
 <p>où <span class="math inline">\(a\)</span>, <span class="math inline">\(b\)</span> et <span class="math inline">\(c\)</span> sont des fonctions de <span class="math inline">\(I\)</span> dans <span class="math inline">\(\mathbb{K}\)</span>.</p>
 </div>
 <div id="def-h2" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 7.7 (Équation homogène associée)</strong></span> L’<strong>équation homogène</strong> associée à (E2) est l’équation</p>
+<p><span class="theorem-title"><strong>Définition 7.7</strong></span> L’<strong>équation homogène</strong> associée à (E2) est l’équation</p>
 <p><span class="math display">\[
 \forall t \in I,\quad y''(t) + a(t)y'(t) + b(t)y(t) = 0. \tag{H2}
 \]</span></p>
@@ -1604,8 +1610,8 @@ A +\int_0^te^{as}h(s)ds\to A + \int_0^{+\infty}e^{as}h(s)ds \quad
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./colles.html" class="pagination-link" aria-label="Programmes de colle">
-        <span class="nav-page-text">Programmes de colle</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./08-espaces-prehilbertiens-reels.html" class="pagination-link" aria-label="Espaces préhilbertiens réels">
+        <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Espaces préhilbertiens réels</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

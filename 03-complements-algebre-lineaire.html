@@ -213,6 +213,12 @@ window.Quarto = {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./08-espaces-prehilbertiens-reels.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Espaces préhilbertiens réels</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./colles.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Programmes de colle</span></a>
   </div>
@@ -401,7 +407,7 @@ i\,j\in\{1,\dots,j\}\}\)</span> où <span class="math inline">\(E_{ij}\)</span> 
 <p><span class="proof-title"><em>Remarque 3.2</em>. </span>On montre toujours que <span class="math inline">\(F\)</span> est non vide en montrant que <span class="math inline">\(0_{E}\in F\)</span>.</p>
 </div>
 <div id="def-sous-espace-engendre" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 3.6 (Sous espace engendré par une partie)</strong></span> Soit <span class="math inline">\(\mathcal{G}\)</span> une partie non vide de <span class="math inline">\(E\)</span>. On note <span class="math inline">\(\mathrm{Vect}(\mathcal{G})\)</span> l’ensemble des combinaisons linéaires de <span class="math inline">\(\mathcal{G}\)</span>. Alors <span class="math inline">\(\mathrm{Vect}(\mathcal{G})\)</span> est un sous espace vectoriel de <span class="math inline">\(E\)</span>, dit <strong>engendré</strong> par <span class="math inline">\(\mathcal{G}\)</span>, et <span class="math inline">\(\mathcal{G}\)</span> est une famille génératrice de <span class="math inline">\(\mathrm{Vect}(\mathcal{G})\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 3.6</strong></span> Soit <span class="math inline">\(\mathcal{G}\)</span> une partie non vide de <span class="math inline">\(E\)</span>. On note <span class="math inline">\(\mathrm{Vect}(\mathcal{G})\)</span> l’ensemble des combinaisons linéaires de <span class="math inline">\(\mathcal{G}\)</span>. Alors <span class="math inline">\(\mathrm{Vect}(\mathcal{G})\)</span> est un sous espace vectoriel de <span class="math inline">\(E\)</span>, dit <strong>engendré</strong> par <span class="math inline">\(\mathcal{G}\)</span>, et <span class="math inline">\(\mathcal{G}\)</span> est une famille génératrice de <span class="math inline">\(\mathrm{Vect}(\mathcal{G})\)</span>.</p>
 </div>
 <div id="tip-sous-espace-engendre" class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -526,11 +532,11 @@ Note&nbsp;3.3
 </div>
 </div>
 <div id="def-base-adapte" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 3.11 (Base adaptée)</strong></span> Si <span class="math inline">\(E=\bigoplus_{i=1}^{n} F_{i}\)</span> et si <span class="math inline">\(\mathcal{B}_i\)</span> est une base de <span class="math inline">\(F_{i}\)</span> pour <span class="math inline">\(i=1,\dots,n\)</span>, alors la famille <span class="math inline">\(\mathcal{B}=(\mathcal{B}_{1},\dots,\mathcal{B}_{n})\)</span> obtenue en mettant bout à bout les bases <span class="math inline">\(\mathcal{B}_{1},\dots,\mathcal{B}_{n}\)</span> est une base de <span class="math inline">\(E\)</span>, dite <strong>adaptée</strong> à la somme directe <span class="math inline">\(E=\bigoplus_{i=1}^{n}F_{i}\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 3.11</strong></span> Si <span class="math inline">\(E=\bigoplus_{i=1}^{n} F_{i}\)</span> et si <span class="math inline">\(\mathcal{B}_i\)</span> est une base de <span class="math inline">\(F_{i}\)</span> pour <span class="math inline">\(i=1,\dots,n\)</span>, alors la famille <span class="math inline">\(\mathcal{B}=(\mathcal{B}_{1},\dots,\mathcal{B}_{n})\)</span> obtenue en mettant bout à bout les bases <span class="math inline">\(\mathcal{B}_{1},\dots,\mathcal{B}_{n}\)</span> est une base de <span class="math inline">\(E\)</span>, dite <strong>adaptée</strong> à la somme directe <span class="math inline">\(E=\bigoplus_{i=1}^{n}F_{i}\)</span>.</p>
 </div>
 <p>La notion de base adaptée mêne à l’écriture des matrices d’applications linéaires par <em>blocs</em>, ce que nous expliquons maintenant.</p>
 <div id="def-matrice-par-bloc" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 3.12 (Matrices par blocs)</strong></span> Une matrice est dite écrite par <strong>blocs</strong> si elle est divisée en <em>sous matrices</em> (les blocs) figurés à l’aide de lignes horizontales et/ou verticales.</p>
+<p><span class="theorem-title"><strong>Définition 3.12</strong></span> Une matrice est dite écrite par <strong>blocs</strong> si elle est divisée en <em>sous matrices</em> (les blocs) figurés à l’aide de lignes horizontales et/ou verticales.</p>
 </div>
 <div id="exm-blocs" class="theorem example">
 <p><span class="theorem-title"><strong>Exemple 3.8</strong></span> La matrice</p>
@@ -601,7 +607,7 @@ Figure&nbsp;3.1
 <section id="sous-espaces-stables-par-un-endomorphisme" class="level3" data-number="3.2.4">
 <h3 data-number="3.2.4" class="anchored" data-anchor-id="sous-espaces-stables-par-un-endomorphisme"><span class="header-section-number">3.2.4</span> Sous espaces stables par un endomorphisme</h3>
 <div id="def-sous-espace-stable" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 3.13 (Sous espace stable par un endomorphisme)</strong></span> Soit <span class="math inline">\(f \in \mathcal{L}(E)\)</span> et <span class="math inline">\(F\)</span> un sous espace vectoriel de <span class="math inline">\(E\)</span>. On dit que <span class="math inline">\(F\)</span> est <strong>stable</strong> par <span class="math inline">\(f\)</span> si</p>
+<p><span class="theorem-title"><strong>Définition 3.13</strong></span> Soit <span class="math inline">\(f \in \mathcal{L}(E)\)</span> et <span class="math inline">\(F\)</span> un sous espace vectoriel de <span class="math inline">\(E\)</span>. On dit que <span class="math inline">\(F\)</span> est <strong>stable</strong> par <span class="math inline">\(f\)</span> si</p>
 <p><span class="math display">\[
     \forall v \in F, f(v) \in F.
 \]</span></p>
@@ -629,7 +635,7 @@ Figure&nbsp;3.2
 <p><span class="theorem-title"><strong>Exemple 3.13</strong></span> Le plan d’une réflexion <span class="math inline">\(s\)</span> de <span class="math inline">\(\mathbb{R}^{3}\)</span> est stable par <span class="math inline">\(s\)</span>.</p>
 </div>
 <div id="def-endomorphisme-induit" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 3.14 (Endomorphisme induit par restriction)</strong></span> Si <span class="math inline">\(F\)</span> est un sous espace vectoriel de <span class="math inline">\(E\)</span> stable par un endomorphisme <span class="math inline">\(f\)</span> de <span class="math inline">\(E\)</span>, alors la restriction de <span class="math inline">\(f\)</span> à <span class="math inline">\(F\)</span> définit un endomorphisme de <span class="math inline">\(F\)</span>. On l’appelle l’endomorphisme <strong>induit par restriction</strong> de <span class="math inline">\(f\)</span> à <span class="math inline">\(F\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 3.14</strong></span> Si <span class="math inline">\(F\)</span> est un sous espace vectoriel de <span class="math inline">\(E\)</span> stable par un endomorphisme <span class="math inline">\(f\)</span> de <span class="math inline">\(E\)</span>, alors la restriction de <span class="math inline">\(f\)</span> à <span class="math inline">\(F\)</span> définit un endomorphisme de <span class="math inline">\(F\)</span>. On l’appelle l’endomorphisme <strong>induit par restriction</strong> de <span class="math inline">\(f\)</span> à <span class="math inline">\(F\)</span>.</p>
 </div>
 <div id="exm-derivation" class="theorem example">
 <p><span class="theorem-title"><strong>Exemple 3.14</strong></span> Puisque <span class="math inline">\(\mathbb{R}_{n}[X]\)</span> est stable par dérivation, on peut restreindre la dérivation à <span class="math inline">\(\mathbb{R}_{n}[X]\)</span>. On obtient ainsi un endomorphisme de <span class="math inline">\(\mathbb{R}_{n}[X]\)</span> défini par <span class="math inline">\(P \mapsto P'\)</span>.</p>
@@ -769,7 +775,7 @@ Astuce&nbsp;3.3
 </div>
 <p>Remarquons maintenant que si <span class="math inline">\(E = F \oplus G\)</span> et si <span class="math inline">\(p\)</span> est le projecteur sur <span class="math inline">\(F\)</span> parallèlement à <span class="math inline">\(G\)</span> alors <span class="math inline">\(p \circ p = p\)</span>. En effet, cette égalité est satisfaite sur <span class="math inline">\(G\)</span> car <span class="math inline">\(p_{|G}=0\)</span> et sur <span class="math inline">\(F\)</span> car <span class="math inline">\(p_{|F}=\operatorname{Id}\)</span>. Cette observation suggère la définition suivante :</p>
 <div id="def-projecteur" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 3.16 (Projecteur)</strong></span> Un endomorphisme <span class="math inline">\(p\)</span> de <span class="math inline">\(E\)</span> est un <strong>projecteur</strong> si <span class="math inline">\(p \circ p = p\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 3.16</strong></span> Un endomorphisme <span class="math inline">\(p\)</span> de <span class="math inline">\(E\)</span> est un <strong>projecteur</strong> si <span class="math inline">\(p \circ p = p\)</span>.</p>
 </div>
 <p>Toute somme directe définit donc naturellement deux projecteurs, dont les images et les noyaux permettent de reconstituer les facteurs. Le théorème fondamental des projecteurs établit la réciproque.</p>
 <div id="thm-projecteur" class="theorem">
@@ -854,7 +860,7 @@ s = 2p - \operatorname{Id}\quad \text{ou}\quad s = \operatorname{Id}-2q
 </div>
 <p>Si <span class="math inline">\(E = F \oplus G\)</span> et si <span class="math inline">\(s\)</span> est la symétrie sur <span class="math inline">\(F\)</span> parallèlement à <span class="math inline">\(G\)</span> alors <span class="math inline">\(s \circ s = s\)</span>. En effet, cette égalité est à nouveau satisfaite sur <span class="math inline">\(F\)</span> et sur <span class="math inline">\(G\)</span> car c’est le cas de <span class="math inline">\(\pm \operatorname{Id}\)</span>. Ceci motive la définition suivante :</p>
 <div id="def-symetrie" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 3.18 (Symétrie)</strong></span> Un endomorphisme <span class="math inline">\(s\)</span> de <span class="math inline">\(E\)</span> est une <strong>symétrie</strong> de <span class="math inline">\(E\)</span> si <span class="math inline">\(s \circ s = \operatorname{Id}\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 3.18</strong></span> Un endomorphisme <span class="math inline">\(s\)</span> de <span class="math inline">\(E\)</span> est une <strong>symétrie</strong> de <span class="math inline">\(E\)</span> si <span class="math inline">\(s \circ s = \operatorname{Id}\)</span>.</p>
 </div>
 <p>Toute somme directe donne donc naissance à deux symétries, qui permettent d’exprimer les facteurs en terme de noyaux. Le théorème fondamental des symétries établit la réciproque.</p>
 <div id="thm-symetrie" class="theorem">
@@ -872,7 +878,7 @@ s = 2p - \operatorname{Id}\quad \text{ou}\quad s = \operatorname{Id}-2q
 <section id="transposée-dune-matrice" class="level3" data-number="3.4.1">
 <h3 data-number="3.4.1" class="anchored" data-anchor-id="transposée-dune-matrice"><span class="header-section-number">3.4.1</span> Transposée d’une matrice</h3>
 <div id="def-transpose" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 3.19 (Transposée d’une matrice)</strong></span> Soit <span class="math inline">\(A \in \mathcal{M}_{n,p}(\mathbb{R})\)</span>, <span class="math inline">\(n,p \geqslant 1\)</span>. La <strong>transposée</strong> de <span class="math inline">\(A\)</span> est la matrice <span class="math inline">\(A^{T}\in \mathcal{M}_{p,n}(\mathbb{R})\)</span> obtenue en échangeant les lignes et les colonnes de <span class="math inline">\(A\)</span> i.e.&nbsp;définie par</p>
+<p><span class="theorem-title"><strong>Définition 3.19</strong></span> Soit <span class="math inline">\(A \in \mathcal{M}_{n,p}(\mathbb{R})\)</span>, <span class="math inline">\(n,p \geqslant 1\)</span>. La <strong>transposée</strong> de <span class="math inline">\(A\)</span> est la matrice <span class="math inline">\(A^{T}\in \mathcal{M}_{p,n}(\mathbb{R})\)</span> obtenue en échangeant les lignes et les colonnes de <span class="math inline">\(A\)</span> i.e.&nbsp;définie par</p>
 <p><span class="math display">\[
 \forall i \in \{1,\dots,n\},\ \forall j \in \{1,\dots,p\}, \bigl( A^{T}\bigr)_{ji} = \bigl( A\bigr)_{ij}.
 \]</span></p>
@@ -882,7 +888,7 @@ s = 2p - \operatorname{Id}\quad \text{ou}\quad s = \operatorname{Id}-2q
 </div>
 <p>Certaines matrices jouissent de propriétés de symétries remarquables vis-à-vis de la transposition. Elles interviendront notamment dans l’énoncé du théorème spectral dans le cours sur les espaces préhilbertiens réels.</p>
 <div id="def-matrice-symetrique-antisymetrique" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 3.20 (Matrices symétriques et antisymétriques)</strong></span> Une matrice <span class="math inline">\(A\in\mathcal{M}_n(\mathbb{R})\)</span> est dite si <span class="math inline">\(A^T=A\)</span> et si <span class="math inline">\(A^T=-A\)</span>. On note <span class="math inline">\(\mathcal{S}_n(\mathbb{R})\)</span> (resp. <span class="math inline">\(\mathcal{A}_n(\mathbb{R})\)</span>) l’ensemble des matrices symétriques (resp. antisymétriques) de <span class="math inline">\(\mathcal{M}_n(\mathbb{R})\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 3.20</strong></span> Une matrice <span class="math inline">\(A\in\mathcal{M}_n(\mathbb{R})\)</span> est dite <strong>symétrique</strong> si <span class="math inline">\(A^T=A\)</span> et <strong>antisymétrique</strong> si <span class="math inline">\(A^T=-A\)</span>. On note <span class="math inline">\(\mathcal{S}_n(\mathbb{R})\)</span> (resp. <span class="math inline">\(\mathcal{A}_n(\mathbb{R})\)</span>) l’ensemble des matrices symétriques (resp. antisymétriques) de <span class="math inline">\(\mathcal{M}_n(\mathbb{R})\)</span>.</p>
 </div>
 <div id="prp-matrice-symetrique-antisymetrique" class="theorem proposition">
 <p><span class="theorem-title"><strong>Proposition 3.16 (Somme directe de <span class="math inline">\(\mathcal{S}_{n}(\mathbb{R})\)</span> et <span class="math inline">\(\mathcal{A}_{n}(\mathbb{R})\)</span>)</strong></span> Les sous-ensembles <span class="math inline">\(\mathcal{S}_n(\mathbb{R})\)</span> et <span class="math inline">\(\mathcal{A}_n(\mathbb{R})\)</span> sont des sous-espaces vectoriels de <span class="math inline">\(\mathcal{M}_n(\mathbb{R})\)</span>, de dimension respective <span class="math inline">\(\frac{n(n+1)}{2}\)</span> et <span class="math inline">\(\frac{n(n-1)}{2}\)</span>, et on a</p>
@@ -924,7 +930,7 @@ Note&nbsp;3.7
 <section id="trace-dune-matrice-carrée-dun-endomorphisme" class="level3" data-number="3.4.2">
 <h3 data-number="3.4.2" class="anchored" data-anchor-id="trace-dune-matrice-carrée-dun-endomorphisme"><span class="header-section-number">3.4.2</span> Trace d’une matrice carrée, d’un endomorphisme</h3>
 <div id="def-trace" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 3.21 (Trace d’une matrice carrée)</strong></span> Soit <span class="math inline">\(A = (a_{ij})_{1 \leqslant i,j \leqslant n}\in
+<p><span class="theorem-title"><strong>Définition 3.21</strong></span> Soit <span class="math inline">\(A = (a_{ij})_{1 \leqslant i,j \leqslant n}\in
 \mathcal{M}_{n}(\mathbb{K})\)</span>. La <strong>trace</strong> de <span class="math inline">\(A\)</span> est le scalaire</p>
 <p><span class="math display">\[
     \mathrm{Tr}(A) = \sum_{i=1}^{n} a_{ii}.
@@ -962,7 +968,7 @@ Note&nbsp;3.8
 </div>
 <p>Puisque deux matrices semblables ont même trace, cette propriété permet donc, en dimension finie, de définir la trace d’un <em>endomorphisme</em> comme la trace de n’importe quelle matrice le représentant.</p>
 <div id="def-trace-endo" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 3.22 (Trace d’un endomorphisme)</strong></span> Si <span class="math inline">\(E\)</span> est de dimension finie et si <span class="math inline">\(f \in \mathcal{L}(E)\)</span>, la <strong>trace</strong> de <span class="math inline">\(f\)</span> est par définition égale à la trace de n’importe quelle matrice représentant <span class="math inline">\(f\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 3.22</strong></span> Si <span class="math inline">\(E\)</span> est de dimension finie et si <span class="math inline">\(f \in \mathcal{L}(E)\)</span>, la <strong>trace</strong> de <span class="math inline">\(f\)</span> est par définition égale à la trace de n’importe quelle matrice représentant <span class="math inline">\(f\)</span>.</p>
 </div>
 </section>
 </section>

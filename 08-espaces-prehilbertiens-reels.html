@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr" xml:lang="fr"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>8&nbsp; Espaces préhilbertiens réels – Mathématiques en TSI2</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./colles.html" rel="next">
+<link href="./07-equations-differentielles.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-c5c53f22e1bd0fd3ecf495a752fd55c3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Pas de résultats",
+    "search-matching-documents-text": "documents trouvés",
+    "search-copy-link-title": "Copier le lien vers la recherche",
+    "search-hide-matches-text": "Cacher les correspondances additionnelles",
+    "search-more-match-text": "correspondance de plus dans ce document",
+    "search-more-matches-text": "correspondances de plus dans ce document",
+    "search-clear-button-title": "Effacer",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Annuler",
+    "search-submit-button-title": "Envoyer",
+    "search-label": "Recherche"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Aller au contenu principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Barre d'outils">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Basculer la barre latérale" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Fil d'Ariane"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./08-espaces-prehilbertiens-reels.html"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Espaces préhilbertiens réels</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Recherche" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site web">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Mathématiques en TSI2</a> 
+        <div class="sidebar-tools-main">
+    <div class="dropdown">
+      <a href="" title="Download" id="quarto-navigation-tool-dropdown-0" class="quarto-navigation-tool dropdown-toggle px-1" data-bs-toggle="dropdown" aria-expanded="false" role="link" aria-label="Download"><i class="bi bi-download"></i></a>
+      <ul class="dropdown-menu" aria-labelledby="quarto-navigation-tool-dropdown-0">
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./Mathématiques-en-TSI2.pdf">
+              <i class="bi bi-file-pdf pe-1"></i>
+            Download PDF
+            </a>
+          </li>
+          <li>
+            <a class="dropdown-item sidebar-tools-main-item" href="./Mathématiques-en-TSI2.epub">
+              <i class="bi bi-journal pe-1"></i>
+            Download ePub
+            </a>
+          </li>
+      </ul>
+    </div>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Recherche"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01-integrales-generalisees.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Intégrales généralisées</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02-series-numeriques.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Séries numériques</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03-complements-algebre-lineaire.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Compléments d’algèbre linéaire</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04-determinants.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Déterminants</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05-reduction-des-endomorphismes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Réduction des endomorphismes</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06-series-entieres.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Séries entières</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07-equations-differentielles.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Équations différentielles linéaires</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08-espaces-prehilbertiens-reels.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Espaces préhilbertiens réels</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./colles.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Programmes de colle</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./dm.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">DM</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table des matières</h2>
+   
+  <ul>
+  <li><a href="#sec-08-produit-scalaire" id="toc-sec-08-produit-scalaire" class="nav-link active" data-scroll-target="#sec-08-produit-scalaire"><span class="header-section-number">8.1</span> Produit scalaire et norme</a></li>
+  <li><a href="#sec-08-orthogonalite" id="toc-sec-08-orthogonalite" class="nav-link" data-scroll-target="#sec-08-orthogonalite"><span class="header-section-number">8.2</span> Orthogonalité</a></li>
+  <li><a href="#sec-08-projection" id="toc-sec-08-projection" class="nav-link" data-scroll-target="#sec-08-projection"><span class="header-section-number">8.3</span> Projection orthogonale sur un sous-espace de dimension finie</a></li>
+  <li><a href="#exercices" id="toc-exercices" class="nav-link" data-scroll-target="#exercices">Exercices</a>
+  <ul class="collapse">
+  <li><a href="#produit-scalaire-et-norme" id="toc-produit-scalaire-et-norme" class="nav-link" data-scroll-target="#produit-scalaire-et-norme"><span class="header-section-number">8.3.1</span> Produit scalaire et norme</a></li>
+  <li><a href="#orthogonalité" id="toc-orthogonalité" class="nav-link" data-scroll-target="#orthogonalité"><span class="header-section-number">8.3.2</span> Orthogonalité</a></li>
+  <li><a href="#projection-orthogonale-sur-un-sous-espace-de-dimension-finie" id="toc-projection-orthogonale-sur-un-sous-espace-de-dimension-finie" class="nav-link" data-scroll-target="#projection-orthogonale-sur-un-sous-espace-de-dimension-finie"><span class="header-section-number">8.3.3</span> Projection orthogonale sur un sous-espace de dimension finie</a></li>
+  <li><a href="#problèmes-divers" id="toc-problèmes-divers" class="nav-link" data-scroll-target="#problèmes-divers"><span class="header-section-number">8.3.4</span> Problèmes divers</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Espaces préhilbertiens réels</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Dans ce chapitre, <span class="math inline">\(E\)</span> désigne un <span class="math inline">\(\mathbb{R}\)</span>-espace vectoriel.</p>
+<section id="sec-08-produit-scalaire" class="level2" data-number="8.1">
+<h2 data-number="8.1" class="anchored" data-anchor-id="sec-08-produit-scalaire"><span class="header-section-number">8.1</span> Produit scalaire et norme</h2>
+<div id="def-produit-scalaire" class="theorem definition">
+<p><span class="theorem-title"><strong>Définition 8.1</strong></span> Un <strong>produit scalaire</strong> sur <span class="math inline">\(E\)</span> est une application <span class="math inline">\(\varphi : E \times E \to \mathbb{R}\)</span> qui vérifie les propriétés suivantes :</p>
+<ol type="1">
+<li><p>Pour tout <span class="math inline">\(u,v \in E\)</span>, <span class="math inline">\(\varphi(u,v) = \varphi(v,u)\)</span> (<strong>symétrie</strong>),</p></li>
+<li><p><span class="math inline">\(\varphi\)</span> est linéaire par rapport à sa première variable, et par rapport à sa deuxième variable (<strong>bilinéarité</strong>),</p></li>
+<li><p>Pour tout <span class="math inline">\(v \in E\)</span>, on a <span class="math inline">\(\varphi(v,v) \geqslant 0\)</span>, avec égalité si et seulement si <span class="math inline">\(v = 0_E\)</span> (<strong>défini positif</strong>).</p></li>
+</ol>
+</div>
+<div id="nte-notation" class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note&nbsp;8.1
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>On note souvent <span class="math inline">\(\langle u, v \rangle\)</span> ou <span class="math inline">\(u \cdot v\)</span> le produit scalaire de <span class="math inline">\(u\)</span> et de <span class="math inline">\(v\)</span>. Avec cette dernière notation, les deux premières propriétés d’un produit scalaire sont plus communément appelées <em>commutativité</em> et <em>distributivité</em> ; elles indiquent bien que l’on <em>calcule</em> avec un produit scalaire comme l’on calcul avec le produit usuel des réels.</p>
+</div>
+</div>
+<div id="exm-ps-canoniques" class="theorem example">
+<p><span class="theorem-title"><strong>Exemple 8.1 (Produit scalaire euclidien sur <span class="math inline">\(\mathbb{R}^{n}\)</span>)</strong></span> Le produit scalaire le plus important est le produit scalaire <em>euclidien</em> usuel sur <span class="math inline">\(\mathbb{R}^{n}\)</span> :</p>
+<p><span class="math display">\[
+    \forall x,y \in \mathbb{R}^{n},\ \langle u,v\rangle = \sum_{i=1}^{n}x_{i}y_{i}.
+\]</span></p>
+<p>Pour <span class="math inline">\(n=2\)</span>, on a également la formule bien connue</p>
+<p><span class="math display">\[
+    \langle x,y \rangle = \lVert x \rVert \cdot \lVert y \rVert \cos
+    \theta.
+\]</span></p>
+</div>
+<p>Il existe de nombreux autres produits scalaire sur <span class="math inline">\(\mathbb{R}^{n}\)</span>, et sur des espaces vectoriels plus abstraits. L’aspect défini positif de ceux-ci est toujours basé sur l’un des deux résultats suivants.</p>
+<div id="prp-ps" class="theorem proposition">
+<p><span class="theorem-title"><strong>Proposition 8.1 (La somme et l’intégrale sont définies positives)</strong></span> &nbsp;</p>
+<ol type="1">
+<li><p>Une somme (finie ou non) de termes <em>positifs ou nuls</em> est positive, et elle est nulle ssi chaque terme de la somme est nul,</p></li>
+<li><p>l’intégrale (classique ou généralisée) sur un intervalle <span class="math inline">\(I\)</span> d’une fonction <span class="math inline">\(f\)</span> <em>positive ou nulle</em> et <em>continue</em> sur <span class="math inline">\(I\)</span> est positive ou nulle, et est nulle ssi <span class="math inline">\(f\)</span> est identiquement nulle sur <span class="math inline">\(I\)</span>.</p></li>
+</ol>
+</div>
+<div id="exm-ps-integral" class="theorem example">
+<p><span class="theorem-title"><strong>Exemple 8.2</strong></span> Sur <span class="math inline">\(\mathbb{R}[X]\)</span>, l’application <span class="math inline">\(\varphi(P,Q) = \int_0^1 P(t)Q(t)\,dt\)</span> est un produit scalaire.</p>
+</div>
+<div id="def-espace-prehilbertien" class="theorem definition">
+<p><span class="theorem-title"><strong>Définition 8.2</strong></span> Un <strong>espace préhilbertien réel</strong> est un couple <span class="math inline">\((E,\varphi)\)</span> où <span class="math inline">\(E\)</span> est un <span class="math inline">\(\mathbb{R}\)</span>-espace vectoriel et <span class="math inline">\(\varphi\)</span> est un produit scalaire sur <span class="math inline">\(E\)</span>. Un <strong>espace euclidien</strong> est un espace préhilbertien réel de dimension finie.</p>
+</div>
+<div id="def-norme" class="theorem definition">
+<p><span class="theorem-title"><strong>Définition 8.3</strong></span> Soit <span class="math inline">\((E,\varphi)\)</span> un espace préhilbertien réel. La <strong>norme</strong> (associée au produit scalaire <span class="math inline">\(\varphi\)</span>) d’un vecteur <span class="math inline">\(v \in E\)</span> est la quantité</p>
+<p><span class="math display">\[\lVert v \rVert = \sqrt{\varphi(v,v)}.\]</span></p>
+</div>
+<div id="rem-norme-euclidienne" class="proof remark">
+<p><span class="proof-title"><em>Remarque 8.1</em>. </span>La norme d’un vecteur <span class="math inline">\(v\)</span> généralise la notion de <em>longueur</em> : pour le produit scalaire euclidien classique du plan, on retrouve la formule usuelle</p>
+<p><span class="math display">\[
+    \lVert (x_1,x_2)\lVert = \sqrt{x_1^{2}+x_{2}^{2}}.
+\]</span></p>
+</div>
+<div id="nte-cauchy-schwarz" class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Note&nbsp;8.2: L’inégalité de Cauchy-Schwarz dans le plan
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Dans le plan, il existe une inégalité simple entre la norme de deux vecteurs et leur produit scalaire :</p>
+<p><span class="math display">\[
+    |\langle u,v \rangle| = \lVert u \rVert \cdot \lVert v \rVert|\cos \theta| \leqslant \lVert u \rVert \cdot \lVert v \rVert,
+\]</span></p>
+<p>avec égalité ssi <span class="math inline">\(|\cos \theta =1|\)</span> i.e.&nbsp;ssi <span class="math inline">\(u\)</span> est <span class="math inline">\(v\)</span> sont colinéaires.</p>
+<p>Cette propriété semble découler de la <em>formule</em> donnant le produit scalaire de <span class="math inline">\(u\)</span> et de <span class="math inline">\(v\)</span> ; il n’en est rien. Elle résulte en fait uniquement de la <em>symétrie</em>, de la <em>bilinéarité</em> et de l’aspect <em>défini positif</em> d’un produit scalaire. Il en sera de même de l’essentielle des propriétés des produits scalaires.</p>
+</div>
+</div>
+<div id="prp-cauchy-schwarz" class="theorem proposition">
+<p><span class="theorem-title"><strong>Proposition 8.2 (Inégalité de Cauchy-Schwarz)</strong></span> Soit <span class="math inline">\((E,\varphi)\)</span> un espace préhilbertien réel, de norme associée <span class="math inline">\(\lVert \cdot
+\rVert\)</span>. Pour tout <span class="math inline">\(u,v \in E\)</span>, on a</p>
+<p><span class="math display">\[|\langle u,v \rangle| \leqslant \lVert u \rVert \cdot \lVert v \rVert,\]</span></p>
+<p>avec égalité si et seulement si <span class="math inline">\(u\)</span> et <span class="math inline">\(v\)</span> sont liés.</p>
+</div>
+<div id="prp-proprietes-norme" class="theorem proposition">
+<p><span class="theorem-title"><strong>Proposition 8.3 (Propriétés de la norme)</strong></span> La norme vérifie les trois propriétés suivantes :</p>
+<ol type="1">
+<li><p>Pour tout <span class="math inline">\(v \in E\)</span>, <span class="math inline">\(\lVert v \rVert \geqslant 0\)</span>, avec égalité si et seulement si <span class="math inline">\(v = 0_E\)</span>,</p></li>
+<li><p>Pour tout <span class="math inline">\(\lambda \in \mathbb{R}\)</span> et <span class="math inline">\(v \in E\)</span>, <span class="math inline">\(\lVert \lambda v \rVert = |\lambda| \cdot \lVert v \rVert\)</span>,</p></li>
+<li><p>Pour tout <span class="math inline">\(u,v \in E\)</span>, <span class="math inline">\(\lVert u+v \rVert \leqslant \lVert u \rVert + \lVert v \rVert\)</span> (inégalité triangulaire, ou de Minkowski).</p></li>
+</ol>
+</div>
+<div id="def-distance" class="theorem definition">
+<p><span class="theorem-title"><strong>Définition 8.4</strong></span> Si <span class="math inline">\(u,v \in E\)</span>, la <strong>distance</strong> entre <span class="math inline">\(u\)</span> et <span class="math inline">\(v\)</span> est la quantité <span class="math inline">\(d(u,v) = \lVert u - v \rVert\)</span>.</p>
+</div>
+<div id="exm-distance-plan" class="theorem example">
+<p><span class="theorem-title"><strong>Exemple 8.3 (Distance entre deux points du plan)</strong></span> La distance entre deux vecteurs d’un espace préhilbertien réel généralise la distance usuelle entre deux points <span class="math inline">\(A,B\)</span> du plan :</p>
+<p><span class="math display">\[
+d(A,B) = \lVert B-A \rVert = \lVert \overrightarrow{AB} \rVert =
+\sqrt{(x_B-x_A)^{2} + (y_{B}-y_{A})^{2}}.
+\]</span></p>
+</div>
+<div id="prp-polarisation" class="theorem proposition">
+<p><span class="theorem-title"><strong>Proposition 8.4 (Identité de polarisation)</strong></span> Si <span class="math inline">\(\lVert \cdot \rVert\)</span> est la norme associée au produit scalaire <span class="math inline">\(\varphi\)</span>, alors</p>
+<p><span class="math display">\[\forall u,v \in E,\quad
+\varphi(u,v) =
+\frac{1}{2}\left(\lVert u+v \rVert^2 - \lVert u \rVert^2 - \lVert v \rVert^2\right).\]</span></p>
+</div>
+</section>
+<section id="sec-08-orthogonalite" class="level2" data-number="8.2">
+<h2 data-number="8.2" class="anchored" data-anchor-id="sec-08-orthogonalite"><span class="header-section-number">8.2</span> Orthogonalité</h2>
+<div id="def-vecteurs-orthogonaux" class="theorem definition">
+<p><span class="theorem-title"><strong>Définition 8.5</strong></span> Deux vecteurs <span class="math inline">\(u,v \in E\)</span> sont <strong>orthogonaux</strong> si et seulement si <span class="math inline">\(\langle u,v \rangle = 0\)</span>. On note alors <span class="math inline">\(u \perp v\)</span>.</p>
+</div>
+<div id="thm-pythagore" class="theorem">
+<p><span class="theorem-title"><strong>Théorème 8.1 (Théorème de Pythagore)</strong></span> Deux vecteurs <span class="math inline">\(u\)</span> et <span class="math inline">\(v\)</span> de <span class="math inline">\(E\)</span> sont orthogonaux si et seulement si</p>
+<p><span class="math display">\[\lVert u+v \rVert^2 = \lVert u \rVert^2 + \lVert v \rVert^2.\]</span></p>
+</div>
+<div id="def-sev-orthogonaux" class="theorem definition">
+<p><span class="theorem-title"><strong>Définition 8.6</strong></span> Deux sous-espaces vectoriels <span class="math inline">\(F\)</span> et <span class="math inline">\(G\)</span> de <span class="math inline">\(E\)</span> sont <strong>orthogonaux</strong> si et seulement si pour tout <span class="math inline">\(u \in F\)</span> et <span class="math inline">\(v \in G\)</span>, on a <span class="math inline">\(\langle u,v \rangle = 0\)</span>. On note alors <span class="math inline">\(F \perp G\)</span>.</p>
+</div>
+<div id="exm-droites-plans" class="theorem example">
+<p><span class="theorem-title"><strong>Exemple 8.4</strong></span> Exemples : droites et plans orthogonaux dans l’espace usuel.</p>
+</div>
+<div id="prp-intersection-orthogonaux" class="theorem proposition">
+<p><span class="theorem-title"><strong>Proposition 8.5</strong></span> Si <span class="math inline">\(F \perp G\)</span>, on a nécessairement <span class="math inline">\(F \cap G = \{0_E\}\)</span>.</p>
+</div>
+<div id="exm-plans-non-orthogonaux" class="theorem example">
+<p><span class="theorem-title"><strong>Exemple 8.5</strong></span> Deux plans de l’espace ne peuvent pas être orthogonaux (car leur intersection contient au moins une droite).</p>
+</div>
+<div id="def-orthogonal-sev" class="theorem definition">
+<p><span class="theorem-title"><strong>Définition 8.7</strong></span> Soit <span class="math inline">\(F\)</span> un sous-espace vectoriel de <span class="math inline">\(E\)</span>. L’<strong>orthogonal</strong> de <span class="math inline">\(F\)</span>, noté <span class="math inline">\(F^{\perp}\)</span>, est l’ensemble</p>
+<p><span class="math display">\[F^{\perp} = \{ v \in E \mid \forall u \in F,\ \langle u,v \rangle = 0 \}.\]</span></p>
+</div>
+<div id="prp-orthogonal-est-sev" class="theorem proposition">
+<p><span class="theorem-title"><strong>Proposition 8.6</strong></span> L’orthogonal <span class="math inline">\(F^{\perp}\)</span> est un sous-espace vectoriel de <span class="math inline">\(E\)</span>. C’est le plus grand sous-espace vectoriel de <span class="math inline">\(E\)</span> (au sens de l’inclusion) orthogonal à <span class="math inline">\(F\)</span> : si <span class="math inline">\(G \perp F\)</span>, alors <span class="math inline">\(G \subset F^{\perp}\)</span>.</p>
+</div>
+<div id="exm-orthogonal-droite-espace" class="theorem example">
+<p><span class="theorem-title"><strong>Exemple 8.6</strong></span> Dans l’espace usuel, l’orthogonal d’une droite vectorielle est le plan vectoriel qui lui est orthogonal.</p>
+</div>
+<div id="prp-caracterisation-orthogonal" class="theorem proposition">
+<p><span class="theorem-title"><strong>Proposition 8.7 (Caractérisation à l’aide d’une famille génératrice)</strong></span> Si <span class="math inline">\(F = \operatorname{Vect}(\mathcal{G})\)</span>, alors <span class="math inline">\(v \in F^{\perp}\)</span> si et seulement si pour tout <span class="math inline">\(u \in \mathcal{G}\)</span>, on a <span class="math inline">\(\langle u,v \rangle = 0\)</span>.</p>
+</div>
+<div id="def-famille-orthonormee" class="theorem definition">
+<p><span class="theorem-title"><strong>Définition 8.8</strong></span> Une famille <span class="math inline">\(\mathcal{F}\)</span> de vecteurs de <span class="math inline">\(E\)</span> est <strong>orthogonale</strong> si ses éléments sont deux à deux orthogonaux. Elle est <strong>orthonormée</strong> si ses éléments sont de plus deux à deux <em>unitaires</em>, c’est-à-dire de norme <span class="math inline">\(1\)</span>.</p>
+</div>
+<div id="exm-bases-canoniques" class="theorem example">
+<p><span class="theorem-title"><strong>Exemple 8.7</strong></span> Les bases canoniques de <span class="math inline">\(\mathbb{R}^n\)</span>, <span class="math inline">\(\mathcal{M}_{n,1}(\mathbb{R})\)</span> et <span class="math inline">\(\mathcal{M}_{n,p}(\mathbb{R})\)</span> sont orthonormées pour leurs produits scalaires canoniques. Attention, la base canonique de <span class="math inline">\(\mathbb{R}[X]\)</span> n’est en général pas orthonormée pour le produit scalaire intégral.</p>
+</div>
+<div id="prp-famille-orthogonale-libre" class="theorem proposition">
+<p><span class="theorem-title"><strong>Proposition 8.8</strong></span> Toute famille orthogonale de vecteurs non nuls est libre.</p>
+</div>
+<div id="rem-normalisation" class="proof remark">
+<p><span class="proof-title"><em>Remarque 8.2</em>. </span>Si <span class="math inline">\(\mathcal{F}\)</span> est une famille orthogonale de vecteurs non nuls, on peut facilement la rendre orthonormée en normant ses vecteurs, c’est-à-dire en les divisant par leur norme.</p>
+</div>
+<div id="prp-gram-schmidt" class="theorem proposition">
+<p><span class="theorem-title"><strong>Proposition 8.9 (Procédé d’orthonormalisation de Gram-Schmidt)</strong></span> Soit <span class="math inline">\(\mathcal{F} = (e_1, \dots, e_n)\)</span> une famille <em>libre</em> de <span class="math inline">\(E\)</span>. Alors il existe une famille <em>orthonormée</em> <span class="math inline">\(\mathcal{G} = (\varepsilon_1, \dots,
+\varepsilon_n)\)</span> de <span class="math inline">\(E\)</span> telle que</p>
+<p><span class="math display">\[\forall i \in \{1,\dots,n\},\quad
+\operatorname{Vect}(e_1,\dots,e_i) =
+\operatorname{Vect}(\varepsilon_1,\dots,\varepsilon_i).\]</span></p>
+</div>
+<div id="exm-gram-schmidt-r3" class="theorem example">
+<p><span class="theorem-title"><strong>Exemple 8.8</strong></span> On peut orthonormaliser dans <span class="math inline">\(\mathbb{R}^3\)</span> la famille <span class="math inline">\(u = (1,-1,0)\)</span> et <span class="math inline">\(v = (2,1,1)\)</span> par le procédé de Gram-Schmidt.</p>
+</div>
+<div id="cor-base-orthonormee" class="theorem corollary">
+<p><span class="theorem-title"><strong>Corollaire 8.1 (Existence de bases orthonormées)</strong></span> Tout espace euclidien possède une base orthonormée.</p>
+</div>
+<div id="prp-calculs-base-orthonormee" class="theorem proposition">
+<p><span class="theorem-title"><strong>Proposition 8.10 (Calculs dans une base orthonormée)</strong></span> Si <span class="math inline">\(\mathcal{B} = (\varepsilon_1, \dots, \varepsilon_n)\)</span> est une base <em>orthonormée</em> de <span class="math inline">\(E\)</span>, et si <span class="math inline">\(u = u_1 \varepsilon_1 + \dots + u_n \varepsilon_n\)</span> et <span class="math inline">\(v = v_1 \varepsilon_1 + \dots + v_n \varepsilon_n\)</span>, alors</p>
+<ol type="1">
+<li><p><span class="math inline">\(\displaystyle \langle u,v \rangle = \sum_{i=1}^n u_i v_i\)</span>,</p></li>
+<li><p><span class="math inline">\(\displaystyle \lVert u \rVert = \sqrt{\sum_{i=1}^n u_i^2}\)</span>,</p></li>
+<li><p><span class="math inline">\(\forall i \in \{1,\dots,n\}\)</span>,<span class="math inline">\(u_i = \langle u, \varepsilon_i \rangle\)</span>.</p></li>
+</ol>
+</div>
+<div id="exm-repere-tournant" class="theorem example">
+<p><span class="theorem-title"><strong>Exemple 8.9</strong></span> Exemple d’application en sciences de l’ingénieur : le repère tournant.</p>
+</div>
+</section>
+<section id="sec-08-projection" class="level2" data-number="8.3">
+<h2 data-number="8.3" class="anchored" data-anchor-id="sec-08-projection"><span class="header-section-number">8.3</span> Projection orthogonale sur un sous-espace de dimension finie</h2>
+<div id="prp-somme-directe-orthogonale" class="theorem proposition">
+<p><span class="theorem-title"><strong>Proposition 8.11</strong></span> Si <span class="math inline">\(F\)</span> est un sous-espace vectoriel de <span class="math inline">\(E\)</span> de dimension finie, alors</p>
+<p><span class="math display">\[E = F \oplus F^{\perp}.\]</span></p>
+</div>
+<div id="exm-orthogonal-plan-equation" class="theorem example">
+<p><span class="theorem-title"><strong>Exemple 8.10</strong></span> Dans l’espace usuel, on peut déterminer l’orthogonal d’un plan donné par une équation cartésienne.</p>
+</div>
+<div id="def-projecteur-orthogonal" class="theorem definition">
+<p><span class="theorem-title"><strong>Définition 8.9</strong></span> Soit <span class="math inline">\(F\)</span> un sous-espace vectoriel de <span class="math inline">\(E\)</span> de dimension finie. Le <strong>projecteur orthogonal sur <span class="math inline">\(F\)</span></strong> est le projecteur sur <span class="math inline">\(F\)</span> parallèlement à <span class="math inline">\(F^{\perp}\)</span>.</p>
+</div>
+<div id="rem-projecteur-orthogonal" class="proof remark">
+<p><span class="proof-title"><em>Remarque 8.3</em>. </span>Un projecteur orthogonal est un projecteur ! Tous les résultats sur les projecteurs restent donc vrais. En particulier, si <span class="math inline">\(p_F\)</span> (resp. <span class="math inline">\(p_{F^{\perp}}\)</span>) est le projecteur orthogonal sur <span class="math inline">\(F\)</span> (resp. <span class="math inline">\(F^{\perp}\)</span>), alors <span class="math inline">\(p_F + p_{F^{\perp}} = \mathrm{Id}_E\)</span>.</p>
+</div>
+<div id="rem-symetries-orthogonales" class="proof remark">
+<p><span class="proof-title"><em>Remarque 8.4</em>. </span>On définira de même les <em>symétries orthogonales</em> (cf.&nbsp;cours sur les isométries).</p>
+</div>
+<div id="prp-caracterisation-projete" class="theorem proposition">
+<p><span class="theorem-title"><strong>Proposition 8.12 (Caractérisation du projeté orthogonal)</strong></span> Si <span class="math inline">\(F\)</span> est un sous-espace vectoriel de <span class="math inline">\(E\)</span> de dimension finie et <span class="math inline">\(u \in E\)</span>, alors le projeté orthogonal <span class="math inline">\(u_F\)</span> de <span class="math inline">\(u\)</span> sur <span class="math inline">\(F\)</span> est caractérisé par</p>
+<p><span class="math display">\[\begin{cases}
+    u_F \in F,\\
+    u - u_F \in F^{\perp}.
+\end{cases}\]</span></p>
+</div>
+<div id="rem-systeme-gram" class="proof remark">
+<p><span class="proof-title"><em>Remarque 8.5</em>. </span>Si <span class="math inline">\(F = \operatorname{Vect}(e_1,\dots,e_n)\)</span>, la première appartenance fournit <span class="math inline">\(n\)</span> <em>inconnues</em> :</p>
+<p><span class="math display">\[u_F = \lambda_1 e_1 + \dots + \lambda_n e_n,\]</span></p>
+<p>tandis que la deuxième fournit <span class="math inline">\(n\)</span> <em>équations</em> :</p>
+<p><span class="math display">\[\forall i \in \{1,\dots,n\},\quad \langle u - u_F, e_i \rangle = 0,\]</span></p>
+<p>c’est-à-dire</p>
+<p><span class="math display">\[\left\{
+\begin{array}{l}
+    \lambda_1 \langle e_1,e_1 \rangle + \dots + \lambda_n \langle e_n,e_1 \rangle = \langle u,e_1 \rangle,\\
+    \vdots\\
+    \lambda_1 \langle e_1,e_n \rangle + \dots + \lambda_n \langle e_n,e_n \rangle = \langle u,e_n \rangle.
+\end{array}
+\right.\]</span></p>
+<p>La matrice de ce système est la <em>matrice de Gram</em></p>
+<p><span class="math display">\[G = \begin{pmatrix}
+    \langle e_1,e_1 \rangle &amp; \dots &amp; \langle e_1,e_n \rangle\\
+    \vdots &amp; &amp; \vdots\\
+    \langle e_n,e_1 \rangle &amp; \dots &amp; \langle e_n,e_n \rangle
+\end{pmatrix}
+= \bigl(\langle e_i,e_j \rangle\bigr)_{1 \leqslant i,j \leqslant n}.\]</span></p>
+<p>Si la famille <span class="math inline">\((e_1,\dots,e_n)\)</span> est orthonormée, alors <span class="math inline">\(G\)</span> est la matrice identité et le système est immédiat à résoudre !</p>
+</div>
+<div id="cor-formule-projection" class="theorem corollary">
+<p><span class="theorem-title"><strong>Corollaire 8.2 (Formule de la projection orthogonale)</strong></span> Si <span class="math inline">\(F\)</span> est un sous-espace vectoriel de <span class="math inline">\(E\)</span> de dimension finie, et si <span class="math inline">\(\mathcal{B} = (\varepsilon_1, \dots, \varepsilon_r)\)</span> est une base <em>orthonormée</em> de <span class="math inline">\(F\)</span>, alors le projeté orthogonal de <span class="math inline">\(u\)</span> sur <span class="math inline">\(F\)</span> est</p>
+<p><span class="math display">\[u_F = \sum_{i=1}^r \langle u, \varepsilon_i \rangle \, \varepsilon_i.\]</span></p>
+</div>
+<div id="def-distance-sev" class="theorem definition">
+<p><span class="theorem-title"><strong>Définition 8.10</strong></span> Soit <span class="math inline">\(F\)</span> un sous-espace vectoriel de <span class="math inline">\(E\)</span> et <span class="math inline">\(u \in E\)</span>. La <strong>distance</strong> de <span class="math inline">\(u\)</span> à <span class="math inline">\(F\)</span> est le scalaire <span class="math inline">\(d(u,F)\)</span> défini par</p>
+<p><span class="math display">\[d(u,F) = \inf_{v \in F} d(u,v) = \inf_{v \in F} \lVert u - v \rVert.\]</span></p>
+</div>
+<div id="thm-projection" class="theorem">
+<p><span class="theorem-title"><strong>Théorème 8.2 (Théorème de projection)</strong></span> Soit <span class="math inline">\(F\)</span> un sous-espace vectoriel de <span class="math inline">\(E\)</span> de dimension finie et soit <span class="math inline">\(u \in E\)</span>. Alors l’infimum définissant <span class="math inline">\(d(u,F)\)</span> est un <em>minimum</em>, atteint en un unique point de <span class="math inline">\(F\)</span>, qui est le projeté orthogonal de <span class="math inline">\(u\)</span> sur <span class="math inline">\(F\)</span>.</p>
+</div>
+<div id="rem-gram-schmidt-projection" class="proof remark">
+<p><span class="proof-title"><em>Remarque 8.6</em>. </span>On peut relire le procédé de Gram-Schmidt en termes de projections orthogonales : à chaque étape, on retranche au vecteur considéré son projeté orthogonal sur l’espace engendré par les vecteurs précédents.</p>
+</div>
+</section>
+<section id="exercices" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="exercices">Exercices</h2>
+<section id="produit-scalaire-et-norme" class="level3" data-number="8.3.1">
+<h3 data-number="8.3.1" class="anchored" data-anchor-id="produit-scalaire-et-norme"><span class="header-section-number">8.3.1</span> Produit scalaire et norme</h3>
+<div id="exr-08-ps-colonnes" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.1</strong></span> (Produit scalaire canonique sur <span class="math inline">\(\mathcal{M}_{n,1}(\mathbb{R})\)</span>). Pour <span class="math inline">\(X,Y \in \mathcal{M}_{n,1}(\mathbb{R})\)</span>, on pose</p>
+<p><span class="math display">\[\langle X,Y \rangle = X^T Y.\]</span></p>
+<ol type="1">
+<li><p>Montrer que l’on définit ainsi un produit scalaire sur <span class="math inline">\(\mathcal{M}_{n,1}(\mathbb{R})\)</span>.</p></li>
+<li><p>Calculer le produit scalaire de <span class="math inline">\(\begin{pmatrix} -1\\ 1\\ 0 \end{pmatrix}\)</span> et <span class="math inline">\(\begin{pmatrix} 2\\ -3\\ 4 \end{pmatrix}\)</span>.</p></li>
+<li><p>Montrer que si <span class="math inline">\(A \in \mathcal{M}_n(\mathbb{R})\)</span>, alors pour tout <span class="math inline">\(X,Y \in \mathcal{M}_{n,1}(\mathbb{R})\)</span>,</p></li>
+</ol>
+<p><span class="math display">\[\langle AX,Y \rangle = \langle X, A^T Y \rangle.\]</span></p>
+</div>
+<div id="exr-08-ps-mat" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.2</strong></span> (Produit scalaire canonique sur <span class="math inline">\(\mathcal{M}_{n,p}(\mathbb{R})\)</span>). Pour <span class="math inline">\(A,B \in \mathcal{M}_{n,p}(\mathbb{R})\)</span>, on pose</p>
+<p><span class="math display">\[\langle A,B \rangle = \mathrm{Tr}(A^T B).\]</span></p>
+<ol type="1">
+<li>Montrer que pour tout <span class="math inline">\(A,B \in \mathcal{M}_{n,p}(\mathbb{R})\)</span>,</li>
+</ol>
+<p><span class="math display">\[\langle A,B \rangle =
+\sum_{\substack{1 \leqslant i \leqslant n\\ 1 \leqslant j \leqslant p}}
+a_{ij}b_{ij},\]</span></p>
+<p>où <span class="math inline">\(A = (a_{ij})\)</span> et <span class="math inline">\(B = (b_{ij})\)</span>.</p>
+<ol start="2" type="1">
+<li><p>Montrer que l’on définit ainsi un produit scalaire sur <span class="math inline">\(\mathcal{M}_{n,p}(\mathbb{R})\)</span>.</p></li>
+<li><p>Déterminer le produit scalaire des matrices <span class="math inline">\(\begin{pmatrix} 1 &amp; -1\\ 2 &amp; 0 \end{pmatrix}\)</span> et <span class="math inline">\(\begin{pmatrix} 3 &amp; -4\\ -1 &amp; 2 \end{pmatrix}\)</span>, ainsi que leur norme.</p></li>
+</ol>
+</div>
+<div id="exr-08-ps-legendre" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.3</strong></span> (Un produit scalaire intégral). Pour <span class="math inline">\(P,Q \in \mathbb{R}[X]\)</span>, on pose</p>
+<p><span class="math display">\[(P \mid Q) = \int_{-1}^{1} P(t)Q(t)\,dt.\]</span></p>
+<ol type="1">
+<li><p>Montrer que l’on définit ainsi un produit scalaire sur <span class="math inline">\(\mathbb{R}[X]\)</span>.</p></li>
+<li><p>Déterminer le produit scalaire des polynômes <span class="math inline">\(X\)</span> et <span class="math inline">\(1+X\)</span>, ainsi que la norme du polynôme constant égal à <span class="math inline">\(1\)</span>.</p></li>
+</ol>
+</div>
+<div id="exr-08-ps-interpolation" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.4</strong></span> (Un produit scalaire sur <span class="math inline">\(\mathbb{R}_n[X]\)</span>). Soient <span class="math inline">\(x_0,\dots,x_n\)</span> des réels deux à deux distincts. Pour <span class="math inline">\(P,Q \in \mathbb{R}_n[X]\)</span>, on pose</p>
+<p><span class="math display">\[\varphi(P,Q) = \sum_{i=0}^{n} P(x_i)Q(x_i).\]</span></p>
+<ol type="1">
+<li><p>Montrer que <span class="math inline">\(\varphi\)</span> définit un produit scalaire sur <span class="math inline">\(\mathbb{R}_n[X]\)</span>.</p></li>
+<li><p>Est-ce que <span class="math inline">\(\varphi\)</span> définit un produit scalaire sur <span class="math inline">\(\mathbb{R}[X]\)</span> ?</p></li>
+</ol>
+</div>
+<div id="exr-08-polarisation" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.5</strong></span> (Identité de polarisation). Soit <span class="math inline">\((E,\varphi)\)</span> un espace préhilbertien réel, de norme associée <span class="math inline">\(\lVert \cdot \rVert\)</span>. Montrer que</p>
+<p><span class="math display">\[\forall u,v \in E,\quad
+\varphi(u,v) = \frac{1}{4}\left(\lVert u+v \rVert^2 - \lVert u-v \rVert^2\right).\]</span></p>
+</div>
+<div id="exr-08-parallelogramme" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.6</strong></span> (Identité du parallélogramme). Soit <span class="math inline">\((E,\varphi)\)</span> un espace préhilbertien réel, de norme associée <span class="math inline">\(\lVert \cdot \rVert\)</span>. Montrer que</p>
+<p><span class="math display">\[\forall x,y \in E,\quad
+2\left(\lVert x \rVert^2 + \lVert y \rVert^2\right) =
+\lVert x+y \rVert^2 + \lVert x-y \rVert^2.\]</span></p>
+</div>
+<div id="exr-08-cs-fonctions" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.7</strong></span> (Inégalité de Cauchy-Schwarz pour les fonctions). Soit <span class="math inline">\(E\)</span> l’ensemble des fonctions continues sur <span class="math inline">\([0,1]\)</span>, à valeurs réelles. Pour <span class="math inline">\(f,g \in E\)</span>, on pose</p>
+<p><span class="math display">\[(f \mid g) = \int_0^1 f(t)g(t)\,dt.\]</span></p>
+<ol type="1">
+<li><p>Montrer que l’on définit ainsi un produit scalaire sur <span class="math inline">\(E\)</span>.</p></li>
+<li><p>En déduire que pour toutes fonctions <span class="math inline">\(f,g\)</span> continues sur <span class="math inline">\([0,1]\)</span>, on a</p></li>
+</ol>
+<p><span class="math display">\[\left|\int_0^1 f(t)g(t)\,dt\right| \leqslant
+\left(\int_0^1 f(t)^2\,dt\right)^{1/2}
+\left(\int_0^1 g(t)^2\,dt\right)^{1/2}.\]</span></p>
+</div>
+<div id="exr-08-cs-matrices" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.8 (<span class="math inline">\(\star\)</span>)</strong></span> On munit <span class="math inline">\(\mathcal{M}_n(\mathbb{R})\)</span> de son produit scalaire canonique et de la norme <span class="math inline">\(\lVert \cdot \rVert\)</span> associée.</p>
+<ol type="1">
+<li>Montrer que pour tout <span class="math inline">\(n\)</span>-uplet <span class="math inline">\((x_k)_{1 \leqslant k \leqslant n}\)</span> et <span class="math inline">\((y_k)_{1 \leqslant k \leqslant n}\)</span> de réels, on a</li>
+</ol>
+<p><span class="math display">\[\left(\sum_{k=1}^n x_k y_k\right)^2 \leqslant
+\left(\sum_{k=1}^n x_k^2\right)\left(\sum_{k=1}^n y_k^2\right).\]</span></p>
+<ol start="2" type="1">
+<li>En déduire que pour toutes matrices <span class="math inline">\(A,B \in \mathcal{M}_n(\mathbb{R})\)</span>, on a <span class="math inline">\(\lVert AB \rVert \leqslant \lVert A \rVert \cdot \lVert B \rVert\)</span>.</li>
+</ol>
+</div>
+</section>
+<section id="orthogonalité" class="level3" data-number="8.3.2">
+<h3 data-number="8.3.2" class="anchored" data-anchor-id="orthogonalité"><span class="header-section-number">8.3.2</span> Orthogonalité</h3>
+<div id="exr-08-gs-plan" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.9</strong></span> (Gram-Schmidt). Déterminer une base orthonormale du plan vectoriel de <span class="math inline">\(\mathbb{R}^3\)</span> engendré par les vecteurs <span class="math inline">\(u = (1,-1,0)\)</span>, <span class="math inline">\(v = (1,2,3)\)</span> et <span class="math inline">\(w = (0,1,3)\)</span>.</p>
+</div>
+<div id="exr-08-gs-pol" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.10</strong></span> (Gram-Schmidt). Déterminer une base orthonormée de <span class="math inline">\(\mathbb{R}_2[X]\)</span> pour le produit scalaire introduit dans l’<a href="#exr-08-ps-legendre" class="quarto-xref">Exercice&nbsp;<span>8.3</span></a>.</p>
+</div>
+<div id="exr-08-sym-antisym" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.11</strong></span> Montrer que les sous-espaces <span class="math inline">\(\mathcal{S}_n(\mathbb{R})\)</span> et <span class="math inline">\(\mathcal{A}_n(\mathbb{R})\)</span> sont orthogonaux.</p>
+</div>
+<div id="exr-08-orth-m2" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.12</strong></span> Déterminer l’orthogonal du sous-espace vectoriel</p>
+<p><span class="math display">\[F = \left\{
+\begin{pmatrix} a &amp; b\\ -b &amp; a \end{pmatrix},\ a,b \in \mathbb{R}
+\right\}\]</span></p>
+<p>de <span class="math inline">\(\mathcal{M}_2(\mathbb{R})\)</span>.</p>
+</div>
+<div id="exr-08-orth-trace-nulle" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.13</strong></span> Déterminer l’orthogonal de l’hyperplan <span class="math inline">\(H\)</span> des matrices de trace nulle de <span class="math inline">\(\mathcal{M}_n(\mathbb{R})\)</span>.</p>
+</div>
+</section>
+<section id="projection-orthogonale-sur-un-sous-espace-de-dimension-finie" class="level3" data-number="8.3.3">
+<h3 data-number="8.3.3" class="anchored" data-anchor-id="projection-orthogonale-sur-un-sous-espace-de-dimension-finie"><span class="header-section-number">8.3.3</span> Projection orthogonale sur un sous-espace de dimension finie</h3>
+<div id="exr-08-proj-droite" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.14</strong></span> (Projection orthogonale sur une droite). Soit <span class="math inline">\(u\)</span> un vecteur unitaire de <span class="math inline">\(\mathcal{M}_{n,1}(\mathbb{R})\)</span>. On note <span class="math inline">\(p\)</span> la projection orthogonale sur la droite engendrée par <span class="math inline">\(u\)</span>.</p>
+<ol type="1">
+<li><p>Montrer que la matrice de <span class="math inline">\(p\)</span> dans la base canonique de <span class="math inline">\(\mathcal{M}_{n,1}(\mathbb{R})\)</span> est <span class="math inline">\(uu^T\)</span>.</p></li>
+<li><p>Vérifier que <span class="math inline">\((uu^T)^2 = uu^T\)</span>.</p></li>
+<li><p>Quel est le rang de la matrice <span class="math inline">\(uu^T\)</span> ? Déterminer son image et son noyau.</p></li>
+</ol>
+</div>
+<div id="exr-08-proj-plan" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.15</strong></span> Déterminer la matrice de la projection orthogonale sur le sous-espace vectoriel de <span class="math inline">\(\mathcal{M}_{3,1}(\mathbb{R})\)</span> engendré par les vecteurs <span class="math inline">\(u = \begin{pmatrix} 1\\ 1\\ 0 \end{pmatrix}\)</span> et <span class="math inline">\(v = \begin{pmatrix} 1\\ 0\\ 1 \end{pmatrix}\)</span>.</p>
+</div>
+<div id="exr-08-distance-plan" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.16</strong></span> (Distance à un plan de <span class="math inline">\(\mathbb{R}^3\)</span>). Déterminer la distance du point <span class="math inline">\(b = (1,2,-2)\)</span> au plan d’équation <span class="math inline">\(x + 2y - z = 0\)</span>.</p>
+</div>
+<div id="exr-08-minimisation" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.17</strong></span> (Un problème de minimisation). Le but de cet exercice est de déterminer</p>
+<p><span class="math display">\[\inf_{a,b \in \mathbb{R}} \int_0^1 (t^2 - at - b)^2\,dt.\]</span></p>
+<p>On se place pour cela sur l’espace vectoriel <span class="math inline">\(\mathbb{R}[X]\)</span> et on définit, pour <span class="math inline">\(P,Q \in \mathbb{R}[X]\)</span>,</p>
+<p><span class="math display">\[\langle P,Q \rangle = \int_0^1 P(t)Q(t)\,dt.\]</span></p>
+<ol type="1">
+<li><p>Montrer que <span class="math inline">\(\langle \cdot, \cdot \rangle\)</span> définit un produit scalaire sur <span class="math inline">\(\mathbb{R}[X]\)</span>.</p></li>
+<li><p>Montrer que</p></li>
+</ol>
+<p><span class="math display">\[\inf_{a,b \in \mathbb{R}^2} \int_0^1 (t^2 - at - b)^2\,dt
+= d\bigl(X^2, \mathbb{R}_1[X]\bigr)^2.\]</span></p>
+<ol start="3" type="1">
+<li>En déduire que l’infimum est un minimum, atteint pour un unique couple <span class="math inline">\((a,b) \in \mathbb{R}^2\)</span>, que l’on déterminera.</li>
+</ol>
+</div>
+<div id="exr-08-moindres-carres" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.18 (<span class="math inline">\(\star\)</span>)</strong></span> (Solution au sens des moindres carrés). On considère un système linéaire</p>
+<p><span class="math display">\[Ax = b \tag{S}\]</span></p>
+<p>d’inconnue <span class="math inline">\(x \in \mathcal{M}_{p,1}(\mathbb{R})\)</span>, avec <span class="math inline">\(A \in \mathcal{M}_{n,p}(\mathbb{R})\)</span> et <span class="math inline">\(b \in \mathcal{M}_{n,1}(\mathbb{R})\)</span>.</p>
+<ol type="1">
+<li>Justifier qu’il existe un unique vecteur <span class="math inline">\(b^{\star} \in \operatorname{Im}(A)\)</span> tel que</li>
+</ol>
+<p><span class="math display">\[\forall x \in \mathcal{M}_{p,1}(\mathbb{R}),\quad
+\lVert b^{\star} - b \rVert \leqslant \lVert Ax - b \rVert,\]</span></p>
+<p>et le décrire en termes de projection orthogonale.</p>
+<p>On suppose par la suite que <span class="math inline">\(\ker(A) = \{0\}\)</span>.</p>
+<ol start="2" type="1">
+<li><p>Montrer qu’il existe un unique <span class="math inline">\(x^{\star} \in \mathcal{M}_{p,1}(\mathbb{R})\)</span> tel que <span class="math inline">\(Ax^{\star} = b^{\star}\)</span>.</p></li>
+<li><p>Montrer que pour tout <span class="math inline">\(y \in \mathcal{M}_{p,1}(\mathbb{R})\)</span>, on a <span class="math inline">\((Ay)^T(Ax^{\star} - b) = 0\)</span>.</p></li>
+<li><p>En déduire que pour tout <span class="math inline">\(y \in \mathcal{M}_{p,1}(\mathbb{R})\)</span>, <span class="math inline">\(y^T(A^T A x^{\star} - A^T b) = 0\)</span>.</p></li>
+<li><p>En déduire que <span class="math inline">\(x^{\star}\)</span> est l’unique solution du système <span class="math inline">\(A^T A x = A^T b\)</span>.</p></li>
+</ol>
+</div>
+<div id="exr-08-regression" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.19</strong></span> (Droite de régression linéaire). On considère un ensemble de mesures <span class="math inline">\((t_i, y_i)\)</span> réalisées sur un système modélisé par une relation affine du type <span class="math inline">\(y(t) = C + Dt\)</span>. On cherche à estimer les paramètres <span class="math inline">\(C\)</span> et <span class="math inline">\(D\)</span>. Puisque les mesures sont entachées d’erreurs, le système</p>
+<p><span class="math display">\[\left\{
+\begin{array}{c}
+    C + Dt_1 = y_1,\\
+    C + Dt_2 = y_2,\\
+    \vdots\\
+    C + Dt_n = y_n
+\end{array}
+\right.\]</span></p>
+<p>n’admet en général pas de solution. Déterminer alors, à l’aide de l’<a href="#exr-08-moindres-carres" class="quarto-xref">Exercice&nbsp;<span>8.18</span></a>, l’approximation au sens des moindres carrés des paramètres <span class="math inline">\(C\)</span> et <span class="math inline">\(D\)</span>.</p>
+</div>
+</section>
+<section id="problèmes-divers" class="level3" data-number="8.3.4">
+<h3 data-number="8.3.4" class="anchored" data-anchor-id="problèmes-divers"><span class="header-section-number">8.3.4</span> Problèmes divers</h3>
+<div id="exr-08-tchebychev" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.20 (<span class="math inline">\(\star\)</span>)</strong></span> (Polynômes de Tchebychev). On considère la suite de polynômes <span class="math inline">\((T_n)_{n \in
+\mathbb{N}}\)</span> définie par <span class="math inline">\(T_0 = 1\)</span>, <span class="math inline">\(T_1 = X\)</span> et</p>
+<p><span class="math display">\[\forall n \in \mathbb{N},\quad T_{n+2} = 2X T_{n+1} - T_n.\]</span></p>
+<ol type="1">
+<li><p>Calculer <span class="math inline">\(T_2\)</span> et <span class="math inline">\(T_3\)</span>.</p></li>
+<li><p>Préciser le degré de <span class="math inline">\(T_n\)</span> ainsi que son coefficient dominant.</p></li>
+<li><p>À l’aide du changement de variable <span class="math inline">\(t = \cos(\theta)\)</span>, montrer que pour tout <span class="math inline">\(P \in \mathbb{R}[X]\)</span>, l’intégrale <span class="math inline">\(\displaystyle \int_{-1}^1 \frac{P(t)}{\sqrt{1-t^2}}\,dt\)</span> est bien définie.</p></li>
+<li><p>Montrer que l’application</p></li>
+</ol>
+<p><span class="math display">\[\forall P,Q \in \mathbb{R}[X],\quad
+\langle P,Q \rangle = \int_{-1}^1 \frac{P(t)Q(t)}{\sqrt{1-t^2}}\,dt\]</span></p>
+<p>définit un produit scalaire sur <span class="math inline">\(\mathbb{R}[X]\)</span>.</p>
+<ol start="5" type="1">
+<li><p>Montrer que pour tout <span class="math inline">\(n \in \mathbb{N}\)</span> et <span class="math inline">\(\theta \in \mathbb{R}\)</span>, <span class="math inline">\(T_n(\cos(\theta)) = \cos(n\theta)\)</span>.</p></li>
+<li><p>En déduire que la famille <span class="math inline">\((T_n)_{n \in \mathbb{N}}\)</span> est orthogonale pour le produit scalaire <span class="math inline">\(\langle \cdot, \cdot \rangle\)</span>.</p></li>
+<li><p>Montrer que <span class="math inline">\(T_n\)</span> est orthogonal à tout polynôme de degré inférieur ou égal à <span class="math inline">\(n-1\)</span>.</p></li>
+</ol>
+</div>
+<div id="exr-08-legendre" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.21 (<span class="math inline">\(\star\)</span>)</strong></span> (Polynômes de Legendre). On se place sur l’espace vectoriel <span class="math inline">\(E = \mathbb{R}[X]\)</span>. Pour <span class="math inline">\(P,Q \in E\)</span>, on pose</p>
+<p><span class="math display">\[(P \mid Q) = \int_{-1}^{1} P(t)Q(t)\,dt.\]</span></p>
+<ol type="1">
+<li><p>Montrer que l’on définit ainsi un produit scalaire sur <span class="math inline">\(E\)</span>.</p></li>
+<li><p>La base canonique de <span class="math inline">\(E\)</span> est-elle orthonormée pour <span class="math inline">\((\cdot \mid \cdot)\)</span> ?</p></li>
+</ol>
+<p>Pour tout <span class="math inline">\(n \in \mathbb{N}\)</span>, on pose</p>
+<p><span class="math display">\[L_n = \frac{1}{2^n n!}\bigl((X^2-1)^n\bigr)^{(n)}.\]</span></p>
+<ol start="3" type="1">
+<li><p>Calculer <span class="math inline">\(L_0\)</span>, <span class="math inline">\(L_1\)</span> et <span class="math inline">\(L_2\)</span>.</p></li>
+<li><p>Montrer que <span class="math inline">\(L_n\)</span> est un polynôme de degré <span class="math inline">\(n\)</span>, orthogonal à tout polynôme <span class="math inline">\(P \in \mathbb{R}_{n-1}[X]\)</span>. <em>On pourra procéder par intégrations par parties successives.</em></p></li>
+<li><p>Déterminer le projeté orthogonal de <span class="math inline">\(X^3\)</span> sur <span class="math inline">\(\mathbb{R}_2[X]\)</span>.</p></li>
+<li><p>En déduire le minimum de <span class="math inline">\(\int_{-1}^1 (t^3 - at^2 - bt - c)^2\,dt\)</span> lorsque <span class="math inline">\(a,b,c\)</span> parcourent <span class="math inline">\(\mathbb{R}\)</span>.</p></li>
+</ol>
+</div>
+<div id="exr-08-l2" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercice 8.22 (<span class="math inline">\(\star\)</span>)</strong></span> (L’espace <span class="math inline">\(\ell^2(\mathbb{N})\)</span>). On considère l’ensemble <span class="math inline">\(\ell^2(\mathbb{N})\)</span> des suites réelles <span class="math inline">\((u_n)_{n \in \mathbb{N}}\)</span> telles que la série <span class="math inline">\(\sum u_n^2\)</span> converge.</p>
+<ol type="1">
+<li><p>Soit <span class="math inline">\((u_n)\)</span> et <span class="math inline">\((v_n)\)</span> deux suites de <span class="math inline">\(\ell^2(\mathbb{N})\)</span>.</p>
+<ol type="a">
+<li><p>Montrer que pour tout <span class="math inline">\(a,b \in \mathbb{R}\)</span>, <span class="math inline">\(|ab| \leqslant \frac{1}{2}(a^2 + b^2)\)</span>.</p></li>
+<li><p>En déduire que la série <span class="math inline">\(\sum u_n v_n\)</span> converge.</p></li>
+</ol></li>
+<li><ol type="a">
+<li><p>Montrer que <span class="math inline">\(\ell^2(\mathbb{N})\)</span> est un <span class="math inline">\(\mathbb{R}\)</span>-espace vectoriel.</p></li>
+<li><p>Pour <span class="math inline">\((u_n)\)</span>, <span class="math inline">\((v_n)\)</span> dans <span class="math inline">\(\ell^2(\mathbb{N})\)</span>, on pose <span class="math inline">\(\langle (u_n), (v_n) \rangle = \sum_{n=0}^{+\infty} u_n v_n\)</span>. Montrer que cette application est bien définie et que c’est un produit scalaire sur <span class="math inline">\(\ell^2(\mathbb{N})\)</span>.</p></li>
+</ol></li>
+</ol>
+</div>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copié");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copié");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Code défilable","output":"Sortie défilable"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./07-equations-differentielles.html" class="pagination-link" aria-label="Équations différentielles linéaires">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Équations différentielles linéaires</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./colles.html" class="pagination-link" aria-label="Programmes de colle">
+        <span class="nav-page-text">Programmes de colle</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

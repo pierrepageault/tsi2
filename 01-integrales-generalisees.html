@@ -213,6 +213,12 @@ window.Quarto = {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./08-espaces-prehilbertiens-reels.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Espaces préhilbertiens réels</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./colles.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Programmes de colle</span></a>
   </div>
@@ -300,8 +306,8 @@ Figure&nbsp;1.1: La définition initiale de Riemann de l’intégrale à l’aid
 </div>
 <p>L’énoncé moderne correspondant est le suivant:</p>
 <div id="def-somme-riemann" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 1.1 (Sommes de Riemann)</strong></span> Soit <span class="math inline">\(f:[a,b] \to \mathbb{R}\)</span> une fonction continue sur <span class="math inline">\([a,b]\)</span>, avec <span class="math inline">\(a,b \in
-\mathbb{R}\)</span>, <span class="math inline">\(a \leqslant b\)</span>. Pour tout <span class="math inline">\(n \geqslant 1\)</span>, on définit</p>
+<p><span class="theorem-title"><strong>Définition 1.1</strong></span> Soit <span class="math inline">\(f:[a,b] \to \mathbb{R}\)</span> une fonction continue sur <span class="math inline">\([a,b]\)</span>, avec <span class="math inline">\(a,b \in
+\mathbb{R}\)</span>, <span class="math inline">\(a \leqslant b\)</span>. Pour tout <span class="math inline">\(n \geqslant 1\)</span>, on définit les <strong>sommes de Riemann</strong></p>
 <p><span class="math display">\[
     U_{n} = \frac{b-a}{n}\sum_{k=0}^{n-1}f \left(a + k \frac{b-a}{n}\right)
 \]</span></p>
@@ -372,7 +378,7 @@ Astuce
 <h3 data-number="1.1.2" class="anchored" data-anchor-id="convergence-dune-intégrale-généralisée"><span class="header-section-number">1.1.2</span> Convergence d’une intégrale généralisée</h3>
 <p>Jusqu’à présent, on s’est seulement entendu sur le sens de la phrase “l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(I\)</span> est généralisée”. Nous n’avons pas attribué de <em>valeur numérique</em> à cette “intégrale”. C’est le rôle de la notion de <em>convergence</em>.</p>
 <div id="def-cv-integrale-intervalle-semi-ouvert" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 1.3 (Cas d’un intervalle semi ouvert à droite)</strong></span> Soit <span class="math inline">\(f:[a,b[ \to \mathbb{K}\)</span> une fonction continue. On dit que l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\([a,b[\)</span> <strong>converge</strong> si l’intégrale partielle <span class="math inline">\(\int_{a}^{x}f(t)dt\)</span> admet une limite <em>finie</em> quand <span class="math inline">\(x \to b^-\)</span>. On pose alors <span class="math display">\[
+<p><span class="theorem-title"><strong>Définition 1.3</strong></span> Soit <span class="math inline">\(f:[a,b[ \to \mathbb{K}\)</span> une fonction continue. On dit que l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\([a,b[\)</span> <strong>converge</strong> si l’intégrale partielle <span class="math inline">\(\int_{a}^{x}f(t)dt\)</span> admet une limite <em>finie</em> quand <span class="math inline">\(x \to b^-\)</span>. On pose alors <span class="math display">\[
 \boxed{
     \int_{a}^{b}f(t)dt \underset{\small \mathrm{def}}{=}\lim_{x \to b^-}
 \int_{a}^{x}f(t)dt}
@@ -525,7 +531,7 @@ Astuce&nbsp;1.1
 </div>
 <p>Une fois la convergence définie dans le cas d’intervalles semi ouverts, la relation de Chasles – que l’on veut valide pour les intégrales généralisées – suggère la définition suivante dans le cas d’un intervalle ouvert.</p>
 <div id="def-cv-intervalle-ouvert" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 1.4 (Cas d’un intervalle ouvert)</strong></span> Soit <span class="math inline">\(f:]a,b[ \to \mathbb{K}\)</span> une fonction continue. On dit que l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(]a,b[\)</span> <strong>converge</strong> si elle converge <strong>en <span class="math inline">\(\boldsymbol{a}\)</span></strong> <em>et</em> en <strong>en <span class="math inline">\(\boldsymbol{b}\)</span></strong>, c.-à.d s’il existe un réel <span class="math inline">\(c \in ]a,b[\)</span>, tel que les <em>deux</em> intégrales <span class="math inline">\(\int_{a}^{c}f(t)dt\)</span> et <span class="math inline">\(\int_{c}^{b}f(t)dt\)</span> convergent. On pose alors</p>
+<p><span class="theorem-title"><strong>Définition 1.4</strong></span> Soit <span class="math inline">\(f:]a,b[ \to \mathbb{K}\)</span> une fonction continue. On dit que l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(]a,b[\)</span> <strong>converge</strong> si elle converge <strong>en <span class="math inline">\(\boldsymbol{a}\)</span></strong> <em>et</em> en <strong>en <span class="math inline">\(\boldsymbol{b}\)</span></strong>, c.-à.d s’il existe un réel <span class="math inline">\(c \in ]a,b[\)</span>, tel que les <em>deux</em> intégrales <span class="math inline">\(\int_{a}^{c}f(t)dt\)</span> et <span class="math inline">\(\int_{c}^{b}f(t)dt\)</span> convergent. On pose alors</p>
 <p><span class="math display">\[
 \int_{a}^{b}f(t)dt \underset{\mathrm{def}}{=}
 \int_{a}^{c}f(t)dt + \int_{c}^{b}f(t)dt.
@@ -644,8 +650,8 @@ Note&nbsp;1.5
 <div id="thm-comparaison-relation-leqslant" class="theorem">
 <p><span class="theorem-title"><strong>Théorème 1.1 (Comparaison à l’aide de la relation <span class="math inline">\(\leqslant\)</span> pour les fonctions positives)</strong></span> Soient <span class="math inline">\(f,g:I\to \mathbb{R}\)</span> des fonctions continues sur <span class="math inline">\(I\)</span>. On suppose que</p>
 <ol type="1">
-<li><span class="math inline">\(\forall t \in I,\ 0 \leqslant f(t) \leqslant g(t),\)</span></li>
-<li>l’intégrale de <span class="math inline">\(g\)</span> sur <span class="math inline">\(I\)</span> converge.</li>
+<li><p><span class="math inline">\(\forall t \in I,\ 0 \leqslant f(t) \leqslant g(t),\)</span></p></li>
+<li><p>l’intégrale de <span class="math inline">\(g\)</span> sur <span class="math inline">\(I\)</span> converge.</p></li>
 </ol>
 <p>Alors l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(I\)</span> converge.</p>
 </div>
@@ -773,17 +779,17 @@ Note&nbsp;1.7: Rappels sur les relations de comparaison
 <div class="callout-body-container callout-body">
 <p>Soient <span class="math inline">\(f,g:I \to \mathbb{K}\)</span> et <span class="math inline">\(\alpha\)</span> une extrémité ouverte de <span class="math inline">\(I\)</span>. On suppose que <span class="math inline">\(f\)</span> et <span class="math inline">\(g\)</span> ne s’annulent pas au voisinage de <span class="math inline">\(\alpha\)</span>. On dit que</p>
 <ol type="1">
-<li>la fonction <span class="math inline">\(f\)</span> est <strong>négligeable</strong> devant <span class="math inline">\(g\)</span> au voisinage de <span class="math inline">\(\alpha\)</span>, et on note <span class="math inline">\(f = o_{\alpha}(g)\)</span>, si <span class="math display">\[
+<li><p>la fonction <span class="math inline">\(f\)</span> est <strong>négligeable</strong> devant <span class="math inline">\(g\)</span> au voisinage de <span class="math inline">\(\alpha\)</span>, et on note <span class="math inline">\(f = o_{\alpha}(g)\)</span>, si <span class="math display">\[
 \left|\frac{f(t)}{g(t)}\right|\underset{\substack{t \to \alpha \\ t \in I}}{\longrightarrow} 0,
-\]</span></li>
-<li>la fonction <span class="math inline">\(f\)</span> est <strong>dominée</strong> par <span class="math inline">\(g\)</span> au voisinage de <span class="math inline">\(\alpha\)</span>, et on note <span class="math inline">\(f = O_{\alpha}(g)\)</span>, si le quotient <span class="math inline">\(f/g\)</span> est borné au voisinage de <span class="math inline">\(\alpha\)</span>, i.e.&nbsp;s’il existe un voisinage <span class="math inline">\(V\)</span> de <span class="math inline">\(\alpha\)</span> dans <span class="math inline">\(I\)</span> et une constante <span class="math inline">\(M \geqslant 0\)</span> tels que<br>
+\]</span></p></li>
+<li><p>la fonction <span class="math inline">\(f\)</span> est <strong>dominée</strong> par <span class="math inline">\(g\)</span> au voisinage de <span class="math inline">\(\alpha\)</span>, et on note <span class="math inline">\(f = O_{\alpha}(g)\)</span>, si le quotient <span class="math inline">\(f/g\)</span> est borné au voisinage de <span class="math inline">\(\alpha\)</span>, i.e.&nbsp;s’il existe un voisinage <span class="math inline">\(V\)</span> de <span class="math inline">\(\alpha\)</span> dans <span class="math inline">\(I\)</span> et une constante <span class="math inline">\(M \geqslant 0\)</span> tels que<br>
 <span class="math display">\[
 \forall t \in V,\ \left|\frac{f(t)}{g(t)}\right|\leqslant M
-\]</span></li>
-<li>la fonction <span class="math inline">\(f\)</span> est <strong>équivalente</strong> à <span class="math inline">\(g\)</span> en <span class="math inline">\(\alpha\)</span>, et on note <span class="math inline">\(f
+\]</span></p></li>
+<li><p>la fonction <span class="math inline">\(f\)</span> est <strong>équivalente</strong> à <span class="math inline">\(g\)</span> en <span class="math inline">\(\alpha\)</span>, et on note <span class="math inline">\(f
   \underset{\alpha}{\sim}g\)</span>, si <span class="math display">\[
 \left|\frac{f(t)}{g(t)}\right|\underset{\substack{t \to \alpha \\ t \in I}}{\longrightarrow} 1.
-\]</span></li>
+\]</span></p></li>
 </ol>
 </div>
 </div>
@@ -812,8 +818,8 @@ Astuce&nbsp;1.3
 <p><span class="theorem-title"><strong>Théorème 1.4 (Intégrales de Riemann)</strong></span> Soit <span class="math inline">\(\alpha \in \mathbb{R}\)</span>. Alors la fonction <span class="math inline">\(t \mapsto
 \frac{1}{t^{\alpha}}\)</span> est</p>
 <ol type="1">
-<li>intégrable au voisinage de <span class="math inline">\(0\)</span> ssi <span class="math inline">\(\alpha&lt;1\)</span>,</li>
-<li>intégrable au voisinage de <span class="math inline">\(+\infty\)</span> ssi <span class="math inline">\(\alpha&gt;1\)</span>.</li>
+<li><p>intégrable au voisinage de <span class="math inline">\(0\)</span> ssi <span class="math inline">\(\alpha&lt;1\)</span>,</p></li>
+<li><p>intégrable au voisinage de <span class="math inline">\(+\infty\)</span> ssi <span class="math inline">\(\alpha&gt;1\)</span>.</p></li>
 </ol>
 </div>
 <div id="fig-riemann" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -1003,12 +1009,12 @@ Astuce
 <div id="prp-proprietes-integrale-generalise" class="theorem proposition">
 <p><span class="theorem-title"><strong>Proposition 1.6 (Propriétés des intégrales convergentes)</strong></span> Soient <span class="math inline">\(f,g:I \to \mathbb{K}\)</span> des fonctions continues sur <span class="math inline">\(I\)</span>. On suppose que les intégrales de <span class="math inline">\(f\)</span> et <span class="math inline">\(g\)</span> sur <span class="math inline">\(I\)</span> <em>convergent</em>. Alors</p>
 <ol type="1">
-<li>pour tout <span class="math inline">\(\lambda \in \mathbb{K}\)</span>, l’intégrale de <span class="math inline">\(f+\lambda g\)</span> sur <span class="math inline">\(I\)</span> converge et <span class="math display">\[ \int_I (f + \lambda g) = \int_I f + \lambda \int_I g, \quad
-\textit{(linéarité de l'intégrale)} \]</span></li>
-<li>la <em>relation de Chasles</em> est vérifiée pour tout point <span class="math inline">\(c\)</span> de <span class="math inline">\(I\)</span>, <span class="math inline">\(\quad
-\textit{(relation de Chasles)}\)</span></li>
-<li>si <span class="math inline">\(\mathbb{K}=\mathbb{R}\)</span> et si <span class="math inline">\(f \leqslant g\)</span> sur <span class="math inline">\(I\)</span>, alors <span class="math display">\[ \int_I f
-\leqslant \int_I g, \quad \textit{(croissance de l'intégrale)}. \]</span></li>
+<li><p>pour tout <span class="math inline">\(\lambda \in \mathbb{K}\)</span>, l’intégrale de <span class="math inline">\(f+\lambda g\)</span> sur <span class="math inline">\(I\)</span> converge et <span class="math display">\[ \int_I (f + \lambda g) = \int_I f + \lambda \int_I g, \quad
+\textit{(linéarité de l'intégrale)} \]</span></p></li>
+<li><p>la <em>relation de Chasles</em> est vérifiée pour tout point <span class="math inline">\(c\)</span> de <span class="math inline">\(I\)</span>, <span class="math inline">\(\quad
+\textit{(relation de Chasles)}\)</span></p></li>
+<li><p>si <span class="math inline">\(\mathbb{K}=\mathbb{R}\)</span> et si <span class="math inline">\(f \leqslant g\)</span> sur <span class="math inline">\(I\)</span>, alors <span class="math display">\[ \int_I f
+\leqslant \int_I g, \quad \textit{(croissance de l'intégrale)}. \]</span></p></li>
 </ol>
 </div>
 <div id="rem-positivite" class="proof remark">
@@ -1044,9 +1050,9 @@ Note&nbsp;1.9: Intégration par parties
 <div class="callout-body-container callout-body">
 <p>Concernant l’intégration par parties, il n’y a pas (en TSI) d’énoncé propre aux intégrales généralisées. Il faudra systématiquement :</p>
 <ol type="1">
-<li>revenir à une intégrale partielle,</li>
-<li>effectuer une intégration par parties classique,</li>
-<li>passer à la limite pour obtenir un résultat sur des intégrales généralisées.</li>
+<li><p>revenir à une intégrale partielle,</p></li>
+<li><p>effectuer une intégration par parties classique,</p></li>
+<li><p>passer à la limite pour obtenir un résultat sur des intégrales généralisées.</p></li>
 </ol>
 </div>
 </div>
@@ -1124,8 +1130,8 @@ Avertissement&nbsp;1.4
 <div id="thm-changement-de-variable" class="theorem">
 <p><span class="theorem-title"><strong>Théorème 1.8 (Changement de variable)</strong></span> Soit <span class="math inline">\(\varphi:I \to J\)</span> une bijection de classe <span class="math inline">\(C^{1}\)</span> entre deux intervalles <span class="math inline">\(I\)</span> et <span class="math inline">\(J\)</span> de <span class="math inline">\(\mathbb{R}\)</span>. Soit <span class="math inline">\(f:J \to \mathbb{R}\)</span> une fonction continue. Alors</p>
 <ol type="1">
-<li>les intégrales <span class="math inline">\(\int_{J}f(x)dx\)</span> et <span class="math inline">\(\int_{I}f\bigl(\varphi(t)\bigr)|\varphi'(t)|dt\)</span> ont <em>même nature</em>,</li>
-<li>elles sont <em>égales</em> en cas de convergence.</li>
+<li><p>les intégrales <span class="math inline">\(\int_{J}f(x)dx\)</span> et <span class="math inline">\(\int_{I}f\bigl(\varphi(t)\bigr)|\varphi'(t)|dt\)</span> ont <em>même nature</em>,</p></li>
+<li><p>elles sont <em>égales</em> en cas de convergence.</p></li>
 </ol>
 </div>
 <div id="nte-changement-de-variable" class="callout callout-style-default callout-note callout-titled">

@@ -213,6 +213,12 @@ window.Quarto = {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./08-espaces-prehilbertiens-reels.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Espaces préhilbertiens réels</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./colles.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Programmes de colle</span></a>
   </div>
@@ -247,7 +253,7 @@ window.Quarto = {
   </ul></li>
   <li><a href="#exercices" id="toc-exercices" class="nav-link" data-scroll-target="#exercices">Exercices</a>
   <ul class="collapse">
-  <li><a href="#déterminant-dune-matrice-carrée-1" id="toc-déterminant-dune-matrice-carrée-1" class="nav-link" data-scroll-target="#déterminant-dune-matrice-carrée-1"><span class="header-section-number">4.2.3</span> Déterminant d’une matrice carrée</a></li>
+  <li><a href="#déterminant-dune-matrice-carrée" id="toc-déterminant-dune-matrice-carrée" class="nav-link" data-scroll-target="#déterminant-dune-matrice-carrée"><span class="header-section-number">4.2.3</span> Déterminant d’une matrice carrée</a></li>
   <li><a href="#déterminant-dune-famille-de-vecteurs-dun-endomorphisme-1" id="toc-déterminant-dune-famille-de-vecteurs-dun-endomorphisme-1" class="nav-link" data-scroll-target="#déterminant-dune-famille-de-vecteurs-dun-endomorphisme-1"><span class="header-section-number">4.2.4</span> Déterminant d’une famille de vecteurs, d’un endomorphisme</a></li>
   <li><a href="#divers" id="toc-divers" class="nav-link" data-scroll-target="#divers"><span class="header-section-number">4.2.5</span> Divers</a></li>
   </ul></li>
@@ -287,7 +293,7 @@ window.Quarto = {
 <section id="définition" class="level3" data-number="4.1.1">
 <h3 data-number="4.1.1" class="anchored" data-anchor-id="définition"><span class="header-section-number">4.1.1</span> Définition</h3>
 <div id="def-determinant" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 4.1 (Déterminant d’une matrice carrée)</strong></span> Il existe une unique application <span class="math inline">\(\det :\mathcal{M}_{n}(\mathbb{K}) \to
+<p><span class="theorem-title"><strong>Définition 4.1</strong></span> Il existe une unique application <span class="math inline">\(\det :\mathcal{M}_{n}(\mathbb{K}) \to
 \mathbb{K}\)</span>, appelée <strong>déterminant</strong>, telle que :</p>
 <ol type="1">
 <li><p>le déterminant est linéaire par rapport à chaque colonne i.e.&nbsp;pour tout <span class="math inline">\(i
@@ -554,7 +560,7 @@ Note&nbsp;4.3
 <p><span class="theorem-title"><strong>Proposition 4.9</strong></span> Deux matrices semblables ont même déterminant.</p>
 </div>
 <div id="def-determinant-endomorphisme" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 4.2 (Déterminant d’un endomorphisme)</strong></span> Soit <span class="math inline">\(E\)</span> un espace vectoriel de dimension finie et <span class="math inline">\(f \in \mathcal{L}(E)\)</span>. Le <strong>déterminant</strong> de <span class="math inline">\(f\)</span>, noté <span class="math inline">\(\det f\)</span>, est le déterminant de n’importe quelle matrice représentant <span class="math inline">\(f\)</span> dans une base <span class="math inline">\(\mathcal{B}\)</span> de <span class="math inline">\(E\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 4.2</strong></span> Soit <span class="math inline">\(E\)</span> un espace vectoriel de dimension finie et <span class="math inline">\(f \in \mathcal{L}(E)\)</span>. Le <strong>déterminant</strong> de <span class="math inline">\(f\)</span>, noté <span class="math inline">\(\det f\)</span>, est le déterminant de n’importe quelle matrice représentant <span class="math inline">\(f\)</span> dans une base <span class="math inline">\(\mathcal{B}\)</span> de <span class="math inline">\(E\)</span>.</p>
 </div>
 <div id="cor-inversible" class="theorem corollary">
 <p><span class="theorem-title"><strong>Corollaire 4.1 (Déterminant et inversibilité)</strong></span> Si <span class="math inline">\(f\in \mathcal{L}(E)\)</span>, alors <span class="math inline">\(f \in \operatorname{GL}(E)\)</span> ssi <span class="math inline">\(\det f
@@ -568,7 +574,7 @@ Note&nbsp;4.3
 <h3 data-number="4.2.2" class="anchored" data-anchor-id="déterminant-dune-famille-de-vecteurs"><span class="header-section-number">4.2.2</span> Déterminant d’une famille de vecteurs</h3>
 <p>Dans un espace vectoriel de dimension finie, la notion de <em>coordonnées</em> dans une base permet de se ramener à des tableaux de nombres (des matrices). On l’utilise pour définir le déterminant d’une famille de vecteurs.</p>
 <div id="def-famille" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 4.3 (Déterminant d’une famille de vecteurs dans une base)</strong></span> Soit <span class="math inline">\(E\)</span> un <span class="math inline">\(\mathbb{K}\)</span>-espace vectoriel de dimension finie <span class="math inline">\(n\)</span> et <span class="math inline">\(\mathcal{B}\)</span> une base de <span class="math inline">\(E\)</span>. Soient <span class="math inline">\((v_{1},\dots,v_{n})\)</span> une famille de <span class="math inline">\(n\)</span> vecteurs de <span class="math inline">\(E\)</span>. Le <strong>déterminant dans la base <span class="math inline">\(\mathcal{B}\)</span></strong> des vecteurs <span class="math inline">\(v_{1},\dots,v_{n}\)</span> est le déterminant de la matrice <span class="math inline">\((V_{1},\dots,V_{n})\)</span> des <em>coordonnées</em> des vecteurs <span class="math inline">\(v_{i}\)</span> dans la base <span class="math inline">\(\mathcal{B}\)</span>. On le note <span class="math inline">\(\det_{\mathcal{B}}(v_{1},\dots,v_{n})\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 4.3</strong></span> Soit <span class="math inline">\(E\)</span> un <span class="math inline">\(\mathbb{K}\)</span>-espace vectoriel de dimension finie <span class="math inline">\(n\)</span> et <span class="math inline">\(\mathcal{B}\)</span> une base de <span class="math inline">\(E\)</span>. Soient <span class="math inline">\((v_{1},\dots,v_{n})\)</span> une famille de <span class="math inline">\(n\)</span> vecteurs de <span class="math inline">\(E\)</span>. Le <strong>déterminant dans la base <span class="math inline">\(\mathcal{B}\)</span></strong> des vecteurs <span class="math inline">\(v_{1},\dots,v_{n}\)</span> est le déterminant de la matrice <span class="math inline">\((V_{1},\dots,V_{n})\)</span> des <em>coordonnées</em> des vecteurs <span class="math inline">\(v_{i}\)</span> dans la base <span class="math inline">\(\mathcal{B}\)</span>. On le note <span class="math inline">\(\det_{\mathcal{B}}(v_{1},\dots,v_{n})\)</span>.</p>
 </div>
 <div id="exm-R3" class="theorem example">
 <p><span class="theorem-title"><strong>Exemple 4.4</strong></span> On considère les vecteurs <span class="math inline">\(u=(1,1,0)\)</span>, <span class="math inline">\(v = (0,1,1)\)</span> et <span class="math inline">\(w = (1,1,1)\)</span> de <span class="math inline">\(\mathbb{R}^{3}\)</span>. Puisque <span class="math inline">\(u = 1 \cdot e_{1}+1 \cdot e_{2}\)</span>, les coordonnées de <span class="math inline">\(u\)</span> dans la base canonique de <span class="math inline">\(\mathbb{R}^{3}\)</span> sont <span class="math inline">\(u^{T}=\begin{pmatrix}
@@ -628,8 +634,8 @@ Note&nbsp;4.4
 </section>
 <section id="exercices" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="exercices">Exercices</h2>
-<section id="déterminant-dune-matrice-carrée-1" class="level3" data-number="4.2.3">
-<h3 data-number="4.2.3" class="anchored" data-anchor-id="déterminant-dune-matrice-carrée-1"><span class="header-section-number">4.2.3</span> Déterminant d’une matrice carrée</h3>
+<section id="déterminant-dune-matrice-carrée" class="level3" data-number="4.2.3">
+<h3 data-number="4.2.3" class="anchored" data-anchor-id="déterminant-dune-matrice-carrée"><span class="header-section-number">4.2.3</span> Déterminant d’une matrice carrée</h3>
 <div id="exr-02-calcul" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercice 4.1</strong></span> (Calculs de déterminants). Calculer les déterminants des matrices suivantes :</p>
 <p><span class="math display">\[
