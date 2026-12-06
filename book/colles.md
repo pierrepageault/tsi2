@@ -145,3 +145,18 @@ l'approche prise aux concours).
 
 Les étudiants doivent être capables de chercher les solutions développables en
 série entière d'une équation différentielle.
+
+## Programme 11 - du 7/12 au 11/12
+
+@sec-07-systemes
+
+@sec-07-ordre2
+
+La résolution des équations différentielles linéaires homogènes à coefficients
+constants via l'équatoin
+caractéristique doit être parfaitement maitrisée.
+
+La seule méthode de résolution au programme d'une EdO d'ordre $2$ est la
+méthode d'abaissement de l'ordre.
+
+Les éventuels exercices de recollement doivent être guidés.

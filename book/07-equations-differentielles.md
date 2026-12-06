@@ -541,57 +541,106 @@ $$
 
 :::
 
+::: {#nte-oscillateur .callout-note}
+
+#### L'oscillateur amorti
+
+L'équation différentielle d'ordre $2$ de l'oscillateur amorti
+
+$$\label{OA}
+    \frac{d^{2}x}{dt^{2}} +
+    \frac{\omega_0}{Q}\frac{dx}{dt}+\omega_0^{2}x=0\tag{E}
+$$
+
+
+peut s'écrire sous forme d'un *système* de deux équations différentielles
+linéaire d'ordre $1$ :
+
+$$\label{SOA}\tag{S}
+    \begin{cases}
+        \frac{dy}{dt}=-\frac{\omega_0}{Q}y - \omega_0^{2}x \\
+        \frac{dx}{dt} =y
+    \end{cases}
+$$
+
+Si on pose $X = \begin{pmatrix}
+    x\\y
+\end{pmatrix}$, ce système s'écrit matriciellement 
+
+$$
+    X'=AX
+$$
+
+avec $A =\begin{pmatrix}
+       0&1\\
+       -\omega_0& -\frac{\omega_0}{Q}
+    \end{pmatrix}$.
+
+
+La résolution de \eqref{OA} se ramène donc à la résolution du système
+\eqref{SOA}. La discussion porte donc sur les valeurs propres de la matrice
+$A$, i.e. sur les racines de son polynôme caractéristique 
+
+$$
+    P_{A}(X) = X^{2}+\frac{\omega_0}{Q}X + \omega_0.
+$$
+
+On reconnait l'*équation caractéristique* de l'équation \eqref{OA}.
+
+:::
+
+La technique mise en oeuvre dans l'exemple précédent permet en fait de traiter
+n'importe quelle équation différentielle linéaire d'ordre $2$ à coefficients
+*constants*. Puisque les applications concerne essentiellement le cas des
+équations à coefficients réels, on énonce le théorème dans ce cadre.
+
 ::: {#prp-edl2-coef-const}
 
 #### Équation différentielle linéaire d'ordre $2$ à coefficients constants
 
-Soit $a,b \in \mathbb{R}$. L'ensemble des solutions de l'équation différentielle
+Soit $a,b \in\mathbb{R}$. L'ensemble des solutions de l'équation différentielle
 linéaire
 
-$$
+$$\label{H-constant}
 y'' + ay' + by = 0 \tag{H}
 $$
 
-est un $\mathbb{R}$-espace vectoriel de dimension $2$. L'**équation
-caractéristique** associée à (H) est l'équation
+est un $\mathbb{R}$-espace vectoriel de dimension $2$.
 
-$$
+Dans le cas ou $b \neq 0$, l'**équation
+caractéristique** associée à \eqref{H-constant} est l'équation
+
+$$\label{eq-cara}
 X^{2} + aX + b = 0. \tag{e}
 $$
 
-Alors :
+On a alors les trois cas suivants :
 
-1. si $(e)$ possède deux racines distinctes $\lambda_1$ et $\lambda_2$ dans
-   $\mathbb{K}$, les solutions de (H) sont de la forme
+1. si \eqref{eq-cara} possède deux racines distinctes $\lambda_1$ et $\lambda_2$ dans
+   $\mathbb{R}$, l'ensemble des solutions de \eqref{H-constant} est 
 
-$$
-\forall t \in \mathbb{R},\quad y(t) = c_1 e^{\lambda_1 t} + c_2 e^{\lambda_2 t},\quad c_1,c_2 \in \mathbb{R},
-$$
+   $$
+    \operatorname{Vect}(t \mapsto e^{\lambda_1t},t \mapsto e^{\lambda_{2}t}),
+   $$
 
-2. si $(e)$ possède une racine double $\lambda$ dans $\mathbb{K}$, les
-   solutions de (H) sont de la forme
+2. si \eqref{eq-cara} possède une racine double $\lambda$ dans $\mathbb{R}$,
+   l'ensemble des solutions de \eqref{H-constant} est
+   
+   $$
+    \operatorname{Vect}(t \mapsto e^{\lambda t}, t \mapsto te^{\lambda t})
+   $$
 
-$$
-\forall t \in \mathbb{R},\quad y(t) = c_1 e^{\lambda t} + c_2 t e^{\lambda t},\quad c_1,c_2 \in \mathbb{R},
-$$
+3. si \eqref{eq-cara} possède deux racines complexes conjuguées
+   $\lambda = \alpha + i\omega$ et $\bar{\lambda} = \alpha - i\omega$, l'ensemble des
+   solutions de \eqref{H-constant} est  
 
-3. si $(e)$ possède deux racines complexes conjuguées
-   $\lambda = r + i\omega$ et $\bar{\lambda} = r - i\omega$, les solutions de
-   (H) sont de la forme
-
-$$
-\forall t \in \mathbb{R},\quad y(t) = e^{rt}\bigl(\alpha\cos(\omega t) + \beta\sin(\omega t)\bigr),\quad \alpha,\beta \in \mathbb{R}.
-$$
-
-:::
-
-::: {#rem-base-sol-h}
-
-Autrement dit, dans le premier cas, une base de l'ensemble des solutions est
-$(t \mapsto e^{\lambda_1 t},\ t \mapsto e^{\lambda_2 t})$ ; dans le deuxième cas,
-$(t \mapsto e^{\lambda t},\ t \mapsto te^{\lambda t})$ ; etc.
+   $$
+    \operatorname{Vect}\bigl(t \mapsto e^{\alpha t}\cos(\omega t), t \mapsto e^{\alpha t}
+    \sin(\omega t)\bigr).
+   $$
 
 :::
+
 
 ::: {#rem-ordre-n}
 

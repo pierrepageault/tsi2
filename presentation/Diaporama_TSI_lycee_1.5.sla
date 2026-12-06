@@ -1,0 +1,1157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SCRIBUSUTF8NEW Version="1.5.8">
+    <DOCUMENT ANZPAGES="20" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" PRESET="0" BleedTop="0" BleedLeft="0" BleedRight="0" BleedBottom="0" ORIENTATION="1" PAGESIZE="A4" FIRSTNUM="1" BOOK="0" AUTOSPALTEN="1" ABSTSPALTEN="11" UNITS="0" DFONT="Arial Regular" DSIZE="12" DCOL="1" DGAP="0" TabFill="" TabWidth="36" TextDistLeft="0" TextDistRight="0" TextDistBottom="0" TextDistTop="0" FirstLineOffset="0" AUTHOR="" COMMENTS="" KEYWORDS="" PUBLISHER="" DOCDATE="" DOCTYPE="" DOCFORMAT="" DOCIDENT="" DOCSOURCE="" DOCLANGINFO="" DOCRELATION="" DOCCOVER="" DOCRIGHTS="" DOCCONTRIB="" TITLE="" SUBJECT="" VHOCH="33" VHOCHSC="66" VTIEF="33" VTIEFSC="66" VKAPIT="75" BASEGRID="14.4" BASEO="0" AUTOL="100" UnderlinePos="-1" UnderlineWidth="-1" StrikeThruPos="-1" StrikeThruWidth="-1" GROUPC="39" HCMS="0" DPSo="0" DPSFo="0" DPuse="0" DPgam="0" DPbla="1" DPPr="Fogra27L CMYK Coated Press" DPIn="sRGB display profile (ICC v2.2)" DPInCMYK="Fogra27L CMYK Coated Press" DPIn2="sRGB display profile (ICC v2.2)" DPIn3="Fogra27L CMYK Coated Press" DISc="1" DIIm="0" ALAYER="1" LANGUAGE="fr" AUTOMATIC="1" AUTOCHECK="0" GUIDELOCK="0" SnapToGuides="1" SnapToGrid="0" SnapToElement="0" MINGRID="20" MAJGRID="100" SHOWGRID="0" SHOWGUIDES="1" showcolborders="1" SHOWFRAME="0" SHOWControl="0" SHOWLAYERM="0" SHOWMARGIN="0" SHOWBASE="0" SHOWPICT="1" SHOWLINK="0" rulerMode="1" showrulers="1" showBleed="1" rulerXoffset="0" rulerYoffset="0" GuideRad="10" GRAB="4" POLYC="4" POLYF="0.707106781186548" POLYR="0" POLYIR="0" POLYCUR="0" POLYOCUR="0" POLYS="0" arcStartAngle="30" arcSweepAngle="300" spiralStartAngle="0" spiralEndAngle="1080" spiralFactor="1.2" AutoSave="1" AutoSaveTime="600000" AutoSaveCount="1" AutoSaveKeep="0" AUtoSaveInDocDir="1" AutoSaveDir="" ScratchBottom="20" ScratchLeft="100" ScratchRight="100" ScratchTop="20" GapHorizontal="0" GapVertical="40" StartArrow="0" EndArrow="0" PEN="Black" BRUSH="None" PENLINE="d" PENTEXT="Black" StrokeText="Black" TextBackGround="None" TextLineColor="None" TextBackGroundShade="100" TextLineShade="100" TextPenShade="100" TextStrokeShade="100" STIL="1" STILLINE="1" WIDTH="1" WIDTHLINE="1" PENSHADE="100" LINESHADE="100" BRUSHSHADE="100" CPICT="None" PICTSHADE="100" CSPICT="None" PICTSSHADE="100" PICTSCX="1" PICTSCY="1" PSCALE="1" PASPECT="1" EmbeddedPath="0" HalfRes="1" dispX="10" dispY="10" constrain="15" MINORC="#00ff00" MAJORC="#00ff00" GuideC="#000080" BaseC="#c0c0c0" renderStack="0 1 2 3 4" GridType="0" PAGEC="#ffffff" MARGC="#0000ff" RANDF="0" currentProfile="PostScript" calligraphicPenFillColor="Black" calligraphicPenLineColor="Black" calligraphicPenFillColorShade="100" calligraphicPenLineColorShade="100" calligraphicPenLineWidth="1" calligraphicPenAngle="0" calligraphicPenWidth="10" calligraphicPenStyle="1">
+        <CheckProfile Name="PDF 1.3" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="0" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF 1.4" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="0" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF 1.5" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="0" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF 1.6" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="1" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF/X-1a" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="1" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="0" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF/X-3" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="1" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="0" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF/X-4" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="1" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="1" checkFontNotEmbedded="1" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PostScript" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="0" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <COLOR NAME="Black" SPACE="CMYK" C="0" M="0" Y="0" K="100"/>
+        <COLOR NAME="Blue" SPACE="RGB" R="0" G="0" B="255"/>
+        <COLOR NAME="Cool Black" SPACE="CMYK" C="60" M="0" Y="0" K="100"/>
+        <COLOR NAME="Cyan" SPACE="CMYK" C="100" M="0" Y="0" K="0"/>
+        <COLOR NAME="FromSVG#000000" SPACE="RGB" R="0" G="0" B="0"/>
+        <COLOR NAME="FromSVG#004281" SPACE="RGB" R="0" G="66" B="129"/>
+        <COLOR NAME="FromSVG#006ca3" SPACE="RGB" R="0" G="108" B="163"/>
+        <COLOR NAME="FromSVG#008cff" SPACE="RGB" R="0" G="140" B="255"/>
+        <COLOR NAME="FromSVG#0098bc" SPACE="RGB" R="0" G="152" B="188"/>
+        <COLOR NAME="FromSVG#00c4cc" SPACE="RGB" R="0" G="196" B="204"/>
+        <COLOR NAME="FromSVG#0f1957" SPACE="RGB" R="15" G="25" B="87"/>
+        <COLOR NAME="FromSVG#592c6f" SPACE="RGB" R="89" G="44" B="111"/>
+        <COLOR NAME="FromSVG#95467f" SPACE="RGB" R="149" G="70" B="127"/>
+        <COLOR NAME="FromSVG#999999" SPACE="RGB" R="153" G="153" B="153"/>
+        <COLOR NAME="FromSVG#a0a0a0" SPACE="RGB" R="160" G="160" B="160"/>
+        <COLOR NAME="FromSVG#b0b0b0" SPACE="RGB" R="176" G="176" B="176"/>
+        <COLOR NAME="FromSVG#c0c0c0" SPACE="RGB" R="192" G="192" B="192"/>
+        <COLOR NAME="FromSVG#cb688b" SPACE="RGB" R="203" G="104" B="139"/>
+        <COLOR NAME="FromSVG#d0d0d0" SPACE="RGB" R="208" G="208" B="208"/>
+        <COLOR NAME="FromSVG#e0e0e0" SPACE="RGB" R="224" G="224" B="224"/>
+        <COLOR NAME="FromSVG#ffffff" SPACE="RGB" R="255" G="255" B="255"/>
+        <COLOR NAME="Green" SPACE="RGB" R="0" G="255" B="0"/>
+        <COLOR NAME="Magenta" SPACE="CMYK" C="0" M="100" Y="0" K="0"/>
+        <COLOR NAME="Red" SPACE="RGB" R="255" G="0" B="0"/>
+        <COLOR NAME="Registration" SPACE="CMYK" C="100" M="100" Y="100" K="100" Register="1"/>
+        <COLOR NAME="White" SPACE="CMYK" C="0" M="0" Y="0" K="0"/>
+        <COLOR NAME="Yellow" SPACE="CMYK" C="0" M="0" Y="100" K="0"/>
+        <HYPHEN/>
+        <CHARSTYLE CNAME="Default Character Style" DefaultStyle="1" FONT="Calibri Regular" FONTSIZE="40" FEATURES="inherit" FCOLOR="Black" FSHADE="100" SCOLOR="Black" SSHADE="100" TXTSHX="5" TXTSHY="-5" TXTOUT="1" TXTULP="-0.1" TXTULW="-0.1" TXTSTP="-0.1" TXTSTW="-0.1" SCALEH="100" SCALEV="100" BASEO="0" KERN="0" LANGUAGE="fr"/>
+        <CHARSTYLE CNAME="Emph" CPARENT="Default Character Style" FONTSIZE="48" FCOLOR="Cyan"/>
+        <STYLE NAME="Default Paragraph Style" DefaultStyle="1" ALIGN="0" LINESPMode="1" LINESP="15" INDENT="0" RMARGIN="0" FIRST="0" VOR="0" NACH="0" ParagraphEffectOffset="0" DROP="0" DROPLIN="2" FONT="Calibri Regular" FONTSIZE="20"/>
+        <STYLE NAME="Ma liste à puce" PARENT="Default Paragraph Style" LINESPMode="1" INDENT="16" FIRST="-16" FONTSIZE="25">
+            <Tabs Type="1" Pos="29" Fill=""/>
+            <Tabs Type="0" Pos="38" Fill=""/>
+        </STYLE>
+        <STYLE NAME="Copy of Default Paragraph Style" ALIGN="0" LINESPMode="1" LINESP="15" INDENT="0" FIRST="0" VOR="0" NACH="0" ParagraphEffectOffset="0" DROP="0" DROPLIN="2" FONT="Calibri Regular" FONTSIZE="20" FEATURES="inherit" FCOLOR="None" FSHADE="100" SCOLOR="Black" SSHADE="100" TXTSHX="5" TXTSHY="-5" TXTOUT="1" TXTULP="-0.1" TXTULW="-0.1" TXTSTP="-0.1" TXTSTW="-0.1" SCALEH="100" SCALEV="100" BASEO="0" KERN="0"/>
+        <TableStyle NAME="Default Table Style" DefaultStyle="1" FillColor="None" FillShade="100">
+            <TableBorderLeft>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderLeft>
+            <TableBorderRight>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderRight>
+            <TableBorderTop>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderTop>
+            <TableBorderBottom>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderBottom>
+        </TableStyle>
+        <CellStyle NAME="Default Cell Style" DefaultStyle="1" FillColor="None" FillShade="100" LeftPadding="1" RightPadding="1" TopPadding="1" BottomPadding="1">
+            <TableBorderLeft>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderLeft>
+            <TableBorderRight>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderRight>
+            <TableBorderTop>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderTop>
+            <TableBorderBottom>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderBottom>
+        </CellStyle>
+        <LAYERS NUMMER="0" LEVEL="1" NAME="Fond de page" SICHTBAR="1" DRUCKEN="1" EDIT="1" SELECT="0" FLOW="1" TRANS="1" BLEND="0" OUTL="0" LAYERC="#000000"/>
+        <LAYERS NUMMER="1" LEVEL="3" NAME="Texte" SICHTBAR="1" DRUCKEN="1" EDIT="1" SELECT="0" FLOW="1" TRANS="1" BLEND="0" OUTL="0" LAYERC="#ff0000"/>
+        <LAYERS NUMMER="2" LEVEL="2" NAME="Image" SICHTBAR="1" DRUCKEN="1" EDIT="1" SELECT="0" FLOW="1" TRANS="1" BLEND="0" OUTL="0" LAYERC="#00ff00"/>
+        <LAYERS NUMMER="3" LEVEL="0" NAME="Dessin verctoriel" SICHTBAR="1" DRUCKEN="1" EDIT="1" SELECT="0" FLOW="1" TRANS="1" BLEND="0" OUTL="0" LAYERC="#0000ff"/>
+        <Printer firstUse="1" toFile="0" useAltPrintCommand="0" outputSeparations="0" useSpotColors="1" useColor="1" mirrorH="0" mirrorV="0" useICC="0" doGCR="0" doClip="0" setDevParam="0" useDocBleeds="1" cropMarks="0" bleedMarks="0" registrationMarks="0" colorMarks="0" includePDFMarks="1" PSLevel="3" PrintEngine="4" markLength="20.0013" markOffset="0" BleedTop="0" BleedLeft="0" BleedRight="0" BleedBottom="0" printer="Fax" filename="" separationName="All" printerCommand=""/>
+        <PDF firstUse="0" Thumbnails="0" Articles="0" Bookmarks="0" Compress="1" CMethod="0" Quality="0" EmbedPDF="0" MirrorH="0" MirrorV="0" Clip="0" rangeSel="0" rangeTxt="" RotateDeg="0" PresentMode="0" RecalcPic="0" FontEmbedding="0" Grayscale="0" RGBMode="1" UseProfiles="0" UseProfiles2="0" Binding="0" PicRes="300" Resolution="300" Version="14" Intent="1" Intent2="0" SolidP="sRGB display profile (ICC v2.2)" ImageP="sRGB display profile (ICC v2.2)" PrintP="Fogra27L CMYK Coated Press" InfoString="" BTop="0" BLeft="0" BRight="0" BBottom="0" useDocBleeds="0" cropMarks="0" bleedMarks="0" registrationMarks="0" colorMarks="0" docInfoMarks="0" markLength="1" markOffset="0" ImagePr="0" PassOwner="" PassUser="" Permissions="-4" Encrypt="0" UseLayers="0" UseLpi="0" UseSpotColors="1" doMultiFile="0" displayBookmarks="0" displayFullscreen="0" displayLayers="0" displayThumbs="0" hideMenuBar="0" hideToolBar="0" fitWindow="0" openAfterExport="0" PageLayout="0" openAction="">
+            <Fonts Name="Dingbats Regular"/>
+            <Subset Name="Calibri Bold"/>
+            <Subset Name="Calibri Italic"/>
+            <Subset Name="Calibri Regular"/>
+            <LPI Color="" Frequency="10" Angle="0" SpotFunction="0"/>
+            <LPI Color="Black" Frequency="133" Angle="45" SpotFunction="3"/>
+            <LPI Color="Cyan" Frequency="133" Angle="105" SpotFunction="3"/>
+            <LPI Color="Magenta" Frequency="133" Angle="75" SpotFunction="3"/>
+            <LPI Color="Yellow" Frequency="133" Angle="90" SpotFunction="3"/>
+        </PDF>
+        <DocItemAttributes/>
+        <TablesOfContents/>
+        <NotesStyles>
+            <notesStyle Name="Default" Start="1" Endnotes="0" Type="Type_1_2_3" Range="0" Prefix="" Suffix=")" AutoHeight="1" AutoWidth="1" AutoRemove="1" AutoWeld="1" SuperNote="1" SuperMaster="1" MarksStyle="" NotesStyle=""/>
+        </NotesStyles>
+        <PageSets>
+            <Set Name="Single Page" FirstPage="0" Rows="1" Columns="1"/>
+            <Set Name="Double Sided" FirstPage="1" Rows="1" Columns="2">
+                <PageNames Name="Left Page"/>
+                <PageNames Name="Right Page"/>
+            </Set>
+            <Set Name="3-Fold" FirstPage="0" Rows="1" Columns="3">
+                <PageNames Name="Left Page"/>
+                <PageNames Name="Middle"/>
+                <PageNames Name="Right Page"/>
+            </Set>
+            <Set Name="4-Fold" FirstPage="0" Rows="1" Columns="4">
+                <PageNames Name="Left Page"/>
+                <PageNames Name="Middle Left"/>
+                <PageNames Name="Middle Right"/>
+                <PageNames Name="Right Page"/>
+            </Set>
+        </PageSets>
+        <Sections>
+            <Section Number="0" Name="0" From="0" To="19" Type="Type_1_2_3" Start="1" Reversed="0" Active="1" FillChar="0" FieldWidth="0"/>
+        </Sections>
+        <MASTERPAGE PAGEXPOS="100" PAGEYPOS="20" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="0" NAM="Normal" MNAM="" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="20" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="0" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44.1745 123.674 " HorizontalGuides="81.22 " AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="655.28" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="1" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44.1745 123.674 " HorizontalGuides="81.22 " AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="1290.56" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="2" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44.1745 123.674 " HorizontalGuides="87.1 " AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="1925.84" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="3" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44.1745 123.674 " HorizontalGuides="87.1 " AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="2561.12" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="4" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44.1745 123.674 " HorizontalGuides="87.1 " AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="3196.4" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="5" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44.1745 123.674 " HorizontalGuides="81.22 " AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="3831.68" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="6" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44.1745 123.674 " HorizontalGuides="81.22 " AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="4466.96" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="7" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44.1745 123.674 44 " HorizontalGuides="81.22 " AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="5102.24" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="8" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44 123.5 " HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="5737.52" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="9" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44 123.5 " HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="6372.8" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="10" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44 123.5 " HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="7008.08" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="11" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44 123.5 " HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="7643.36" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="12" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44 123.5 " HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="8278.64" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="13" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44 123.5 " HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="8913.92" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="14" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44.1745 123.674 " HorizontalGuides="81.22 " AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="9549.2" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="15" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44.1745 123.674 148.949 " HorizontalGuides="81.22 " AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="10184.48" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="16" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44.1745 123.674 " HorizontalGuides="81.22 " AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="10819.76" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="17" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44.1745 123.674 " HorizontalGuides="81.22 " AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="11455.04" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="18" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44.1745 123.674 " HorizontalGuides="81.22 " AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="12090.32" PAGEWIDTH="841.89" PAGEHEIGHT="595.28" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="19" NAM="" MNAM="Normal" Size="Custom" Orientation="1" LEFT="0" PRESET="0" VerticalGuides="44.1745 123.674 " HorizontalGuides="81.22 " AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGEOBJECT XPOS="365.445" YPOS="833.860902255639" OwnPage="1" ItemID="173810432" PTYPE="6" WIDTH="317" HEIGHT="142.284" FRTYPE="3" CLIPEDIT="1" PWIDTH="9" PCOLOR="Cyan" PCOLOR2="Cyan" PLINEART="1" PLINEJOIN="128" path="M0 0 L317 0 L317 142.284 L0 142.284 L0 0 Z" copath="M0 0 L317 0 L317 142.284 L0 142.284 L0 0 Z" gXpos="0" gYpos="0" gWidth="339.555" gHeight="351.419145709062" LAYER="3"/>
+        <PAGEOBJECT XPOS="365.445" YPOS="1105.18362814389" OwnPage="1" ItemID="173799008" PTYPE="6" WIDTH="317" HEIGHT="47.4278564941795" FRTYPE="0" CLIPEDIT="1" PWIDTH="9" PCOLOR="Cyan" PCOLOR2="Cyan" PLINEART="1" PLINEJOIN="128" path="M0 0 L317 0 L317 47.4279 L0 47.4279 L0 0 Z" copath="M0 0 L317 0 L317 47.4279 L0 47.4279 L0 0 Z" gXpos="0" gYpos="299.130394732246" gWidth="339.555" gHeight="351.419145709062" LAYER="3"/>
+        <PAGEOBJECT XPOS="365.445" YPOS="994.144902255639" OwnPage="1" ItemID="173801728" PTYPE="6" WIDTH="317" HEIGHT="94.8557129883591" FRTYPE="0" CLIPEDIT="1" PWIDTH="9" PCOLOR="Cyan" PCOLOR2="Cyan" PLINEART="1" PLINEJOIN="128" path="M0 0 L317 0 L317 94.8557 L0 94.8557 L0 0 Z" copath="M0 0 L317 0 L317 94.8557 L0 94.8557 L0 0 Z" gXpos="0" gYpos="176.711390585876" gWidth="339.555" gHeight="351.419145709062" LAYER="3"/>
+        <PAGEOBJECT XPOS="703.158" YPOS="832.167902255639" OwnPage="1" ItemID="174152592" PTYPE="7" WIDTH="16" HEIGHT="145.67" FRTYPE="3" CLIPEDIT="1" PWIDTH="1.8" PCOLOR2="Cool Black" PLINEART="1" path="M0 0 C4.416 0 8 6.52602 8 14.567 L8 58.268 C8 66.309 11.584 72.835 16 72.835 C11.584 72.835 8 79.361 8 87.402 L8 131.103 C8 139.144 4.416 145.67 0 145.67 " copath="M0 0 C4.416 0 8 6.52602 8 14.567 L8 58.268 C8 66.309 11.584 72.835 16 72.835 C11.584 72.835 8 79.361 8 87.402 L8 131.103 C8 139.144 4.416 145.67 0 145.67 L0 0 Z" fillRule="0" gXpos="342.213" gYpos="42.6729022556386" gWidth="360.113" gHeight="415.51" LAYER="3"/>
+        <PAGEOBJECT XPOS="704.158" YPOS="995.597758749819" OwnPage="1" ItemID="174174208" PTYPE="7" WIDTH="16" HEIGHT="91.95" FRTYPE="3" CLIPEDIT="1" PWIDTH="1.8" PCOLOR2="Cool Black" PLINEART="1" path="M0 0 C4.416 0 8 4.11936 8 9.195 L8 36.78 C8 41.8556 11.584 45.975 16 45.975 C11.584 45.975 8 50.0944 8 55.17 L8 82.755 C8 87.8305 4.416 91.95 0 91.95 " copath="M0 0 C4.416 0 8 4.11936 8 9.195 L8 36.78 C8 41.8556 11.584 45.975 16 45.975 C11.584 45.975 8 50.0944 8 55.17 L8 82.755 C8 87.8305 4.416 91.95 0 91.95 L0 0 Z" gXpos="343.213" gYpos="206.102758749818" gWidth="360.113" gHeight="415.51" LAYER="3"/>
+        <PAGEOBJECT XPOS="122" YPOS="37.2556390977443" OwnPage="0" ItemID="174179472" PTYPE="2" WIDTH="170" HEIGHT="149.962406015038" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.379651660797565" LOCALSCY="0.379651660797565" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="Logo_Mimard.png" PRFILE="GIMP built-in sRGB" IRENDER="0" EPROF="Embedded GIMP built-in sRGB" EMBEDDED="0" path="M0 0 L170 0 L170 149.962 L0 149.962 L0 0 Z" copath="M0 0 L170 0 L170 149.962 L0 149.962 L0 0 Z" gXpos="0" gYpos="0" gWidth="0" gHeight="0" LAYER="2" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="325.456278195488" YPOS="252.903157894737" OwnPage="0" ItemID="175201408" PTYPE="4" WIDTH="444.984399770614" HEIGHT="172.588367528992" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L444.984 0 L444.984 172.588 L0 172.588 L0 0 Z" copath="M0 0 L444.984 0 L444.984 172.588 L0 172.588 L0 0 Z" gXpos="0" gYpos="2.8421709430404e-14" gWidth="0" gHeight="0" PSTYLE="Default Paragraph Style" ALIGN="1" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Default Paragraph Style" ALIGN="1"/>
+                <ITEXT FONTSIZE="68" CH="La prépa TSI"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1"/>
+                <ITEXT FONTSIZE="26" CH="Lycée Etienne Mimard"/>
+                <ITEXT CH=" - Saint Etienne"/>
+                <para PARENT="Default Paragraph Style" ALIGN="1" LINESP="37"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="145.233082706767" YPOS="702.5" OwnPage="1" ItemID="174285456" PTYPE="4" WIDTH="718.898496243233" HEIGHT="75" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L718.898 0 L718.898 75 L0 75 L0 0 Z" copath="M0 0 L718.898 0 L718.898 75 L0 75 L0 0 Z" gXpos="0" gYpos="0" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CPARENT="Default Character Style" CH="Voie"/>
+                <ITEXT CPARENT="Emph" CH=" royale"/>
+                <ITEXT CH="  "/>
+                <ITEXT CPARENT="Default Character Style" CH="vers le métier d'"/>
+                <ITEXT CH=" "/>
+                <ITEXT CPARENT="Emph" CH="Ingénieur"/>
+                <trail PARENT="Default Paragraph Style" LINESPMode="0" LINESP="13"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="400.636729323308" YPOS="893.234960039807" OwnPage="1" ItemID="174290832" PTYPE="4" WIDTH="246.616541353383" HEIGHT="84.015039960193" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L246.617 0 L246.617 84.015 L0 84.015 L0 0 Z" copath="M0 0 L246.617 0 L246.617 84.015 L0 84.015 L0 0 Z" gXpos="3.31342105263099" gYpos="0" gWidth="427.584691729323" gHeight="243.650546085793" PSTYLE="Default Paragraph Style" ALIGN="1" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Default Paragraph Style" ALIGN="1"/>
+                <ITEXT CPARENT="Default Character Style" FONT="Calibri Bold" FONTSIZE="28" FCOLOR="FromSVG#ffffff" CH="Ecoles d'ingénieurs"/>
+                <trail PARENT="Default Paragraph Style" ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="444.208157894737" YPOS="1025.60659333628" OwnPage="1" ItemID="174124928" PTYPE="4" WIDTH="160.173421055263" HEIGHT="52.1434066637169" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L160.173 0 L160.173 52.1434 L0 52.1434 L0 0 Z" copath="M0 0 L160.173 0 L160.173 52.1434 L0 52.1434 L0 0 Z" gXpos="66.676691729323" gYpos="134.853553604593" gWidth="427.584691729323" gHeight="243.650546085793" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle FONTSIZE="25"/>
+                <ITEXT CPARENT="Default Character Style" FONT="Calibri Bold" FONTSIZE="34" FCOLOR="FromSVG#ffffff" CH="Prépa TSI"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="357.140488721804" YPOS="1114.04511278195" OwnPage="1" ItemID="174130304" PTYPE="4" WIDTH="336.491090228196" HEIGHT="50.7048872180503" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L336.491 0 L336.491 50.7049 L0 50.7049 L0 0 Z" copath="M0 0 L336.491 0 L336.491 50.7049 L0 50.7049 L0 0 Z" gXpos="0" gYpos="215.830997213613" gWidth="427.584691729323" gHeight="243.650546085793" PSTYLE="Default Paragraph Style" ALIGN="1" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Default Paragraph Style" ALIGN="1"/>
+                <ITEXT CPARENT="Default Character Style" FONT="Calibri Bold" FONTSIZE="28" FCOLOR="FromSVG#ffffff" CH="Bac technologique"/>
+                <trail PARENT="Default Paragraph Style" ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="729.408" YPOS="1035.25" OwnPage="1" ItemID="174203616" PTYPE="4" WIDTH="72.2235789499999" HEIGHT="37.25" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L72.2236 0 L72.2236 37.25 L0 37.25 L0 0 Z" copath="M0 0 L72.2236 0 L72.2236 37.25 L0 37.25 L0 0 Z" gXpos="329.834691729323" gYpos="140.035884431663" gWidth="427.584691729323" gHeight="243.650546085793" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONTSIZE="25" CH="2 ans"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="729.408" YPOS="898.75" OwnPage="1" ItemID="174464320" PTYPE="4" WIDTH="87.2235789499999" HEIGHT="40.25" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L87.2236 0 L87.2236 40.25 L0 40.25 L0 0 Z" copath="M0 0 L87.2236 0 L87.2236 40.25 L0 40.25 L0 0 Z" gXpos="327.084691729323" gYpos="9.53588443166325" gWidth="427.584691729323" gHeight="243.650546085793" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONTSIZE="25" CH="3 ans"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="208.842105263158" YPOS="3305.87007518797" OwnPage="5" ItemID="174469696" PTYPE="4" WIDTH="537.157894736842" HEIGHT="101.316365489997" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L537.158 0 L537.158 101.316 L0 101.316 L0 0 Z" copath="M0 0 L537.158 0 L537.158 101.316 L0 101.316 L0 0 Z" gXpos="0" gYpos="1270.56" gWidth="0" gHeight="0" PSTYLE="Ma liste à puce" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Ma liste à puce">
+                    <Tabs Type="1" Pos="29" Fill=""/>
+                    <Tabs Type="0" Pos="38" Fill=""/>
+                </DefaultStyle>
+                <tab FONTSIZE="25"/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab FONTSIZE="25"/>
+                <ITEXT FONTSIZE="25" CH="+ d'une "/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="27" FCOLOR="Cyan" CH="centaine d'écoles"/>
+                <ITEXT FONTSIZE="25" CH=" d'ingénieurs partout en France, sur "/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="27" FCOLOR="Cyan" CH="concours"/>
+                <ITEXT FONTSIZE="25" CH=" et sur "/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="27" FCOLOR="Cyan" CH="dossier"/>
+                <para PARENT="Ma liste à puce" LINESPMode="1"/>
+                <para PARENT="Ma liste à puce" LINESPMode="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="689.744360902256" YPOS="3511.87007518797" OwnPage="5" ItemID="174184736" PTYPE="2" WIDTH="126.541353383459" HEIGHT="75" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.433526011560694" LOCALSCY="0.433526011560694" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="inp.png" IRENDER="0" EMBEDDED="0" path="M0 0 L126.541 0 L126.541 75 L0 75 L0 0 Z" copath="M0 0 L126.541 0 L126.541 75 L0 75 L0 0 Z" gXpos="0" gYpos="1243.56" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <ImageEffect Code="1" Param=""/>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="678" YPOS="3606.4" OwnPage="5" ItemID="174190000" PTYPE="2" WIDTH="151.187969924812" HEIGHT="91" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.521337827326938" LOCALSCY="0.521337827326938" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="insa.png" IRENDER="0" EMBEDDED="0" path="M0 0 L151.188 0 L151.188 91 L0 91 L0 0 Z" copath="M0 0 L151.188 0 L151.188 91 L0 91 L0 0 Z" gXpos="0" gYpos="1243.56" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <ImageEffect Code="1" Param=""/>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="237.624060150376" YPOS="3399.81744360902" OwnPage="5" ItemID="174195264" PTYPE="2" WIDTH="296" HEIGHT="167.582556390978" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.460391638436753" LOCALSCY="0.460391638436753" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="Centrale.png" IRENDER="0" EMBEDDED="0" path="M0 0 L296 0 L296 167.583 L0 167.583 L0 0 Z" copath="M0 0 L296 0 L296 167.583 L0 167.583 L0 0 Z" gXpos="0" gYpos="1243.56" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <ImageEffect Code="1" Param=""/>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="209.81954887218" YPOS="3591.96030075188" OwnPage="5" ItemID="174241776" PTYPE="2" WIDTH="206.81203007782" HEIGHT="80" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.172043010752688" LOCALSCY="0.172043010752688" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="IMT.png" IRENDER="0" EMBEDDED="0" path="M0 0 L206.812 0 L206.812 80 L0 80 L0 0 Z" copath="M0 0 L206.812 0 L206.812 80 L0 80 L0 0 Z" gXpos="0" gYpos="1243.56" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <ImageEffect Code="1" Param=""/>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="467" YPOS="3553.54676691729" OwnPage="5" ItemID="174244496" PTYPE="2" WIDTH="148.5" HEIGHT="105" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.75" LOCALSCY="0.75" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" Pagenumber="0" PFILE="polytech.png" IRENDER="0" EMBEDDED="0" path="M0 0 L148.5 0 L148.5 105 L0 105 L0 0 Z" copath="M0 0 L148.5 0 L148.5 105 L0 105 L0 0 Z" gXpos="0" gYpos="1243.56" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <ImageEffect Code="1" Param=""/>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="577.864661654135" YPOS="3431.60691729323" OwnPage="5" ItemID="174247216" PTYPE="2" WIDTH="210.516917295865" HEIGHT="60.2030827067706" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.524979843630586" LOCALSCY="0.524979843630586" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="Arts_et_métiers_Logo_couleur_FR.png" IRENDER="0" EMBEDDED="0" path="M0 0 L210.517 0 L210.517 60.2031 L0 60.2031 L0 0 Z" copath="M0 0 L210.517 0 L210.517 60.2031 L0 60.2031 L0 0 Z" gXpos="0" gYpos="1243.56" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <ImageEffect Code="1" Param=""/>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="142.992481203008" YPOS="1338.18616541353" OwnPage="2" ItemID="183641328" PTYPE="4" WIDTH="671.639097746992" HEIGHT="122.00383458647" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L671.639 0 L671.639 122.004 L0 122.004 L0 0 Z" copath="M0 0 L671.639 0 L671.639 122.004 L0 122.004 L0 0 Z" gXpos="0" gYpos="0" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CPARENT="Default Character Style" CH="Le métier d'"/>
+                <ITEXT CPARENT="Emph" CH="Ingénieur"/>
+                <ITEXT CPARENT="Default Character Style" CH=" c'est"/>
+                <trail PARENT="Default Paragraph Style"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="210" YPOS="1399.49443609023" OwnPage="2" ItemID="183644160" PTYPE="4" WIDTH="591.75" HEIGHT="36.8445469606177" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L591.75 0 L591.75 36.8445 L0 36.8445 L0 0 Z" copath="M0 0 L591.75 0 L591.75 36.8445 L0 36.8445 L0 0 Z" gXpos="0" gYpos="0" gWidth="0" gHeight="0" PSTYLE="Ma liste à puce" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Ma liste à puce" LINESPMode="0" LINESP="21">
+                    <Tabs Type="1" Pos="29" Fill=""/>
+                    <Tabs Type="0" Pos="38" Fill=""/>
+                </DefaultStyle>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab FONTSIZE="25"/>
+                <ITEXT FONTSIZE="25" CH="Une grande "/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="25" FCOLOR="Cyan" CH="diversité"/>
+                <ITEXT FONTSIZE="25" CH=" de débouchés"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="21"/>
+                <tab/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="21"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="21"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="21"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="141.293233082707" YPOS="8966.78496240601" OwnPage="14" ItemID="183646992" PTYPE="4" WIDTH="602.706766917293" HEIGHT="64.7350375939909" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L602.707 0 L602.707 64.735 L0 64.735 L0 0 Z" copath="M0 0 L602.707 0 L602.707 64.735 L0 64.735 L0 0 Z" gXpos="0" gYpos="5082.24" gWidth="0" gHeight="0" ALIGN="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="0"/>
+                <ITEXT CPARENT="Default Character Style" CH="Les "/>
+                <ITEXT CPARENT="Emph" CH="avantages"/>
+                <ITEXT CPARENT="Default Character Style" CH=" d'une prépa TSI "/>
+                <trail ALIGN="0"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="210" YPOS="9663.02" OwnPage="15" ItemID="174937328" PTYPE="4" WIDTH="631.38157895" HEIGHT="26.1799999999994" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L631.382 0 L631.382 26.18 L0 26.18 L0 0 Z" copath="M0 0 L631.382 0 L631.382 26.18 L0 26.18 L0 0 Z" gXpos="0" gYpos="5082.24" gWidth="0" gHeight="0" PSTYLE="Ma liste à puce" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Ma liste à puce" LINESPMode="0" LINESP="32">
+                    <Tabs Type="1" Pos="29" Fill=""/>
+                    <Tabs Type="0" Pos="38" Fill=""/>
+                </DefaultStyle>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT FONT="Calibri Regular" FONTSIZE="25" FCOLOR="Black" CH="Un"/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="27" FCOLOR="Cyan" CH=" Internat"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="32"/>
+                <tab/>
+                <trail PARENT="Ma liste à puce" LINESPMode="0" LINESP="32"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="208" YPOS="5152.96" OwnPage="8" ItemID="174940160" PTYPE="4" WIDTH="499.796610169492" HEIGHT="445.44" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L499.797 0 L499.797 445.44 L0 445.44 L0 0 Z" copath="M0 0 L499.797 0 L499.797 445.44 L0 445.44 L0 0 Z" gXpos="0" gYpos="1905.84" gWidth="0" gHeight="0" PSTYLE="Ma liste à puce" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Ma liste à puce" LINESPMode="0" LINESP="20">
+                    <Tabs Type="1" Pos="29" Fill=""/>
+                    <Tabs Type="0" Pos="38" Fill=""/>
+                </DefaultStyle>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="24" CH="La prépa TSI c'est :"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Une poursuite et un "/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="approfondissement"/>
+                <ITEXT CH=" des connaissances aquises au lycée"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="144.75" YPOS="12138.86" OwnPage="19" ItemID="174920976" PTYPE="4" WIDTH="521.88157895" HEIGHT="57" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L521.882 0 L521.882 57 L0 57 L0 0 Z" copath="M0 0 L521.882 0 L521.882 57 L0 57 L0 0 Z" gXpos="0" gYpos="6988.08" gWidth="0" gHeight="0" PSTYLE="Default Paragraph Style" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Default Paragraph Style"/>
+                <ITEXT CPARENT="Default Character Style" CH="Envie d'en savoir "/>
+                <ITEXT CPARENT="Emph" CH="plus"/>
+                <ITEXT CPARENT="Default Character Style" CH=" ?"/>
+                <trail PARENT="Default Paragraph Style"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="223" YPOS="12195.86" OwnPage="19" ItemID="174923808" PTYPE="4" WIDTH="632.5" HEIGHT="248.72" FRTYPE="0" CLIPEDIT="0" PWIDTH="2" PCOLOR2="Cyan" PLINEART="1" PLINEJOIN="128" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="9" TEXTRA="6" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L632.5 0 L632.5 248.72 L0 248.72 L0 0 Z" copath="M0 0 L632.5 0 L632.5 248.72 L0 248.72 L0 0 Z" gXpos="0" gYpos="6975.08" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="30" CH="J"/>
+                <ITEXT FONTSIZE="30" CH="ournée de l'"/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="30" CH="E"/>
+                <ITEXT FONTSIZE="30" CH="nseignement "/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="30" CH="S"/>
+                <ITEXT FONTSIZE="30" CH="upérieur (JES)"/>
+                <ITEXT CH="  "/>
+                <para/>
+                <ITEXT FONT="Calibri Italic" FONTSIZE="25" CH="Lycée Etienne Mimard"/>
+                <para/>
+                <para/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="30" FCOLOR="Cyan" CH="Mercredi 25 janvier 2023"/>
+                <para/>
+                <para/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="25" CH="Inscriptions"/>
+                <ITEXT FONTSIZE="25" CH=" sur le site de la TSI du lycée Etienne-Mimard "/>
+                <para/>
+                <para/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="25" FCOLOR="Cyan" CH=" https://sites.google.com/site/tsimimard/home"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="223" YPOS="12459.86" OwnPage="19" ItemID="175162960" PTYPE="4" WIDTH="582.550847457627" HEIGHT="127.279322033899" FRTYPE="0" CLIPEDIT="0" PWIDTH="3" PCOLOR2="FromSVG#999999" PLINEART="1" PLINEJOIN="128" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="9" TEXTRA="7" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L582.551 0 L582.551 127.279 L0 127.279 L0 0 Z" copath="M0 0 L582.551 0 L582.551 127.279 L0 127.279 L0 0 Z" gXpos="0" gYpos="6975.08" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="25" CH="Contact :"/>
+                <para LINESPMode="0" LINESP="26"/>
+                <ITEXT FONTSIZE="25" CH="tsimim618@gmail.com"/>
+                <para LINESPMode="0" LINESP="26"/>
+                <ITEXT FONTSIZE="25" CH="didier.bonvin@ac-lyon.fr (immersion TP SI)"/>
+                <para LINESPMode="0" LINESP="26"/>
+                <ITEXT FONTSIZE="25" CH="francois.girard@ac-lyon.fr (immersion TP Physique)"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="222.5" YPOS="12604.11" OwnPage="19" ItemID="175171456" PTYPE="4" WIDTH="310" HEIGHT="91.4700000000003" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" PLINEJOIN="128" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="4" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L310 0 L310 91.47 L0 91.47 L0 0 Z" copath="M0 0 L310 0 L310 91.47 L0 91.47 L0 0 Z" gXpos="0" gYpos="7012.08" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle FCOLOR="Black" SCALEV="99"/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="25" FCOLOR="Black" SCALEV="99" CH="Dates parcoursup"/>
+                <ITEXT FONT="Calibri Bold" CH=" :"/>
+                <para/>
+                <ITEXT FONTSIZE="25" FCOLOR="Black" SCALEV="99" CH="18 janvier - 8 mars 2023"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="481.848339828" YPOS="9076.85383316101" OwnPage="14" ItemID="175177120" PTYPE="4" WIDTH="127.598165631626" HEIGHT="50.2752658408774" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="17" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.598 0 L127.598 50.2753 L0 50.2753 L0 0 Z" copath="M0 0 L127.598 0 L127.598 50.2753 L0 50.2753 L0 0 Z" gXpos="311.17408330061" gYpos="5082.82383316101" gWidth="694.572463750657" gHeight="324" PSTYLE="Default Paragraph Style" ALIGN="1" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Default Paragraph Style" ALIGN="1"/>
+                <ITEXT FONTSIZE="20" CH="BUT"/>
+                <trail PARENT="Default Paragraph Style" ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="609.446965315789" YPOS="9076.85383316101" OwnPage="14" ItemID="175165792" PTYPE="4" WIDTH="127.598165631619" HEIGHT="50.2752658408774" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="3" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.598 0 L127.598 50.2753 L0 50.2753 L0 0 Z" copath="M0 0 L127.598 0 L127.598 50.2753 L0 50.2753 L0 0 Z" gXpos="438.772793983257" gYpos="5082.82383316101" gWidth="694.572463750657" gHeight="324" ALIGN="1" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1"/>
+                <ITEXT FONTSIZE="20" CH="Prépa "/>
+                <para ALIGN="1" LINESPMode="1"/>
+                <ITEXT FONTSIZE="20" CH="intégrée"/>
+                <trail ALIGN="1" LINESPMode="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="737.045590803597" YPOS="9076.85383316101" OwnPage="14" ItemID="175168624" PTYPE="4" WIDTH="127.598165631619" HEIGHT="50.2752658408774" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="16" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.598 0 L127.598 50.2753 L0 50.2753 L0 0 Z" copath="M0 0 L127.598 0 L127.598 50.2753 L0 50.2753 L0 0 Z" gXpos="566.371504665905" gYpos="5082.82383316101" gWidth="694.572463750657" gHeight="324" ALIGN="1" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1"/>
+                <ITEXT FONTSIZE="20" CH="Prépa TSI"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="171.277172147619" YPOS="9127.12905877207" OwnPage="14" ItemID="175174288" PTYPE="4" WIDTH="310.571382904623" HEIGHT="54.5114537972458" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="3" TEXTRA="5" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L310.571 0 L310.571 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L310.572 0 L310.572 54.5115 L0 54.5115 L0 0 Z" gXpos="0.602708258600018" gYpos="5133.09905877207" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONTSIZE="20" CH="Un grand choix d'écoles et de débouchés"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="481.848339828" YPOS="9127.12905877207" OwnPage="14" ItemID="175179952" PTYPE="4" WIDTH="127.598165631626" HEIGHT="54.5114537972458" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" gXpos="311.17408330061" gYpos="5133.09905877207" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="609.446965315789" YPOS="9127.12905877207" OwnPage="14" ItemID="175157296" PTYPE="4" WIDTH="127.598165631619" HEIGHT="54.5114537972458" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" gXpos="438.772793983257" gYpos="5133.09905877207" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="737.045590803597" YPOS="9127.12905877207" OwnPage="14" ItemID="175182784" PTYPE="4" WIDTH="127.598165631619" HEIGHT="54.5114537972458" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="43" TEXTRA="6" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" gXpos="566.371504665905" gYpos="5133.09905877207" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="37" FCOLOR="Cyan" CH=""/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="171.277172147619" YPOS="9181.64047233948" OwnPage="14" ItemID="175185616" PTYPE="4" WIDTH="310.571382904623" HEIGHT="54.5114537972458" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="3" TEXTRA="5" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L310.571 0 L310.571 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L310.572 0 L310.572 54.5115 L0 54.5115 L0 0 Z" gXpos="0.602708258600018" gYpos="5187.61047233948" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONTSIZE="20" CH="100 % d'intégrations en écoles d'ingénieurs"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="609.447258274691" YPOS="9181.64047233948" OwnPage="14" ItemID="175160128" PTYPE="4" WIDTH="127.598165631619" HEIGHT="54.5114537972458" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="43" TEXTRA="6" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" gXpos="438.773086942159" gYpos="5187.61047233948" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="737.045590803597" YPOS="9181.64047233948" OwnPage="14" ItemID="180910304" PTYPE="4" WIDTH="127.598165631619" HEIGHT="54.5114537972458" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="43" TEXTRA="6" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" gXpos="566.371504665905" gYpos="5187.61047233948" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="37" FCOLOR="Cyan" CH=""/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="171.277172147619" YPOS="9236.15188590691" OwnPage="14" ItemID="180913136" PTYPE="4" WIDTH="310.571382904623" HEIGHT="54.5114537972457" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="3" TEXTRA="5" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L310.571 0 L310.571 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L310.572 0 L310.572 54.5115 L0 54.5115 L0 0 Z" gXpos="0.602708258600018" gYpos="5242.12188590691" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONTSIZE="20" CH="Un parcours réservé aux bacheliers technologiques"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="481.848339828" YPOS="9236.15188590691" OwnPage="14" ItemID="180898976" PTYPE="4" WIDTH="127.598165631626" HEIGHT="54.5114537972457" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" gXpos="311.17408330061" gYpos="5242.12188590691" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="609.446965315789" YPOS="9236.15188590691" OwnPage="14" ItemID="180901808" PTYPE="4" WIDTH="127.598165631619" HEIGHT="54.5114537972457" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" gXpos="438.772793983257" gYpos="5242.12188590691" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="737.045590803597" YPOS="9236.15188590691" OwnPage="14" ItemID="180904640" PTYPE="4" WIDTH="127.598165631619" HEIGHT="54.5114537972457" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="43" TEXTRA="6" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" gXpos="566.371504665905" gYpos="5242.12188590691" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="37" FCOLOR="Cyan" CH=""/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="171.277172147619" YPOS="9290.66329947433" OwnPage="14" ItemID="180890480" PTYPE="4" WIDTH="310.571382904623" HEIGHT="54.5114537972458" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="3" TEXTRA="14" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L310.571 0 L310.571 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L310.572 0 L310.572 54.5115 L0 54.5115 L0 0 Z" gXpos="0.602708258600018" gYpos="5296.63329947433" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONTSIZE="20" CH="Une formation de haut niveau"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="481.848339828" YPOS="9290.66329947433" OwnPage="14" ItemID="180887648" PTYPE="4" WIDTH="127.598165631626" HEIGHT="54.5114537972458" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" gXpos="311.17408330061" gYpos="5296.63329947433" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="609.446965315789" YPOS="9290.66329947433" OwnPage="14" ItemID="180893312" PTYPE="4" WIDTH="127.598165631619" HEIGHT="54.5114537972458" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="47" TEXTRA="14" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" gXpos="438.772793983257" gYpos="5296.63329947433" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="737.045590803597" YPOS="9290.66329947433" OwnPage="14" ItemID="180896144" PTYPE="4" WIDTH="127.598165631619" HEIGHT="54.5114537972458" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="43" TEXTRA="6" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" gXpos="566.371504665905" gYpos="5296.63329947433" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="37" FCOLOR="Cyan" CH=""/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="171.277172147619" YPOS="9345.17471304174" OwnPage="14" ItemID="180932960" PTYPE="4" WIDTH="310.571382904623" HEIGHT="54.5114537972458" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="3" TEXTRA="13" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L310.571 0 L310.571 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L310.572 0 L310.572 54.5115 L0 54.5115 L0 0 Z" gXpos="0.602708258600018" gYpos="5351.14471304174" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle>
+                    <Tabs Type="0" Pos="9" Fill=""/>
+                </DefaultStyle>
+                <ITEXT FONTSIZE="20" CH="Très fort encadrement"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="481.848339828" YPOS="9345.17471304174" OwnPage="14" ItemID="180921632" PTYPE="4" WIDTH="127.598165631626" HEIGHT="54.5114537972458" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="1" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" gXpos="311.17408330061" gYpos="5351.14471304174" gWidth="694.572463750657" gHeight="324" ALIGN="1" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" LINESPMode="1"/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <trail ALIGN="1" LINESPMode="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="609.446965315789" YPOS="9345.17471304174" OwnPage="14" ItemID="180915968" PTYPE="4" WIDTH="127.598165631619" HEIGHT="54.5114537972458" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" gXpos="438.772793983257" gYpos="5351.14471304174" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="737.045590803597" YPOS="9345.17471304174" OwnPage="14" ItemID="180918800" PTYPE="4" WIDTH="127.598165631619" HEIGHT="54.5114537972458" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="43" TEXTRA="6" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" gXpos="566.371504665905" gYpos="5351.14471304174" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="37" FCOLOR="Cyan" CH=""/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="737.045590801994" YPOS="9127.12905881229" OwnPage="14" ItemID="180927296" PTYPE="4" WIDTH="127.598165631619" HEIGHT="54.5114537972458" FRTYPE="0" CLIPEDIT="1" PWIDTH="1.18654141961244" PCOLOR2="Black" PLINEART="1" TEXTFLOWMODE="2" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="43" TEXTRA="6" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" copath="M0 0 L127.598 0 L127.598 54.5115 L0 54.5115 L0 0 Z" gXpos="566.371504664302" gYpos="5133.09905881229" gWidth="694.572463750657" gHeight="324" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="37" FCOLOR="Cyan" CH=""/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="142.63157895" YPOS="4514.4" OwnPage="7" ItemID="180907472" PTYPE="4" WIDTH="570" HEIGHT="64.5" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L570 0 L570 64.5 L0 64.5 L0 0 Z" copath="M0 0 L570 0 L570 64.5 L0 64.5 L0 0 Z" gXpos="0" gYpos="1905.84" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CPARENT="Default Character Style" CH="Une formation de "/>
+                <ITEXT CPARENT="Emph" CH="haut niveau"/>
+                <trail PARENT="Default Paragraph Style"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="145.63157895" YPOS="3244.84" OwnPage="5" ItemID="180935792" PTYPE="4" WIDTH="675.75" HEIGHT="64.5" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L675.75 0 L675.75 64.5 L0 64.5 L0 0 Z" copath="M0 0 L675.75 0 L675.75 64.5 L0 64.5 L0 0 Z" gXpos="0" gYpos="1270.56" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CPARENT="Default Character Style" CH="Après deux ans de "/>
+                <ITEXT CPARENT="Emph" CH="prépa TSI"/>
+                <trail PARENT="Default Paragraph Style"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="142.38157895" YPOS="9597.02" OwnPage="15" ItemID="180949952" PTYPE="4" WIDTH="671.6390977" HEIGHT="48" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L671.639 0 L671.639 48 L0 48 L0 0 Z" copath="M0 0 L671.639 0 L671.639 48 L0 48 L0 0 Z" gXpos="0" gYpos="5082.24" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CPARENT="Default Character Style" CH="Le lycée "/>
+                <ITEXT CPARENT="Emph" CH="Etienne Mimard"/>
+                <trail PARENT="Default Paragraph Style" LINESPMode="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="513.744255851948" YPOS="1449.11040508147" OwnPage="2" ItemID="174249936" PTYPE="2" WIDTH="274.5947271989" HEIGHT="200.787900003274" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.789065308042816" LOCALSCY="0.789065308042816" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="aeronautique.jpg" IRENDER="0" EMBEDDED="0" path="M0 0 L274.595 0 L274.595 200.788 L0 200.788 L0 0 Z" copath="M0 0 L274.595 0 L274.595 200.788 L0 200.788 L0 0 Z" gXpos="353.494255851948" gYpos="-230.359594918528" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="514.25" YPOS="1567.515" OwnPage="2" ItemID="183550000" PTYPE="2" WIDTH="220.39406779661" HEIGHT="149" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="-45.25" LOCALY="-20.8849999999999" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" Pagenumber="0" PFILE="infrastructure.jpg" IRENDER="0" EMBEDDED="0" path="M0 0 L220.394 0 L220.394 149 L0 149 L0 0 Z" copath="M0 0 L220.394 0 L220.394 149 L0 149 L0 0 Z" gXpos="120" gYpos="-112.955" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="513.686610169491" YPOS="1721.22559322034" OwnPage="2" ItemID="175190000" PTYPE="2" WIDTH="220.17779661017" HEIGHT="124" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.688055614406781" LOCALSCY="0.688055614406781" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="energie.jpeg" IRENDER="0" EMBEDDED="0" path="M0 0 L220.178 0 L220.178 124 L0 124 L0 0 Z" copath="M0 0 L220.178 0 L220.178 124 L0 124 L0 0 Z" gXpos="-108.313389830509" gYpos="40.6655932203389" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="210" YPOS="11568.86" OwnPage="18" ItemID="180930128" PTYPE="4" WIDTH="631.38157895" HEIGHT="258.000000000001" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L631.382 0 L631.382 258 L0 258 L0 0 Z" copath="M0 0 L631.382 0 L631.382 258 L0 258 L0 0 Z" gXpos="0" gYpos="6352.8" gWidth="0" gHeight="0" PSTYLE="Ma liste à puce" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Ma liste à puce" LINESPMode="0" LINESP="32">
+                    <Tabs Type="1" Pos="29" Fill=""/>
+                    <Tabs Type="0" Pos="38" Fill=""/>
+                </DefaultStyle>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT FONT="Calibri Regular" FONTSIZE="25" FCOLOR="Black" CH="Un"/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="27" FCOLOR="Cyan" CH=" Internat"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="32"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT FONT="Calibri Regular" FCOLOR="Black" CH="Un"/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH=" Partenariat"/>
+                <ITEXT CH=" avec l'ENISE - Centrale Lyon et l'IUT de Saint Etienne "/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="32"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="D'"/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="27" FCOLOR="Cyan" CH="excellents"/>
+                <ITEXT CH=" résultats "/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="32"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Une ambiance "/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="27" FCOLOR="Cyan" CH="conviviale"/>
+                <trail PARENT="Ma liste à puce" LINESPMode="0" LINESP="32"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="142.38157895" YPOS="11502.86" OwnPage="18" ItemID="180938624" PTYPE="4" WIDTH="671.6390977" HEIGHT="48" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L671.639 0 L671.639 48 L0 48 L0 0 Z" copath="M0 0 L671.639 0 L671.639 48 L0 48 L0 0 Z" gXpos="0" gYpos="6352.8" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CPARENT="Default Character Style" CH="Le lycée "/>
+                <ITEXT CPARENT="Emph" CH="Etienne Mimard"/>
+                <trail PARENT="Default Paragraph Style" LINESPMode="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="210" YPOS="10933.58" OwnPage="17" ItemID="180941456" PTYPE="4" WIDTH="631.38157895" HEIGHT="164.931186440681" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L631.382 0 L631.382 164.931 L0 164.931 L0 0 Z" copath="M0 0 L631.382 0 L631.382 164.931 L0 164.931 L0 0 Z" gXpos="0" gYpos="5717.52" gWidth="0" gHeight="0" PSTYLE="Ma liste à puce" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Ma liste à puce" LINESPMode="0" LINESP="32">
+                    <Tabs Type="1" Pos="29" Fill=""/>
+                    <Tabs Type="0" Pos="38" Fill=""/>
+                </DefaultStyle>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT FONT="Calibri Regular" FONTSIZE="25" FCOLOR="Black" CH="Un"/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="27" FCOLOR="Cyan" CH=" Internat"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="32"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT FONT="Calibri Regular" FCOLOR="Black" CH="Un"/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH=" Partenariat"/>
+                <ITEXT CH=" avec l'ENISE - Centrale Lyon et l'IUT de Saint Etienne "/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="32"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="D'"/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="27" FCOLOR="Cyan" CH="excellents"/>
+                <ITEXT CH=" résultats "/>
+                <ITEXT FONTSIZE="16" CH="(tous les ans, nous envoyons des étudiants dans les écoles les plus prestigieuses : Centrales, Mines, Arts et Métiers,...)"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="32"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="142.38157895" YPOS="10867.58" OwnPage="17" ItemID="180944288" PTYPE="4" WIDTH="671.6390977" HEIGHT="48" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L671.639 0 L671.639 48 L0 48 L0 0 Z" copath="M0 0 L671.639 0 L671.639 48 L0 48 L0 0 Z" gXpos="0" gYpos="5717.52" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CPARENT="Default Character Style" CH="Le lycée "/>
+                <ITEXT CPARENT="Emph" CH="Etienne Mimard"/>
+                <trail PARENT="Default Paragraph Style" LINESPMode="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="210" YPOS="10298.3" OwnPage="16" ItemID="180947120" PTYPE="4" WIDTH="631.38157895" HEIGHT="99.7366101694934" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L631.382 0 L631.382 99.7366 L0 99.7366 L0 0 Z" copath="M0 0 L631.382 0 L631.382 99.7366 L0 99.7366 L0 0 Z" gXpos="0" gYpos="5082.24" gWidth="0" gHeight="0" PSTYLE="Ma liste à puce" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Ma liste à puce" LINESPMode="0" LINESP="32">
+                    <Tabs Type="1" Pos="29" Fill=""/>
+                    <Tabs Type="0" Pos="38" Fill=""/>
+                </DefaultStyle>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT FONT="Calibri Regular" FONTSIZE="25" FCOLOR="Black" CH="Un"/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="27" FCOLOR="Cyan" CH=" Internat"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="32"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT FONT="Calibri Regular" FCOLOR="Black" CH="Un"/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH=" Partenariat"/>
+                <ITEXT CH=" avec l'ENISE - Centrale Lyon et l'IUT de Saint Etienne "/>
+                <ITEXT FONTSIZE="16" CH="(des places sont réservées à nos étudiants les plus en difficulté)"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="32"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="142.38157895" YPOS="10232.3" OwnPage="16" ItemID="180924464" PTYPE="4" WIDTH="671.6390977" HEIGHT="48" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L671.639 0 L671.639 48 L0 48 L0 0 Z" copath="M0 0 L671.639 0 L671.639 48 L0 48 L0 0 Z" gXpos="0" gYpos="5082.24" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CPARENT="Default Character Style" CH="Le lycée "/>
+                <ITEXT CPARENT="Emph" CH="Etienne Mimard"/>
+                <trail PARENT="Default Paragraph Style" LINESPMode="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="248.949152542373" YPOS="9703.76542372881" OwnPage="15" ItemID="182572976" PTYPE="4" WIDTH="484.881355932204" HEIGHT="218.033898305084" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L484.881 0 L484.881 218.034 L0 218.034 L0 0 Z" copath="M0 0 L484.881 0 L484.881 218.034 L0 218.034 L0 0 Z" gXpos="248.949152542373" gYpos="9703.76542372881" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle LINESPMode="0" LINESP="32"/>
+                <ITEXT FONTSIZE="25" CH="- une bonne ambiance"/>
+                <para LINESPMode="0" LINESP="32"/>
+                <ITEXT FONTSIZE="25" CH="- des gens avec qui travailler, se détendre"/>
+                <para LINESPMode="0" LINESP="32"/>
+                <ITEXT FONTSIZE="25" CH="- pas de transport"/>
+                <para LINESPMode="0" LINESP="32"/>
+                <ITEXT FONTSIZE="25" CH="- 1800 euros par an "/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="25" CH="tout compris"/>
+                <trail LINESPMode="0" LINESP="32"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="557.674" YPOS="10451.9010169492" OwnPage="16" ItemID="175192720" PTYPE="2" WIDTH="255" HEIGHT="75" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.75" LOCALSCY="0.75" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" Pagenumber="0" PFILE="logo-enise-couleur-@x2.png" IRENDER="0" EMBEDDED="0" path="M0 0 L255 0 L255 75 L0 75 L0 0 Z" copath="M0 0 L255 0 L255 75 L0 75 L0 0 Z" gXpos="557.674" gYpos="10451.9010169492" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="223.674" YPOS="10435.9010169492" OwnPage="16" ItemID="174926640" PTYPE="2" WIDTH="286.372881355932" HEIGHT="107" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.421136590229312" LOCALSCY="0.421136590229312" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="IUT-CMJN.png" IRENDER="0" EMBEDDED="0" path="M0 0 L286.373 0 L286.373 107 L0 107 L0 0 Z" copath="M0 0 L286.373 0 L286.373 107 L0 107 L0 0 Z" gXpos="223.674" gYpos="10435.9010169492" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="223.674" YPOS="11117.1044067797" OwnPage="17" ItemID="182581472" PTYPE="2" WIDTH="678.216" HEIGHT="223.033898305083" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.1867955597195" LOCALSCY="0.1867955597195" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="stat.jpg" PRFILE="Embedded GIMP built-in sRGB" IRENDER="0" EPROF="Embedded GIMP built-in sRGB" path="M0 0 L678.216 0 L678.216 223.034 L0 223.034 L0 0 Z" copath="M0 0 L678.216 0 L678.216 223.034 L0 223.034 L0 0 Z" gXpos="223.674" gYpos="11117.1044067797" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="231.35593220339" YPOS="11334.4603389831" OwnPage="17" ItemID="182567312" PTYPE="4" WIDTH="126.64406779661" HEIGHT="15.2542372881344" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L126.644 0 L126.644 15.2542 L0 15.2542 L0 0 Z" copath="M0 0 L126.644 0 L126.644 15.2542 L0 15.2542 L0 0 Z" gXpos="231.35593220339" gYpos="11334.4603389831" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="Calibri Italic" FONTSIZE="12" CH="source : www.etudiant.fr"/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="142.992481203008" YPOS="2608.74616541353" OwnPage="4" ItemID="182558816" PTYPE="4" WIDTH="671.639097746992" HEIGHT="122.00383458647" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L671.639 0 L671.639 122.004 L0 122.004 L0 0 Z" copath="M0 0 L671.639 0 L671.639 122.004 L0 122.004 L0 0 Z" gXpos="0" gYpos="635.28" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CPARENT="Default Character Style" CH="Le métier d'"/>
+                <ITEXT CPARENT="Emph" CH="Ingénieur"/>
+                <ITEXT CPARENT="Default Character Style" CH=" c'est"/>
+                <trail PARENT="Default Paragraph Style"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="210" YPOS="2670.05443609023" OwnPage="4" ItemID="182570144" PTYPE="4" WIDTH="591.75" HEIGHT="265.47556390977" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L591.75 0 L591.75 265.476 L0 265.476 L0 0 Z" copath="M0 0 L591.75 0 L591.75 265.476 L0 265.476 L0 0 Z" gXpos="0" gYpos="635.28" gWidth="0" gHeight="0" PSTYLE="Ma liste à puce" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Ma liste à puce" LINESPMode="0" LINESP="21">
+                    <Tabs Type="1" Pos="29" Fill=""/>
+                    <Tabs Type="0" Pos="38" Fill=""/>
+                </DefaultStyle>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab FONTSIZE="25"/>
+                <ITEXT FONTSIZE="25" CH="Une grande "/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="25" FCOLOR="Cyan" CH="diversité"/>
+                <ITEXT FONTSIZE="25" CH=" de débouchés"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="21"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="21"/>
+                <tab FONTSIZE="25"/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab FONTSIZE="25"/>
+                <ITEXT FONTSIZE="25" CH="Des postes "/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="25" FCOLOR="Cyan" CH="intéressants"/>
+                <ITEXT FONTSIZE="25" CH=" et évolutifs"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="21"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="21"/>
+                <tab FONTSIZE="25"/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab FONTSIZE="25"/>
+                <ITEXT FONTSIZE="25" CH="Une "/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="25" FCOLOR="Cyan" CH="insertion professionnelle"/>
+                <ITEXT FONTSIZE="25" CH=" "/>
+                <ITEXT FONT="Calibri Regular" FONTSIZE="25" FCOLOR="Black" CH="rapide"/>
+                <ITEXT FONTSIZE="25" CH=" "/>
+                <ITEXT FONTSIZE="14" CH="(66% des jeunes diplomés trouvent leur premier emploi avant d'obtenir leur diplome d'ingénieur, "/>
+                <ITEXT FONT="Calibri Italic" FONTSIZE="14" CH="www.etudiant.fr"/>
+                <ITEXT FONTSIZE="14" CH=") "/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="21"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="21"/>
+                <tab FONTSIZE="25"/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab FONTSIZE="25"/>
+                <ITEXT FONTSIZE="25" CH="Un "/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="25" FCOLOR="Cyan" CH="salaire d'embauche"/>
+                <ITEXT FONTSIZE="25" CH=" élevé"/>
+                <ITEXT CH=" "/>
+                <ITEXT FONTSIZE="14" CH="(le salaire médiant lors de la première embauche est de 36000 euros par an, "/>
+                <ITEXT FONT="Calibri Italic" FONTSIZE="14" CH="www.etudiant.fr"/>
+                <ITEXT FONTSIZE="14" CH=")"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="21"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="21"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="142.992481203008" YPOS="1973.46616541353" OwnPage="3" ItemID="182587136" PTYPE="4" WIDTH="671.639097746992" HEIGHT="122.00383458647" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L671.639 0 L671.639 122.004 L0 122.004 L0 0 Z" copath="M0 0 L671.639 0 L671.639 122.004 L0 122.004 L0 0 Z" gXpos="0" gYpos="0" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CPARENT="Default Character Style" CH="Le métier d'"/>
+                <ITEXT CPARENT="Emph" CH="Ingénieur"/>
+                <ITEXT CPARENT="Default Character Style" CH=" c'est"/>
+                <trail PARENT="Default Paragraph Style"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="210" YPOS="2034.77443609023" OwnPage="3" ItemID="182575808" PTYPE="4" WIDTH="591.75" HEIGHT="71.0655639097702" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L591.75 0 L591.75 71.0656 L0 71.0656 L0 0 Z" copath="M0 0 L591.75 0 L591.75 71.0656 L0 71.0656 L0 0 Z" gXpos="0" gYpos="0" gWidth="0" gHeight="0" PSTYLE="Ma liste à puce" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Ma liste à puce" LINESPMode="0" LINESP="21">
+                    <Tabs Type="1" Pos="29" Fill=""/>
+                    <Tabs Type="0" Pos="38" Fill=""/>
+                </DefaultStyle>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab FONTSIZE="25"/>
+                <ITEXT FONTSIZE="25" CH="Une grande "/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="25" FCOLOR="Cyan" CH="diversité"/>
+                <ITEXT FONTSIZE="25" CH=" de débouchés"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="21"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="21"/>
+                <tab FONTSIZE="25"/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab FONTSIZE="25"/>
+                <ITEXT FONTSIZE="25" CH="Des postes "/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="25" FCOLOR="Cyan" CH="intéressants"/>
+                <ITEXT FONTSIZE="25" CH=" et évolutifs"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="21"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="21"/>
+                <tab FONTSIZE="25"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="21"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="253.593220338983" YPOS="1450.72881355932" OwnPage="2" ItemID="182578640" PTYPE="4" WIDTH="266.033898305085" HEIGHT="477.152542372881" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L266.034 0 L266.034 477.153 L0 477.153 L0 0 Z" copath="M0 0 L266.034 0 L266.034 477.153 L0 477.153 L0 0 Z" gXpos="253.593220338983" gYpos="1450.72881355932" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONTSIZE="23" CH="aéronautique"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="29"/>
+                <ITEXT FONTSIZE="23" CH="aérospatiale"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="29"/>
+                <ITEXT FONTSIZE="23" CH="énergie"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="29"/>
+                <ITEXT FONTSIZE="23" CH="environnement"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="29"/>
+                <ITEXT FONTSIZE="23" CH="génie civil "/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="29"/>
+                <ITEXT FONTSIZE="23" CH="robotique"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="29"/>
+                <ITEXT FONTSIZE="23" CH="mécanique"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="29"/>
+                <ITEXT FONTSIZE="23" CH="électronique"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="29"/>
+                <ITEXT FONTSIZE="23" CH="systèmes embarqués"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="29"/>
+                <ITEXT FONTSIZE="23" CH="informatique"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="29"/>
+                <ITEXT FONTSIZE="23" CH="transport"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="29"/>
+                <ITEXT FONTSIZE="23" CH="défense "/>
+                <para LINESP="29"/>
+                <ITEXT FONTSIZE="23" CH="..."/>
+                <trail LINESP="29"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="249.779661016949" YPOS="2115.84" OwnPage="3" ItemID="182561648" PTYPE="4" WIDTH="373.813559322034" HEIGHT="178.397288135593" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L373.814 0 L373.814 178.397 L0 178.397 L0 0 Z" copath="M0 0 L373.814 0 L373.814 178.397 L0 178.397 L0 0 Z" gXpos="249.779661016949" gYpos="2115.84" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle LINESPMode="0"/>
+                <ITEXT FONTSIZE="22" CH="- chef de projet"/>
+                <para LINESPMode="0" LINESP="29"/>
+                <ITEXT FONTSIZE="22" CH="- innovation"/>
+                <para LINESPMode="0" LINESP="29"/>
+                <ITEXT FONTSIZE="22" CH="- développement"/>
+                <para LINESPMode="0" LINESP="29"/>
+                <ITEXT FONTSIZE="22" CH="- rôle d'interface et de dialogue"/>
+                <para LINESPMode="0" LINESP="29"/>
+                <para LINESPMode="0"/>
+                <ITEXT CH="..."/>
+                <trail/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="208.842105263158" YPOS="3941.15007518797" OwnPage="6" ItemID="182589968" PTYPE="4" WIDTH="537.157894736842" HEIGHT="145.689924812031" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L537.158 0 L537.158 145.69 L0 145.69 L0 0 Z" copath="M0 0 L537.158 0 L537.158 145.69 L0 145.69 L0 0 Z" gXpos="0" gYpos="1270.56" gWidth="0" gHeight="0" PSTYLE="Ma liste à puce" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Ma liste à puce">
+                    <Tabs Type="1" Pos="29" Fill=""/>
+                    <Tabs Type="0" Pos="38" Fill=""/>
+                </DefaultStyle>
+                <tab FONTSIZE="25"/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab FONTSIZE="25"/>
+                <ITEXT FONTSIZE="25" CH="+ d'une "/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="27" FCOLOR="Cyan" CH="centaine d'écoles"/>
+                <ITEXT FONTSIZE="25" CH=" d'ingénieurs partout en France, sur "/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="27" FCOLOR="Cyan" CH="concours"/>
+                <ITEXT FONTSIZE="25" CH=" et sur "/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="27" FCOLOR="Cyan" CH="dossier"/>
+                <para PARENT="Ma liste à puce" LINESPMode="1"/>
+                <para PARENT="Ma liste à puce" LINESPMode="1"/>
+                <tab FONTSIZE="25"/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="25" FCOLOR="Cyan" CH=""/>
+                <tab FONTSIZE="25"/>
+                <ITEXT FONTSIZE="25" CH="+ de "/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="27" FCOLOR="Cyan" CH="700 places"/>
+                <ITEXT FONTSIZE="25" CH=" réservées aux TSI"/>
+                <para PARENT="Ma liste à puce" LINESPMode="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="145.63157895" YPOS="3880.12" OwnPage="6" ItemID="182584304" PTYPE="4" WIDTH="675.75" HEIGHT="64.5" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L675.75 0 L675.75 64.5 L0 64.5 L0 0 Z" copath="M0 0 L675.75 0 L675.75 64.5 L0 64.5 L0 0 Z" gXpos="0" gYpos="1270.56" gWidth="0" gHeight="0" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CPARENT="Default Character Style" CH="Après deux ans de "/>
+                <ITEXT CPARENT="Emph" CH="prépa TSI"/>
+                <trail PARENT="Default Paragraph Style"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="208" YPOS="8329.36" OwnPage="13" ItemID="182564480" PTYPE="4" WIDTH="499.796610169492" HEIGHT="445.44" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L499.797 0 L499.797 445.44 L0 445.44 L0 0 Z" copath="M0 0 L499.797 0 L499.797 445.44 L0 445.44 L0 0 Z" gXpos="0" gYpos="4446.96" gWidth="0" gHeight="0" PSTYLE="Ma liste à puce" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Ma liste à puce" LINESPMode="0" LINESP="20">
+                    <Tabs Type="1" Pos="29" Fill=""/>
+                    <Tabs Type="0" Pos="38" Fill=""/>
+                </DefaultStyle>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="24" CH="La prépa TSI c'est :"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Une poursuite et un "/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="approfondissement"/>
+                <ITEXT CH=" des connaissances aquises au lycée"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Un équilibre entre cours, TP et TD ("/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="50/50"/>
+                <ITEXT CH=")"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Des "/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="petits effectifs"/>
+                <ITEXT CH=" (15 élèves en TD et en TP)"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Des professeurs "/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="disponibles "/>
+                <ITEXT CH="et à l'"/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="écoute"/>
+                <ITEXT CH=" (un professeur par classe et par matière)"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Un suivi "/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="individualisé"/>
+                <ITEXT CH=" hebdomadaire (colle)"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Du travail, mais une"/>
+                <ITEXT FONT="Calibri Bold" CH=" "/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="bonne ambiance"/>
+                <ITEXT CH=", et beaucoup de "/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="solidarité"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="208" YPOS="7694.08" OwnPage="12" ItemID="182606960" PTYPE="4" WIDTH="499.796610169492" HEIGHT="445.44" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L499.797 0 L499.797 445.44 L0 445.44 L0 0 Z" copath="M0 0 L499.797 0 L499.797 445.44 L0 445.44 L0 0 Z" gXpos="0" gYpos="3811.68" gWidth="0" gHeight="0" PSTYLE="Ma liste à puce" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Ma liste à puce" LINESPMode="0" LINESP="20">
+                    <Tabs Type="1" Pos="29" Fill=""/>
+                    <Tabs Type="0" Pos="38" Fill=""/>
+                </DefaultStyle>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="24" CH="La prépa TSI c'est :"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Une poursuite et un "/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="approfondissement"/>
+                <ITEXT CH=" des connaissances aquises au lycée"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Un équilibre entre cours, TP et TD ("/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="50/50"/>
+                <ITEXT CH=")"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Des "/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="petits effectifs"/>
+                <ITEXT CH=" (15 élèves en TD et en TP)"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Des professeurs "/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="disponibles "/>
+                <ITEXT CH="et à l'"/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="écoute"/>
+                <ITEXT CH=" (un professeur par classe et par matière)"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Un suivi "/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="individualisé"/>
+                <ITEXT CH=" hebdomadaire (colle)"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="208" YPOS="7058.8" OwnPage="11" ItemID="182615456" PTYPE="4" WIDTH="499.796610169492" HEIGHT="445.44" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L499.797 0 L499.797 445.44 L0 445.44 L0 0 Z" copath="M0 0 L499.797 0 L499.797 445.44 L0 445.44 L0 0 Z" gXpos="0" gYpos="3176.4" gWidth="0" gHeight="0" PSTYLE="Ma liste à puce" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Ma liste à puce" LINESPMode="0" LINESP="20">
+                    <Tabs Type="1" Pos="29" Fill=""/>
+                    <Tabs Type="0" Pos="38" Fill=""/>
+                </DefaultStyle>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="24" CH="La prépa TSI c'est :"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Une poursuite et un "/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="approfondissement"/>
+                <ITEXT CH=" des connaissances aquises au lycée"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Un équilibre entre cours, TP et TD ("/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="50/50"/>
+                <ITEXT CH=")"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Des "/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="petits effectifs"/>
+                <ITEXT CH=" (15 élèves en TD et en TP)"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Des professeurs "/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="disponibles "/>
+                <ITEXT CH="et à l'"/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="écoute"/>
+                <ITEXT CH=" (un professeur par classe et par matière)"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="208" YPOS="6423.52" OwnPage="10" ItemID="182601296" PTYPE="4" WIDTH="499.796610169492" HEIGHT="445.44" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L499.797 0 L499.797 445.44 L0 445.44 L0 0 Z" copath="M0 0 L499.797 0 L499.797 445.44 L0 445.44 L0 0 Z" gXpos="0" gYpos="2541.12" gWidth="0" gHeight="0" PSTYLE="Ma liste à puce" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Ma liste à puce" LINESPMode="0" LINESP="20">
+                    <Tabs Type="1" Pos="29" Fill=""/>
+                    <Tabs Type="0" Pos="38" Fill=""/>
+                </DefaultStyle>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="24" CH="La prépa TSI c'est :"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Une poursuite et un "/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="approfondissement"/>
+                <ITEXT CH=" des connaissances aquises au lycée"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Un équilibre entre cours, TP et TD ("/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="50/50"/>
+                <ITEXT CH=")"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Des "/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="petits effectifs"/>
+                <ITEXT CH=" (15 élèves en TD et en TP)"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="208" YPOS="5788.24" OwnPage="9" ItemID="186280464" PTYPE="4" WIDTH="499.796610169492" HEIGHT="445.44" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="0" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L499.797 0 L499.797 445.44 L0 445.44 L0 0 Z" copath="M0 0 L499.797 0 L499.797 445.44 L0 445.44 L0 0 Z" gXpos="0" gYpos="1905.84" gWidth="0" gHeight="0" PSTYLE="Ma liste à puce" LAYER="1" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle PARENT="Ma liste à puce" LINESPMode="0" LINESP="20">
+                    <Tabs Type="1" Pos="29" Fill=""/>
+                    <Tabs Type="0" Pos="38" Fill=""/>
+                </DefaultStyle>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <ITEXT FONT="Calibri Bold" FONTSIZE="24" CH="La prépa TSI c'est :"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Une poursuite et un "/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="approfondissement"/>
+                <ITEXT CH=" des connaissances aquises au lycée"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <tab/>
+                <ITEXT FONT="Dingbats Regular" FONTSIZE="20" FCOLOR="Cyan" CH=""/>
+                <tab/>
+                <ITEXT CH="Un équilibre entre cours, TP et TD ("/>
+                <ITEXT FONT="Calibri Bold" FCOLOR="Cyan" CH="50/50"/>
+                <ITEXT CH=")"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+                <para PARENT="Ma liste à puce" LINESPMode="0" LINESP="20"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="265.945" YPOS="4576.62711864407" OwnPage="7" ItemID="186314448" PTYPE="12" WIDTH="510" HEIGHT="473.612881355931" FRTYPE="3" CLIPEDIT="1" ANNAME="g1523" groupWidth="643.776983763936" groupHeight="596.77371758164" groupClips="1" path="M0 0 L510 0 L510 473.613 L0 473.613 L0 0 Z" copath="M0 0 L0.794188 0 L0.794188 0.795614 L0 0.795614 L0 0 Z" gXpos="-45.5697547803271" gYpos="-16.2345676177438" gWidth="0" gHeight="0" LAYER="3">
+            <PAGEOBJECT XPOS="265.945" YPOS="4576.62711864407" OwnPage="7" ItemID="186317280" PTYPE="12" WIDTH="643.776983763936" HEIGHT="596.77371758164" FRTYPE="3" CLIPEDIT="1" ANNAME="g1551" groupWidth="643.776983763936" groupHeight="596.77371758164" groupClips="1" path="M-2.84217e-14 2.41585e-13 L643.777 2.41585e-13 L643.777 596.774 L-2.84217e-14 596.774 L-2.84217e-14 2.41585e-13 Z" copath="M0 0 L1 0 L1 1 L0 1 L0 0 Z" gXpos="0" gYpos="0" gWidth="643.776983763936" gHeight="596.77371758164" LAYER="3">
+                <PAGEOBJECT XPOS="265.945" YPOS="4576.62711864407" OwnPage="7" ItemID="186322944" PTYPE="6" WIDTH="643.776983763936" HEIGHT="596.77371758164" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.702868786070698" PCOLOR="FromSVG#ffffff" PLINEART="1" ANNAME=" path1559" TEXTFLOWMODE="1" path="M0 0 L643.777 0 L643.777 596.774 L0 596.774 L0 0 Z" fillRule="0" gXpos="0" gYpos="0" gWidth="643.776983763936" gHeight="596.77371758164" LAYER="3"/>
+            </PAGEOBJECT>
+            <PAGEOBJECT XPOS="282.509824168622" YPOS="4597.4626972984" OwnPage="7" ItemID="193446400" PTYPE="12" WIDTH="544.512032981013" HEIGHT="548.401130664371" FRTYPE="3" CLIPEDIT="1" ANNAME="g1563" groupWidth="544.512032981013" groupHeight="548.401130664371" groupClips="1" path="M-228.08 -146.737 L795.92 -146.737 L795.92 621.263 L-228.08 621.263 L-228.08 -146.737 Z" copath="M0 0 L1 0 L1 1 L0 1 L0 0 Z" gXpos="16.5648241686216" gYpos="20.8355786543334" gWidth="643.776983763936" gHeight="596.77371758164" LAYER="3">
+                <PAGEOBJECT XPOS="764.358863293341" YPOS="4997.90607262838" OwnPage="7" ItemID="193460560" PTYPE="12" WIDTH="62.6629938562938" HEIGHT="63.6348554073602" FRTYPE="0" CLIPEDIT="0" ANNAME="g1569" groupWidth="62.6629938562938" groupHeight="63.6348554073602" groupClips="1" path="M0 0 L62.663 0 L62.663 63.6349 L0 63.6349 L0 0 Z" copath="M0 0 L1 0 L1 1 L0 1 L0 0 Z" gXpos="481.84903912472" gYpos="400.44337532998" gWidth="544.512032981013" gHeight="548.401130664371" LAYER="3">
+                    <PAGEOBJECT XPOS="764.358863293341" YPOS="4997.90607262838" OwnPage="7" ItemID="193463392" PTYPE="6" WIDTH="62.6629938562938" HEIGHT="23.739409484825" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.848839274947542" PCOLOR="FromSVG#000000" PLINEART="1" TEXTFLOWMODE="1" path="M19.0873 23.2757 L16.1254 23.2757 L16.1254 4.08372 L10.3215 17.1426 L8.52644 17.1426 L2.76735 4.08372 L2.76735 23.2757 L0 23.2757 L0 1.00223 L4.03884 1.00223 L9.60347 13.403 L14.9736 1.00223 L19.0873 1.00223 L19.0873 23.2757 Z M32.6046 19.1621 L32.6046 14.5249 C31.9365 14.5847 31.0913 14.667 30.0691 14.7717 C29.0469 14.8764 28.2217 15.0235 27.5935 15.213 C26.8455 15.4423 26.2272 15.7939 25.7386 16.2676 C25.2499 16.7412 25.0056 17.4019 25.0056 18.2496 C25.0056 19.2069 25.2749 19.9299 25.8134 20.4186 C26.3519 20.9072 27.1397 21.1516 28.1768 21.1516 C29.0644 21.1516 29.8672 20.9596 30.5852 20.5757 C31.3032 20.1917 31.9764 19.7205 32.6046 19.1621 Z M32.6046 21.4956 C32.3752 21.6651 32.0686 21.902 31.6847 22.2061 C31.3007 22.5103 30.9292 22.7521 30.5702 22.9316 C30.0716 23.1909 29.5904 23.3904 29.1267 23.53 C28.663 23.6696 28.0123 23.7394 27.1746 23.7394 C26.4865 23.7394 25.8333 23.6098 25.215 23.3505 C24.5967 23.0912 24.0532 22.7272 23.5845 22.2585 C23.1358 21.7998 22.7768 21.2338 22.5075 20.5607 C22.2383 19.8876 22.1036 19.177 22.1036 18.4291 C22.1036 17.2723 22.348 16.2875 22.8366 15.4747 C23.3253 14.662 24.0981 14.0163 25.1552 13.5376 C26.0926 13.1088 27.1995 12.8121 28.476 12.6476 C29.7525 12.483 31.1287 12.3608 32.6046 12.2811 L32.6046 11.7426 C32.6046 11.0844 32.5049 10.5533 32.3054 10.1495 C32.106 9.74557 31.8268 9.43393 31.4678 9.21454 C31.1087 8.98517 30.67 8.83309 30.1514 8.7583 C29.6328 8.68351 29.0993 8.64611 28.5508 8.64611 C27.9026 8.64611 27.1397 8.74334 26.2621 8.93781 C25.3846 9.13227 24.507 9.41399 23.6294 9.78297 L23.4649 9.78297 L23.4649 6.92586 C23.9834 6.77628 24.7264 6.61173 25.6937 6.43223 C26.661 6.25272 27.6184 6.16297 28.5658 6.16297 C29.7126 6.16297 30.6799 6.25272 31.4678 6.43223 C32.2556 6.61173 32.9636 6.93584 33.5919 7.40454 C34.2002 7.86327 34.654 8.45663 34.9531 9.18462 C35.2523 9.91261 35.4019 10.8002 35.4019 11.8473 L35.4019 23.2757 L32.6046 23.2757 L32.6046 21.4956 Z M44.4503 23.6048 C42.9146 23.6048 41.7179 23.1685 40.8602 22.2959 C40.0026 21.4233 39.5738 20.0446 39.5738 18.1598 L39.5738 8.90041 L37.674 8.90041 L37.674 6.56686 L39.5738 6.56686 L39.5738 1.76512 L42.386 1.76512 L42.386 6.56686 L47.5617 6.56686 L47.5617 8.90041 L42.386 8.90041 L42.386 16.8435 C42.386 17.6911 42.401 18.3443 42.4309 18.803 C42.4608 19.2618 42.5755 19.6906 42.7749 20.0895 C42.9445 20.4385 43.2187 20.7003 43.5977 20.8748 C43.9766 21.0493 44.4902 21.1366 45.1384 21.1366 C45.5971 21.1366 46.0409 21.0693 46.4697 20.9347 C46.8985 20.8 47.2077 20.6878 47.3972 20.5981 L47.5617 20.5981 L47.5617 23.1261 C47.0332 23.2757 46.4972 23.3929 45.9537 23.4776 C45.4102 23.5624 44.909 23.6048 44.4503 23.6048 Z M62.663 23.2757 L59.8508 23.2757 L59.8508 13.762 C59.8508 12.9941 59.8134 12.2786 59.7386 11.6154 C59.6638 10.9522 59.5217 10.4212 59.3123 10.0223 C59.0829 9.60347 58.7638 9.29183 58.3549 9.08739 C57.946 8.88296 57.3876 8.78074 56.6795 8.78074 C55.9815 8.78074 55.2609 8.96772 54.518 9.34169 C53.7751 9.71566 53.0496 10.2018 52.3415 10.8002 L52.3415 23.2757 L49.5293 23.2757 L49.5293 0 L52.3415 0 L52.3415 8.42173 C53.1792 7.6738 54.0069 7.10038 54.8247 6.70148 C55.6424 6.30259 56.505 6.10314 57.4125 6.10314 C59.058 6.10314 60.3444 6.64414 61.2718 7.72615 C62.1993 8.80816 62.663 10.3763 62.663 12.4307 L62.663 23.2757 Z" gXpos="0" gYpos="0" gWidth="62.6629938562938" gHeight="63.6348554073602" LAYER="3"/>
+                    <PAGEOBJECT XPOS="773.465157982524" YPOS="5037.80151855092" OwnPage="7" ItemID="193452064" PTYPE="6" WIDTH="45.417221801603" HEIGHT="23.739409484825" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.848839274947542" PCOLOR="FromSVG#000000" PLINEART="1" TEXTFLOWMODE="1" path="M10.86 23.2757 L0 23.2757 L0 21.002 L4.03884 21.002 L4.03884 6.07322 L0 6.07322 L0 4.03884 C1.52578 4.03884 2.65018 3.82194 3.37318 3.38814 C4.09618 2.95434 4.50256 2.1341 4.59231 0.927438 L6.91091 0.927438 L6.91091 21.002 L10.86 21.002 L10.86 23.2757 Z M28.9165 12.1315 C28.9165 16.1304 28.3356 19.0648 27.1738 20.9347 C26.012 22.8045 24.2194 23.7394 21.7961 23.7394 C19.3429 23.7394 17.5429 22.787 16.3961 20.8823 C15.2492 18.9776 14.6758 16.0706 14.6758 12.1614 C14.6758 8.1425 15.2567 5.20312 16.4185 3.34326 C17.5803 1.4834 19.3728 0.553471 21.7961 0.553471 C24.2494 0.553471 26.0494 1.51581 27.1962 3.44049 C28.343 5.36518 28.9165 8.26217 28.9165 12.1315 Z M25.087 18.9227 C25.3762 18.1848 25.5807 17.2523 25.7003 16.1254 C25.82 14.9986 25.8798 13.6672 25.8798 12.1315 C25.8798 10.6057 25.82 9.27936 25.7003 8.15248 C25.5807 7.02559 25.3713 6.08818 25.0721 5.34025 C24.7729 4.58234 24.3615 4.00643 23.838 3.61252 C23.3144 3.21861 22.6338 3.02165 21.7961 3.02165 C20.9684 3.02165 20.2878 3.21861 19.7543 3.61252 C19.2207 4.00643 18.7994 4.59231 18.4903 5.37016 C18.1911 6.12807 17.9867 7.08542 17.877 8.24223 C17.7673 9.39903 17.7124 10.7054 17.7124 12.1614 C17.7124 13.7171 17.7598 15.0185 17.8545 16.0656 C17.9493 17.1127 18.1562 18.0501 18.4753 18.8778 C18.7645 19.6457 19.1759 20.2366 19.7094 20.6504 C20.2429 21.0643 20.9385 21.2712 21.7961 21.2712 C22.6238 21.2712 23.3045 21.0743 23.838 20.6804 C24.3715 20.2864 24.7879 19.7006 25.087 18.9227 Z M45.4172 23.2757 L42.605 23.2757 L42.605 13.762 C42.605 12.9941 42.5676 12.2786 42.4928 11.6154 C42.418 10.9522 42.2759 10.4212 42.0665 10.0223 C41.8371 9.60347 41.518 9.29183 41.1091 9.08739 C40.7003 8.88296 40.1418 8.78074 39.4338 8.78074 C38.7357 8.78074 38.0152 8.96772 37.2722 9.34169 C36.5293 9.71566 35.8038 10.2018 35.0957 10.8002 L35.0957 23.2757 L32.2835 23.2757 L32.2835 0 L35.0957 0 L35.0957 8.42173 C35.9334 7.6738 36.7611 7.10038 37.5789 6.70148 C38.3966 6.30259 39.2592 6.10314 40.1667 6.10314 C41.8122 6.10314 43.0986 6.64414 44.0261 7.72615 C44.9535 8.80816 45.4172 10.3763 45.4172 12.4307 L45.4172 23.2757 Z" gXpos="9.10629468918262" gYpos="39.8954459225351" gWidth="62.6629938562938" gHeight="63.6348554073602" LAYER="3"/>
+                </PAGEOBJECT>
+                <PAGEOBJECT XPOS="741.273542726674" YPOS="4597.4626972984" OwnPage="7" ItemID="193443568" PTYPE="12" WIDTH="30.5020780347611" HEIGHT="62.5727898286441" FRTYPE="0" CLIPEDIT="0" ANNAME="g1579" groupWidth="30.5020780347611" groupHeight="62.5727898286441" groupClips="1" path="M0 0 L30.5021 0 L30.5021 62.5728 L0 62.5728 L0 0 Z" copath="M0 0 L1 0 L1 1 L0 1 L0 0 Z" gXpos="458.763718558053" gYpos="0" gWidth="544.512032981013" gHeight="548.401130664371" LAYER="3">
+                    <PAGEOBJECT XPOS="743.358338672106" YPOS="4597.4626972984" OwnPage="7" ItemID="193457728" PTYPE="6" WIDTH="25.9306859510039" HEIGHT="23.0812279994234" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.848839274947542" PCOLOR="FromSVG#000000" PLINEART="1" TEXTFLOWMODE="1" path="M7.31479 23.0812 C5.69925 23.0812 4.32555 22.9142 3.19368 22.5801 C2.0618 22.246 0.997245 21.8347 0 21.346 L0 17.6363 L0.209421 17.6363 C1.18672 18.5537 2.29366 19.2643 3.53025 19.7679 C4.76683 20.2715 5.95854 20.5233 7.10537 20.5233 C8.74085 20.5233 9.97743 20.1817 10.8151 19.4986 C11.6528 18.8155 12.0716 17.9155 12.0716 16.7986 C12.0716 15.911 11.8523 15.188 11.4135 14.6296 C10.9747 14.0711 10.2766 13.6573 9.31925 13.388 C8.63115 13.1886 8.00289 13.024 7.43446 12.8944 C6.86603 12.7647 6.153 12.5902 5.29537 12.3708 C4.52749 12.1714 3.83939 11.9171 3.23107 11.6079 C2.62275 11.2988 2.08424 10.8949 1.61554 10.3963 C1.1568 9.90763 0.800289 9.33172 0.545991 8.66855 C0.291694 8.00538 0.164545 7.24 0.164545 6.37239 C0.164545 4.56738 0.867603 3.05406 2.27372 1.83244 C3.67983 0.610812 5.47487 0 7.65884 0 C8.90539 0 10.0846 0.124656 11.1966 0.373967 C12.3085 0.623278 13.3381 0.9773 14.2855 1.43603 L14.2855 4.98124 L14.0611 4.98124 C13.3531 4.33303 12.4456 3.76709 11.3387 3.28343 C10.2317 2.79976 9.06994 2.55793 7.8533 2.55793 C6.4771 2.55793 5.36518 2.87954 4.51752 3.52277 C3.66986 4.16599 3.24603 5.01115 3.24603 6.05826 C3.24603 7.00564 3.49534 7.75856 3.99396 8.31702 C4.49259 8.87548 5.21559 9.28435 6.16297 9.54363 C6.79124 9.71316 7.55911 9.90513 8.46661 10.1195 C9.3741 10.3339 10.127 10.5309 10.7254 10.7104 C12.2611 11.1791 13.383 11.8872 14.0911 12.8345 C14.7991 13.7819 15.1531 14.9487 15.1531 16.3349 C15.1531 17.2025 14.9761 18.0601 14.6221 18.9078 C14.2681 19.7554 13.7719 20.4734 13.1337 21.0618 C12.4157 21.71 11.6054 22.2086 10.7029 22.5577 C9.80042 22.9067 8.67104 23.0812 7.31479 23.0812 Z M25.9307 22.6773 L17.2846 22.6773 L17.2846 20.4036 L20.1267 20.4036 L20.1267 2.6776 L17.2846 2.6776 L17.2846 0.403884 L25.9307 0.403884 L25.9307 2.6776 L23.0885 2.6776 L23.0885 20.4036 L25.9307 20.4036 L25.9307 22.6773 Z" gXpos="2.08479594543132" gYpos="0" gWidth="30.5020780347611" gHeight="62.5727898286441" LAYER="3"/>
+                    <PAGEOBJECT XPOS="741.273542726674" YPOS="4636.75979641603" OwnPage="7" ItemID="193437904" PTYPE="6" WIDTH="30.5020780347611" HEIGHT="23.2756907110193" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.848839274947542" PCOLOR="FromSVG#000000" PLINEART="1" TEXTFLOWMODE="1" path="M14.1359 4.33801 L4.50256 23.2757 L1.31636 23.2757 L11.5182 3.62 L0 3.62 L0 1.00223 L14.1359 1.00223 L14.1359 4.33801 Z M30.5021 23.2757 L27.6898 23.2757 L27.6898 13.762 C27.6898 12.9941 27.6525 12.2786 27.5777 11.6154 C27.5029 10.9522 27.3608 10.4212 27.1513 10.0223 C26.922 9.60347 26.6029 9.29183 26.194 9.08739 C25.7851 8.88296 25.2267 8.78074 24.5186 8.78074 C23.8205 8.78074 23.1 8.96772 22.3571 9.34169 C21.6141 9.71566 20.8886 10.2018 20.1806 10.8002 L20.1806 23.2757 L17.3684 23.2757 L17.3684 0 L20.1806 0 L20.1806 8.42173 C21.0183 7.6738 21.846 7.10038 22.6637 6.70148 C23.4815 6.30259 24.3441 6.10314 25.2516 6.10314 C26.897 6.10314 28.1835 6.64414 29.1109 7.72615 C30.0384 8.80816 30.5021 10.3763 30.5021 12.4307 L30.5021 23.2757 Z" gXpos="0" gYpos="39.2970991176244" gWidth="30.5020780347611" gHeight="62.5727898286441" LAYER="3"/>
+                </PAGEOBJECT>
+                <PAGEOBJECT XPOS="389.091987826177" YPOS="5034.27053164503" OwnPage="7" ItemID="193466224" PTYPE="12" WIDTH="52.626850915959" HEIGHT="63.3207233347812" FRTYPE="0" CLIPEDIT="0" ANNAME="g1589" groupWidth="52.626850915959" groupHeight="63.3207233347812" groupClips="1" path="M0 0 L52.6269 0 L52.6269 63.3207 L0 63.3207 L0 0 Z" copath="M0 0 L1 0 L1 1 L0 1 L0 0 Z" gXpos="106.582163657555" gYpos="436.807834346625" gWidth="544.512032981013" gHeight="548.401130664371" LAYER="3">
+                    <PAGEOBJECT XPOS="389.091987826177" YPOS="5034.27053164503" OwnPage="7" ItemID="193440736" PTYPE="6" WIDTH="52.626850915959" HEIGHT="23.8889961860526" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.848839274947542" PCOLOR="FromSVG#000000" PLINEART="1" TEXTFLOWMODE="1" path="M8.64611 23.4253 L0 23.4253 L0 21.1516 L2.84215 21.1516 L2.84215 3.42554 L0 3.42554 L0 1.15182 L8.64611 1.15182 L8.64611 3.42554 L5.80396 3.42554 L5.80396 21.1516 L8.64611 21.1516 L8.64611 23.4253 Z M25.294 23.4253 L22.4818 23.4253 L22.4818 13.9116 C22.4818 13.1437 22.4444 12.4282 22.3696 11.765 C22.2948 11.1018 22.1527 10.5708 21.9432 10.1719 C21.7139 9.75305 21.3948 9.44141 20.9859 9.23698 C20.577 9.03254 20.0186 8.93033 19.3105 8.93033 C18.6124 8.93033 17.8919 9.11731 17.149 9.49128 C16.406 9.86524 15.6805 10.3514 14.9725 10.9497 L14.9725 23.4253 L12.1603 23.4253 L12.1603 6.71644 L14.9725 6.71644 L14.9725 8.57132 C15.8102 7.82338 16.6379 7.24997 17.4556 6.85107 C18.2734 6.45217 19.136 6.25272 20.0435 6.25272 C21.6889 6.25272 22.9754 6.79373 23.9028 7.87574 C24.8303 8.95775 25.294 10.5259 25.294 12.5802 L25.294 23.4253 Z M38.0012 2.84215 L37.8516 2.84215 C37.6023 2.7524 37.2433 2.66514 36.7746 2.58037 C36.3059 2.4956 35.887 2.45322 35.5181 2.45322 C34.3313 2.45322 33.4862 2.71998 32.9826 3.25351 C32.479 3.78704 32.2272 4.75187 32.2272 6.14801 L32.2272 6.71644 L36.8793 6.71644 L36.8793 9.05 L32.3169 9.05 L32.3169 23.4253 L29.5047 23.4253 L29.5047 9.05 L27.6049 9.05 L27.6049 6.71644 L29.5047 6.71644 L29.5047 6.16297 C29.5047 4.14854 29.9883 2.61777 30.9557 1.57066 C31.923 0.523553 33.3092 0 35.1142 0 C35.6328 0 36.1413 0.0274242 36.64 0.0822727 C37.1386 0.137121 37.5923 0.199449 38.0012 0.269256 L38.0012 2.84215 Z M52.6269 15.0783 C52.6269 17.8906 51.9487 20.0621 50.5925 21.5928 C49.2362 23.1236 47.4312 23.889 45.1774 23.889 C42.8539 23.889 41.0264 23.0987 39.6951 21.518 C38.3638 19.9374 37.6981 17.7908 37.6981 15.0783 C37.6981 12.2861 38.3837 10.117 39.7549 8.57132 C41.1261 7.02559 42.9336 6.25272 45.1774 6.25272 C47.4312 6.25272 49.2362 7.0231 50.5925 8.56384 C51.9487 10.1046 52.6269 12.2761 52.6269 15.0783 Z M49.7249 15.0783 C49.7249 12.9143 49.331 11.3063 48.5431 10.2542 C47.7553 9.20208 46.6334 8.67603 45.1774 8.67603 C43.7115 8.67603 42.5821 9.20208 41.7893 10.2542 C40.9965 11.3063 40.6001 12.9143 40.6001 15.0783 C40.6001 17.1726 40.9965 18.7607 41.7893 19.8427 C42.5821 20.9247 43.7115 21.4657 45.1774 21.4657 C46.6234 21.4657 47.7428 20.9347 48.5357 19.8726 C49.3285 18.8105 49.7249 17.2124 49.7249 15.0783 Z" gXpos="0" gYpos="0" gWidth="52.626850915959" gHeight="63.3207233347812" LAYER="3"/>
+                    <PAGEOBJECT XPOS="397.328984091788" YPOS="5074.31556426879" OwnPage="7" ItemID="193469056" PTYPE="6" WIDTH="30.3524913335334" HEIGHT="23.2756907110194" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.848839274947542" PCOLOR="FromSVG#000000" PLINEART="1" TEXTFLOWMODE="1" path="M13.747 23.2757 L0 23.2757 L0 20.1493 C0.987272 19.2119 1.9197 18.3144 2.79727 17.4568 C3.67485 16.5991 4.53248 15.7066 5.37016 14.7792 C7.06548 12.9143 8.22228 11.4209 8.84057 10.299 C9.45887 9.17714 9.76801 8.01785 9.76801 6.82115 C9.76801 6.20286 9.67078 5.65936 9.47632 5.19066 C9.28185 4.72195 9.01509 4.33303 8.67603 4.02388 C8.32699 3.72471 7.92311 3.50033 7.46438 3.35074 C7.00564 3.20116 6.50204 3.12636 5.95355 3.12636 C5.42501 3.12636 4.88899 3.19368 4.34549 3.3283 C3.802 3.46293 3.28093 3.62997 2.78231 3.82942 C2.36347 3.99895 1.95959 4.20339 1.57066 4.44273 C1.18173 4.68206 0.867603 4.8865 0.628264 5.05603 L0.463719 5.05603 L0.463719 1.88479 C1.08201 1.57565 1.94213 1.27398 3.04409 0.979793 C4.14604 0.685606 5.19066 0.538512 6.17793 0.538512 C8.2522 0.538512 9.87771 1.08949 11.0545 2.19145 C12.2312 3.2934 12.8196 4.78677 12.8196 6.67157 C12.8196 7.53917 12.7174 8.34195 12.5129 9.07991 C12.3085 9.81787 12.0268 10.501 11.6678 11.1293 C11.2988 11.7775 10.855 12.4207 10.3364 13.0589 C9.81787 13.6972 9.26939 14.3254 8.69099 14.9437 C7.75358 15.9609 6.70896 17.018 5.55715 18.1149 C4.40533 19.2119 3.48537 20.0795 2.79727 20.7178 L13.747 20.7178 L13.747 23.2757 Z M30.3525 23.2757 L27.5403 23.2757 L27.5403 13.762 C27.5403 12.9941 27.5029 12.2786 27.4281 11.6154 C27.3533 10.9522 27.2112 10.4212 27.0017 10.0223 C26.7724 9.60347 26.4533 9.29183 26.0444 9.08739 C25.6355 8.88296 25.0771 8.78074 24.369 8.78074 C23.671 8.78074 22.9504 8.96772 22.2075 9.34169 C21.4645 9.71566 20.7391 10.2018 20.031 10.8002 L20.031 23.2757 L17.2188 23.2757 L17.2188 0 L20.031 0 L20.031 8.42173 C20.8687 7.6738 21.6964 7.10038 22.5141 6.70148 C23.3319 6.30259 24.1945 6.10314 25.102 6.10314 C26.7475 6.10314 28.0339 6.64414 28.9613 7.72615 C29.8888 8.80816 30.3525 10.3763 30.3525 12.4307 L30.3525 23.2757 Z" gXpos="8.23699626561063" gYpos="40.0450326237615" gWidth="52.626850915959" gHeight="63.3207233347812" LAYER="3"/>
+                </PAGEOBJECT>
+                <PAGEOBJECT XPOS="328.338163245714" YPOS="4955.80680222045" OwnPage="7" ItemID="193471888" PTYPE="12" WIDTH="30.3524913335334" HEIGHT="62.1689057353287" FRTYPE="0" CLIPEDIT="0" ANNAME="g1599" groupWidth="30.3524913335334" groupHeight="62.1689057353287" groupClips="1" path="M0 0 L30.3525 0 L30.3525 62.1689 L0 62.1689 L0 0 Z" copath="M0 0 L1 0 L1 1 L0 1 L0 0 Z" gXpos="45.8283390770926" gYpos="358.34410492205" gWidth="544.512032981013" gHeight="548.401130664371" LAYER="3">
+                    <PAGEOBJECT XPOS="331.393577192673" YPOS="4955.80680222045" OwnPage="7" ItemID="193474720" PTYPE="6" WIDTH="24.5246834306681" HEIGHT="22.2734598127942" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.848839274947542" PCOLOR="FromSVG#000000" PLINEART="1" TEXTFLOWMODE="1" path="M13.3282 2.63273 L2.96182 2.63273 L2.96182 8.91537 L12.8944 8.91537 L12.8944 11.5481 L2.96182 11.5481 L2.96182 22.2735 L0 22.2735 L0 0 L13.3282 0 L13.3282 2.63273 Z M24.5247 8.58628 L24.3751 8.58628 C24.1657 8.52644 23.9438 8.48905 23.7094 8.47409 C23.4751 8.45913 23.1934 8.45165 22.8643 8.45165 C22.1064 8.45165 21.3534 8.61619 20.6055 8.94528 C19.8576 9.27438 19.1495 9.76303 18.4814 10.4112 L18.4814 22.2735 L15.6692 22.2735 L15.6692 5.56463 L18.4814 5.56463 L18.4814 8.04776 C19.5085 7.14027 20.4036 6.49954 21.1665 6.12558 C21.9294 5.75161 22.6698 5.56463 23.3878 5.56463 C23.677 5.56463 23.8939 5.5721 24.0385 5.58706 C24.1831 5.60202 24.3452 5.62446 24.5247 5.65438 L24.5247 8.58628 Z" gXpos="3.05541394695916" gYpos="0" gWidth="30.3524913335334" gHeight="62.1689057353287" LAYER="3"/>
+                    <PAGEOBJECT XPOS="328.338163245714" YPOS="4994.70001724476" OwnPage="7" ItemID="193449232" PTYPE="6" WIDTH="30.3524913335334" HEIGHT="23.2756907110194" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.848839274947542" PCOLOR="FromSVG#000000" PLINEART="1" TEXTFLOWMODE="1" path="M13.747 23.2757 L0 23.2757 L0 20.1493 C0.987272 19.2119 1.9197 18.3144 2.79727 17.4568 C3.67485 16.5991 4.53248 15.7066 5.37016 14.7792 C7.06548 12.9143 8.22228 11.4209 8.84057 10.299 C9.45887 9.17714 9.76801 8.01785 9.76801 6.82115 C9.76801 6.20286 9.67078 5.65936 9.47632 5.19066 C9.28185 4.72195 9.01509 4.33303 8.67603 4.02388 C8.32699 3.72471 7.92311 3.50033 7.46438 3.35074 C7.00564 3.20116 6.50204 3.12636 5.95355 3.12636 C5.42501 3.12636 4.88899 3.19368 4.34549 3.3283 C3.802 3.46293 3.28093 3.62997 2.78231 3.82942 C2.36347 3.99895 1.95959 4.20339 1.57066 4.44273 C1.18173 4.68206 0.867603 4.8865 0.628264 5.05603 L0.463719 5.05603 L0.463719 1.88479 C1.08201 1.57565 1.94213 1.27398 3.04409 0.979793 C4.14604 0.685606 5.19066 0.538512 6.17793 0.538512 C8.2522 0.538512 9.87771 1.08949 11.0545 2.19145 C12.2312 3.2934 12.8196 4.78677 12.8196 6.67157 C12.8196 7.53917 12.7174 8.34195 12.5129 9.07991 C12.3085 9.81787 12.0268 10.501 11.6678 11.1293 C11.2988 11.7775 10.855 12.4207 10.3364 13.0589 C9.81787 13.6972 9.26939 14.3254 8.69099 14.9437 C7.75358 15.9609 6.70896 17.018 5.55715 18.1149 C4.40533 19.2119 3.48537 20.0795 2.79727 20.7178 L13.747 20.7178 L13.747 23.2757 Z M30.3525 23.2757 L27.5403 23.2757 L27.5403 13.762 C27.5403 12.9941 27.5029 12.2786 27.4281 11.6154 C27.3533 10.9522 27.2112 10.4212 27.0017 10.0223 C26.7724 9.60347 26.4533 9.29183 26.0444 9.08739 C25.6355 8.88296 25.0771 8.78074 24.369 8.78074 C23.671 8.78074 22.9504 8.96772 22.2075 9.34169 C21.4645 9.71566 20.7391 10.2018 20.031 10.8002 L20.031 23.2757 L17.2188 23.2757 L17.2188 0 L20.031 0 L20.031 8.42173 C20.8687 7.6738 21.6964 7.10038 22.5141 6.70148 C23.3319 6.30259 24.1945 6.10314 25.102 6.10314 C26.7475 6.10314 28.0339 6.64414 28.9613 7.72615 C29.8888 8.80816 30.3525 10.3763 30.3525 12.4307 L30.3525 23.2757 Z" gXpos="0" gYpos="38.893215024309" gWidth="30.3524913335334" gHeight="62.1689057353287" LAYER="3"/>
+                </PAGEOBJECT>
+                <PAGEOBJECT XPOS="282.509824168622" YPOS="4856.25423244249" OwnPage="7" ItemID="193477552" PTYPE="12" WIDTH="50.5209400935635" HEIGHT="62.1689057353287" FRTYPE="0" CLIPEDIT="0" ANNAME="g1609" groupWidth="50.5209400935635" groupHeight="62.1689057353287" groupClips="1" path="M0 0 L50.5209 0 L50.5209 62.1689 L0 62.1689 L0 0 Z" copath="M0 0 L1 0 L1 1 L0 1 L0 0 Z" gXpos="0" gYpos="258.791535144086" gWidth="544.512032981013" gHeight="548.401130664371" LAYER="3">
+                    <PAGEOBJECT XPOS="282.509824168622" YPOS="4856.25423244249" OwnPage="7" ItemID="193480384" PTYPE="6" WIDTH="50.5209400935635" HEIGHT="28.600977274723" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.848839274947542" PCOLOR="FromSVG#000000" PLINEART="1" TEXTFLOWMODE="1" path="M0 22.2735 L7.50925 0 L11.1592 0 L18.6684 22.2735 L15.5421 22.2735 L13.5226 16.0507 L5.01115 16.0507 L2.99173 22.2735 L0 22.2735 Z M12.6999 13.5226 L9.25942 3.02165 L5.83388 13.5226 L12.6999 13.5226 Z M33.745 22.2735 L30.9327 22.2735 L30.9327 12.7597 C30.9327 11.9919 30.8953 11.2763 30.8205 10.6132 C30.7457 9.95001 30.6036 9.41898 30.3942 9.02008 C30.1649 8.60124 29.8457 8.2896 29.4369 8.08516 C29.028 7.88073 28.4695 7.77851 27.7615 7.77851 C27.0634 7.77851 26.3429 7.96549 25.6 8.33946 C24.857 8.71343 24.1315 9.19958 23.4235 9.79793 L23.4235 22.2735 L20.6112 22.2735 L20.6112 5.56463 L23.4235 5.56463 L23.4235 7.4195 C24.2612 6.67157 25.0889 6.09815 25.9066 5.69925 C26.7244 5.30036 27.587 5.10091 28.4945 5.10091 C30.1399 5.10091 31.4264 5.64191 32.3538 6.72392 C33.2812 7.80593 33.745 9.3741 33.745 11.4284 L33.745 22.2735 Z M47.7087 17.741 L47.7087 8.57132 C47.0106 8.23225 46.3649 7.99042 45.7716 7.84582 C45.1782 7.70122 44.5873 7.62892 43.999 7.62892 C42.5729 7.62892 41.451 8.15248 40.6333 9.19958 C39.8155 10.2467 39.4066 11.7475 39.4066 13.7021 C39.4066 15.557 39.7183 16.9681 40.3416 17.9354 C40.9648 18.9028 41.9746 19.3864 43.3707 19.3864 C44.0987 19.3864 44.8491 19.2418 45.622 18.9526 C46.3948 18.6634 47.0904 18.2595 47.7087 17.741 Z M38.2548 24.9511 C38.4443 25.0308 38.7235 25.138 39.0925 25.2727 C39.4615 25.4073 39.8803 25.5344 40.349 25.6541 C40.8676 25.7838 41.3463 25.8885 41.7851 25.9683 C42.2239 26.048 42.7025 26.0879 43.2211 26.0879 C44.0887 26.0879 44.8242 25.9732 45.4275 25.7439 C46.0308 25.5145 46.502 25.1954 46.8411 24.7865 C47.1602 24.3776 47.3846 23.904 47.5142 23.3654 C47.6439 22.8269 47.7087 22.2136 47.7087 21.5255 L47.7087 20.0596 C46.9508 20.7178 46.2079 21.2039 45.4799 21.518 C44.7519 21.8322 43.8394 21.9892 42.7424 21.9892 C40.8377 21.9892 39.3219 21.2812 38.195 19.8651 C37.0681 18.449 36.5047 16.4146 36.5047 13.762 C36.5047 12.3758 36.6991 11.1467 37.0881 10.0747 C37.477 9.00263 38.0005 8.09264 38.6587 7.34471 C39.287 6.62669 40.0299 6.07322 40.8876 5.68429 C41.7452 5.29537 42.6327 5.10091 43.5502 5.10091 C44.4178 5.10091 45.1682 5.20312 45.8015 5.40756 C46.4347 5.61199 47.0705 5.90369 47.7087 6.28264 L47.8733 5.56463 L50.5209 5.56463 L50.5209 20.3737 C50.5209 23.2059 49.9026 25.2851 48.6661 26.6115 C47.4295 27.9378 45.5397 28.601 42.9967 28.601 C42.179 28.601 41.3438 28.5362 40.4912 28.4065 C39.6385 28.2769 38.8432 28.1024 38.1052 27.883 L38.1052 24.9511 L38.2548 24.9511 Z" gXpos="0" gYpos="0" gWidth="50.5209400935635" gHeight="62.1689057353287" LAYER="3"/>
+                    <PAGEOBJECT XPOS="293.892400211074" YPOS="4895.1474474668" OwnPage="7" ItemID="193454896" PTYPE="6" WIDTH="30.3524913335334" HEIGHT="23.2756907110193" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.848839274947542" PCOLOR="FromSVG#000000" PLINEART="1" TEXTFLOWMODE="1" path="M13.747 23.2757 L0 23.2757 L0 20.1493 C0.987272 19.2119 1.9197 18.3144 2.79727 17.4568 C3.67485 16.5991 4.53248 15.7066 5.37016 14.7792 C7.06548 12.9143 8.22228 11.4209 8.84057 10.299 C9.45887 9.17714 9.76801 8.01785 9.76801 6.82115 C9.76801 6.20286 9.67078 5.65936 9.47632 5.19066 C9.28185 4.72195 9.01509 4.33303 8.67603 4.02388 C8.32699 3.72471 7.92311 3.50033 7.46438 3.35074 C7.00564 3.20116 6.50204 3.12636 5.95355 3.12636 C5.42501 3.12636 4.88899 3.19368 4.34549 3.3283 C3.802 3.46293 3.28093 3.62997 2.78231 3.82942 C2.36347 3.99895 1.95959 4.20339 1.57066 4.44273 C1.18173 4.68206 0.867603 4.8865 0.628264 5.05603 L0.463719 5.05603 L0.463719 1.88479 C1.08201 1.57565 1.94213 1.27398 3.04409 0.979793 C4.14604 0.685606 5.19066 0.538512 6.17793 0.538512 C8.2522 0.538512 9.87771 1.08949 11.0545 2.19145 C12.2312 3.2934 12.8196 4.78677 12.8196 6.67157 C12.8196 7.53917 12.7174 8.34195 12.5129 9.07991 C12.3085 9.81787 12.0268 10.501 11.6678 11.1293 C11.2988 11.7775 10.855 12.4207 10.3364 13.0589 C9.81787 13.6972 9.26939 14.3254 8.69099 14.9437 C7.75358 15.9609 6.70896 17.018 5.55715 18.1149 C4.40533 19.2119 3.48537 20.0795 2.79727 20.7178 L13.747 20.7178 L13.747 23.2757 Z M30.3525 23.2757 L27.5403 23.2757 L27.5403 13.762 C27.5403 12.9941 27.5029 12.2786 27.4281 11.6154 C27.3533 10.9522 27.2112 10.4212 27.0017 10.0223 C26.7724 9.60347 26.4533 9.29183 26.0444 9.08739 C25.6355 8.88296 25.0771 8.78074 24.369 8.78074 C23.671 8.78074 22.9504 8.96772 22.2075 9.34169 C21.4645 9.71566 20.7391 10.2018 20.031 10.8002 L20.031 23.2757 L17.2188 23.2757 L17.2188 0 L20.031 0 L20.031 8.42173 C20.8687 7.6738 21.6964 7.10038 22.5141 6.70148 C23.3319 6.30259 24.1945 6.10314 25.102 6.10314 C26.7475 6.10314 28.0339 6.64414 28.9613 7.72615 C29.8888 8.80816 30.3525 10.3763 30.3525 12.4307 L30.3525 23.2757 Z" gXpos="11.3825760424529" gYpos="38.893215024309" gWidth="50.5209400935635" gHeight="62.1689057353287" LAYER="3"/>
+                </PAGEOBJECT>
+                <PAGEOBJECT XPOS="369.150254393881" YPOS="4614.20928060943" OwnPage="7" ItemID="193491712" PTYPE="12" WIDTH="46.76946308646" HEIGHT="63.6797314177275" FRTYPE="0" CLIPEDIT="0" ANNAME="g1619" groupWidth="46.76946308646" groupHeight="63.6797314177275" groupClips="1" path="M0 0 L46.7695 0 L46.7695 63.6797 L0 63.6797 L0 0 Z" copath="M0 0 L1 0 L1 1 L0 1 L0 0 Z" gXpos="86.6404302252592" gYpos="16.7465833110318" gWidth="544.512032981013" gHeight="548.401130664371" LAYER="3">
+                    <PAGEOBJECT XPOS="369.150254393881" YPOS="4614.20928060943" OwnPage="7" ItemID="193483216" PTYPE="6" WIDTH="46.76946308646" HEIGHT="29.4386628015977" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.848839274947542" PCOLOR="FromSVG#000000" PLINEART="1" TEXTFLOWMODE="1" path="M14.0611 7.71867 C14.0611 8.686 13.8891 9.60097 13.5451 10.4636 C13.201 11.3262 12.7248 12.0617 12.1165 12.67 C11.3486 13.4279 10.4461 14.0013 9.409 14.3902 C8.37187 14.7792 7.06049 14.9736 5.47487 14.9736 L2.96182 14.9736 L2.96182 23.2757 L0 23.2757 L0 1.00223 L5.59454 1.00223 C6.91091 1.00223 8.03281 1.11193 8.96024 1.33132 C9.88768 1.55072 10.7054 1.90474 11.4135 2.39339 C12.2412 2.96182 12.8894 3.68233 13.3581 4.55492 C13.8268 5.4275 14.0611 6.48209 14.0611 7.71867 Z M10.9797 7.79347 C10.9797 7.02559 10.8475 6.35743 10.5833 5.78901 C10.319 5.22058 9.9176 4.75686 9.37909 4.39785 C8.91038 4.0887 8.36439 3.86931 7.74111 3.73967 C7.11783 3.61003 6.34248 3.5452 5.41504 3.5452 L2.96182 3.5452 L2.96182 12.4456 L4.98124 12.4456 C6.17793 12.4456 7.14526 12.3484 7.88322 12.1539 C8.62118 11.9595 9.23449 11.6129 9.72314 11.1143 C10.1619 10.6655 10.481 10.1769 10.6805 9.64834 C10.8799 9.1198 10.9797 8.50151 10.9797 7.79347 Z M29.7242 23.2757 L26.912 23.2757 L26.912 13.762 C26.912 12.9941 26.8746 12.2786 26.7998 11.6154 C26.725 10.9522 26.5829 10.4212 26.3735 10.0223 C26.1441 9.60347 25.825 9.29183 25.4161 9.08739 C25.0073 8.88296 24.4488 8.78074 23.7408 8.78074 C23.0427 8.78074 22.3222 8.96772 21.5792 9.34169 C20.8363 9.71566 20.1108 10.2018 19.4027 10.8002 L19.4027 23.2757 L16.5905 23.2757 L16.5905 0 L19.4027 0 L19.4027 8.42173 C20.2404 7.6738 21.0681 7.10038 21.8859 6.70148 C22.7036 6.30259 23.5662 6.10314 24.4737 6.10314 C26.1192 6.10314 27.4056 6.64414 28.3331 7.72615 C29.2605 8.80816 29.7242 10.3763 29.7242 12.4307 L29.7242 23.2757 Z M46.7695 6.56686 L37.7793 29.4387 L34.7726 29.4387 L37.7643 22.4679 L31.6911 6.56686 L34.7277 6.56686 L39.2901 18.9377 L43.8376 6.56686 L46.7695 6.56686 Z" gXpos="0" gYpos="0" gWidth="46.76946308646" gHeight="63.6797314177275" LAYER="3"/>
+                    <PAGEOBJECT XPOS="376.791881158338" YPOS="4654.10472653197" OwnPage="7" ItemID="193500208" PTYPE="6" WIDTH="30.8760447878302" HEIGHT="23.7842854951932" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.848839274947542" PCOLOR="FromSVG#000000" PLINEART="1" TEXTFLOWMODE="1" path="M11.0245 6.19289 C11.0245 5.19564 10.6905 4.36295 10.0223 3.69479 C9.35416 3.02664 8.42672 2.69256 7.24 2.69256 C6.153 2.69256 5.26296 2.99173 4.56987 3.59008 C3.87679 4.18843 3.53025 4.9962 3.53025 6.01339 C3.53025 6.75135 3.70726 7.37462 4.06128 7.88322 C4.4153 8.39181 4.94633 8.85055 5.65438 9.25942 C5.96352 9.42895 6.43472 9.6633 7.06797 9.96247 C7.70122 10.2616 8.27713 10.496 8.7957 10.6655 C9.6633 9.99738 10.2517 9.31177 10.5608 8.60871 C10.87 7.90566 11.0245 7.10038 11.0245 6.19289 Z M11.4434 17.3521 C11.4434 16.4346 11.2639 15.7066 10.9049 15.1681 C10.5459 14.6296 9.85278 14.0811 8.82562 13.5226 C8.48655 13.3332 8.0353 13.1287 7.47186 12.9093 C6.90841 12.6899 6.27267 12.4307 5.56463 12.1315 C4.73691 12.68 4.10366 13.3556 3.66487 14.1584 C3.22609 14.9612 3.00669 15.8761 3.00669 16.9033 C3.00669 18.2496 3.41307 19.3615 4.22582 20.2391 C5.03858 21.1167 6.05826 21.5554 7.28487 21.5554 C8.5414 21.5554 9.54862 21.179 10.3065 20.4261 C11.0644 19.6731 11.4434 18.6485 11.4434 17.3521 Z M7.25496 23.7843 C6.14801 23.7843 5.1408 23.6197 4.2333 23.2906 C3.32581 22.9616 2.55295 22.4879 1.91471 21.8696 C1.28645 21.2712 0.810261 20.5607 0.486157 19.738 C0.162052 18.9152 0 18.0451 0 17.1277 C0 15.921 0.321611 14.8116 0.964834 13.7994 C1.60806 12.7872 2.54297 11.9819 3.76958 11.3835 L3.76958 11.2938 C2.67262 10.6556 1.85986 9.95749 1.33132 9.19958 C0.802782 8.44168 0.538512 7.49429 0.538512 6.35743 C0.538512 4.68206 1.17176 3.28592 2.43826 2.16901 C3.70476 1.05209 5.31033 0.493636 7.25496 0.493636 C9.27936 0.493636 10.9024 1.02467 12.124 2.08673 C13.3456 3.1488 13.9564 4.50755 13.9564 6.16297 C13.9564 7.16022 13.6647 8.14749 13.0814 9.12479 C12.498 10.1021 11.6578 10.865 10.5608 11.4135 L10.5608 11.5032 C11.8572 12.1115 12.8395 12.8495 13.5077 13.7171 C14.1758 14.5847 14.5099 15.7016 14.5099 17.0678 C14.5099 18.9726 13.8193 20.5682 12.4381 21.8546 C11.057 23.1411 9.32922 23.7843 7.25496 23.7843 Z M30.876 23.2757 L28.0638 23.2757 L28.0638 13.762 C28.0638 12.9941 28.0264 12.2786 27.9516 11.6154 C27.8768 10.9522 27.7347 10.4212 27.5253 10.0223 C27.2959 9.60347 26.9768 9.29183 26.5679 9.08739 C26.1591 8.88296 25.6006 8.78074 24.8926 8.78074 C24.1945 8.78074 23.474 8.96772 22.731 9.34169 C21.9881 9.71566 21.2626 10.2018 20.5546 10.8002 L20.5546 23.2757 L17.7423 23.2757 L17.7423 0 L20.5546 0 L20.5546 8.42173 C21.3922 7.6738 22.22 7.10038 23.0377 6.70148 C23.8554 6.30259 24.7181 6.10314 25.6256 6.10314 C27.271 6.10314 28.5575 6.64414 29.4849 7.72615 C30.4123 8.80816 30.876 10.3763 30.876 12.4307 L30.876 23.2757 Z" gXpos="7.64162676445693" gYpos="39.8954459225342" gWidth="46.76946308646" gHeight="63.6797314177275" LAYER="3"/>
+                </PAGEOBJECT>
+                <PAGEOBJECT XPOS="473.34165859565" YPOS="5083.69492222744" OwnPage="7" ItemID="193486048" PTYPE="12" WIDTH="62.4987858985552" HEIGHT="62.1689057353287" FRTYPE="0" CLIPEDIT="0" ANNAME="g1629" groupWidth="62.4987858985552" groupHeight="62.1689057353287" groupClips="1" path="M0 0 L62.4988 0 L62.4988 62.1689 L0 62.1689 L0 0 Z" copath="M0 0 L1 0 L1 1 L0 1 L0 0 Z" gXpos="190.831834427029" gYpos="486.232224929042" gWidth="544.512032981013" gHeight="548.401130664371" LAYER="3">
+                    <PAGEOBJECT XPOS="473.34165859565" YPOS="5083.69492222744" OwnPage="7" ItemID="193488880" PTYPE="6" WIDTH="62.4987858985552" HEIGHT="22.2734598127942" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.848839274947542" PCOLOR="FromSVG#000000" PLINEART="1" TEXTFLOWMODE="1" path="M7.47934 22.2735 L7.47934 2.63273 L0 2.63273 L0 0 L17.9205 0 L17.9205 2.63273 L10.4412 2.63273 L10.4412 22.2735 L7.47934 22.2735 Z M28.0188 22.2735 L19.3727 22.2735 L19.3727 19.9997 L22.2149 19.9997 L22.2149 2.27372 L19.3727 2.27372 L19.3727 0 L28.0188 0 L28.0188 2.27372 L25.1767 2.27372 L25.1767 19.9997 L28.0188 19.9997 L28.0188 22.2735 Z M45.8185 6.71644 C45.8185 7.68377 45.6465 8.59874 45.3024 9.46136 C44.9584 10.324 44.4822 11.0594 43.8739 11.6678 C43.106 12.4257 42.2035 12.9991 41.1664 13.388 C40.1292 13.7769 38.8179 13.9714 37.2322 13.9714 L34.7192 13.9714 L34.7192 22.2735 L31.7574 22.2735 L31.7574 0 L37.3519 0 C38.6683 0 39.7902 0.109697 40.7176 0.329091 C41.6451 0.548485 42.4628 0.902506 43.1708 1.39116 C43.9985 1.95959 44.6468 2.6801 45.1155 3.55268 C45.5842 4.42527 45.8185 5.47986 45.8185 6.71644 Z M42.737 6.79124 C42.737 6.02336 42.6049 5.3552 42.3406 4.78677 C42.0764 4.21834 41.675 3.75463 41.1365 3.39562 C40.6678 3.08647 40.1218 2.86708 39.4985 2.73744 C38.8752 2.60779 38.0998 2.54297 37.1724 2.54297 L34.7192 2.54297 L34.7192 11.4434 L36.7386 11.4434 C37.9353 11.4434 38.9026 11.3462 39.6406 11.1517 C40.3785 10.9572 40.9919 10.6107 41.4805 10.1121 C41.9193 9.6633 42.2384 9.17465 42.4379 8.64611 C42.6373 8.11757 42.737 7.49928 42.737 6.79124 Z M48.5723 22.2735 L48.5723 0 L62.4988 0 L62.4988 2.63273 L51.5341 2.63273 L51.5341 8.73586 L61.7509 8.73586 L61.7509 11.3686 L51.5341 11.3686 L51.5341 19.6407 L62.4988 19.6407 L62.4988 22.2735 L48.5723 22.2735 Z" gXpos="0" gYpos="0" gWidth="62.4987858985552" gHeight="62.1689057353287" LAYER="3"/>
+                    <PAGEOBJECT XPOS="490.969164282776" YPOS="5122.58813725175" OwnPage="7" ItemID="193494544" PTYPE="6" WIDTH="30.3524913335334" HEIGHT="23.2756907110194" FRTYPE="3" CLIPEDIT="1" PWIDTH="0.848839274947542" PCOLOR="FromSVG#000000" PLINEART="1" TEXTFLOWMODE="1" path="M13.747 23.2757 L0 23.2757 L0 20.1493 C0.987272 19.2119 1.9197 18.3144 2.79727 17.4568 C3.67485 16.5991 4.53248 15.7066 5.37016 14.7792 C7.06548 12.9143 8.22228 11.4209 8.84057 10.299 C9.45887 9.17714 9.76801 8.01785 9.76801 6.82115 C9.76801 6.20286 9.67078 5.65936 9.47632 5.19066 C9.28185 4.72195 9.01509 4.33303 8.67603 4.02388 C8.32699 3.72471 7.92311 3.50033 7.46438 3.35074 C7.00564 3.20116 6.50204 3.12636 5.95355 3.12636 C5.42501 3.12636 4.88899 3.19368 4.34549 3.3283 C3.802 3.46293 3.28093 3.62997 2.78231 3.82942 C2.36347 3.99895 1.95959 4.20339 1.57066 4.44273 C1.18173 4.68206 0.867603 4.8865 0.628264 5.05603 L0.463719 5.05603 L0.463719 1.88479 C1.08201 1.57565 1.94213 1.27398 3.04409 0.979793 C4.14604 0.685606 5.19066 0.538512 6.17793 0.538512 C8.2522 0.538512 9.87771 1.08949 11.0545 2.19145 C12.2312 3.2934 12.8196 4.78677 12.8196 6.67157 C12.8196 7.53917 12.7174 8.34195 12.5129 9.07991 C12.3085 9.81787 12.0268 10.501 11.6678 11.1293 C11.2988 11.7775 10.855 12.4207 10.3364 13.0589 C9.81787 13.6972 9.26939 14.3254 8.69099 14.9437 C7.75358 15.9609 6.70896 17.018 5.55715 18.1149 C4.40533 19.2119 3.48537 20.0795 2.79727 20.7178 L13.747 20.7178 L13.747 23.2757 Z M30.3525 23.2757 L27.5403 23.2757 L27.5403 13.762 C27.5403 12.9941 27.5029 12.2786 27.4281 11.6154 C27.3533 10.9522 27.2112 10.4212 27.0017 10.0223 C26.7724 9.60347 26.4533 9.29183 26.0444 9.08739 C25.6355 8.88296 25.0771 8.78074 24.369 8.78074 C23.671 8.78074 22.9504 8.96772 22.2075 9.34169 C21.4645 9.71566 20.7391 10.2018 20.031 10.8002 L20.031 23.2757 L17.2188 23.2757 L17.2188 0 L20.031 0 L20.031 8.42173 C20.8687 7.6738 21.6964 7.10038 22.5141 6.70148 C23.3319 6.30259 24.1945 6.10314 25.102 6.10314 C26.7475 6.10314 28.0339 6.64414 28.9613 7.72615 C29.8888 8.80816 30.3525 10.3763 30.3525 12.4307 L30.3525 23.2757 Z" gXpos="17.6275056871257" gYpos="38.893215024309" gWidth="62.4987858985552" gHeight="62.1689057353287" LAYER="3"/>
+                </PAGEOBJECT>
+            </PAGEOBJECT>
+            <PAGEOBJECT XPOS="583.758554536652" YPOS="4631.25943202955" OwnPage="7" ItemID="192834432" PTYPE="12" WIDTH="214.006159836336" HEIGHT="197.487647376362" FRTYPE="3" CLIPEDIT="1" ANNAME="g1641" groupWidth="214.006159836336" groupHeight="197.487647376362" groupClips="1" path="M-217.845 1.42109e-13 L217.845 1.42109e-13 L217.845 435.689 L-217.845 435.689 L-217.845 1.42109e-13 Z" copath="M0 0 L1 0 L1 1 L0 1 L0 0 Z" gXpos="317.813554536652" gYpos="54.6323133854803" gWidth="643.776983763936" gHeight="596.77371758164" LAYER="3">
+                <PAGEOBJECT XPOS="583.758554536652" YPOS="4631.25943202955" OwnPage="7" ItemID="192857088" PTYPE="6" WIDTH="214.006159836336" HEIGHT="197.487647376363" FRTYPE="3" CLIPEDIT="1" PWIDTH="2.17844559184714" PCOLOR="FromSVG#00c4cc" PLINEART="1" ANNAME=" path1649" TEXTFLOWMODE="1" path="M0 0 C3.13836 2.26003e-07 6.27521 0.0677872 9.41065 0.203361 C12.5461 0.338935 15.6771 0.542168 18.8038 0.813062 C21.9304 1.08396 25.0497 1.42226 28.1617 1.82797 C31.2737 2.23367 34.3755 2.70641 37.4671 3.24618 C40.5587 3.78594 43.6372 4.39223 46.7026 5.06505 C49.768 5.73786 52.8174 6.47658 55.8509 7.28118 C58.8843 8.08579 61.899 8.95555 64.8948 9.89045 C67.8907 10.8253 70.865 11.8245 73.8177 12.888 C76.7703 13.9514 79.6986 15.0781 82.6026 16.2681 C85.5066 17.4581 88.3835 18.7103 91.2334 20.0247 C94.0833 21.339 96.9034 22.7143 99.6939 24.1505 C102.484 25.5867 105.242 27.0826 107.968 28.638 C110.694 30.1934 113.385 31.807 116.041 33.4787 C118.697 35.1505 121.316 36.8788 123.897 38.6637 C126.478 40.4486 129.02 42.2884 131.522 44.1832 C134.024 46.0779 136.483 48.0258 138.901 50.0269 C141.319 52.028 143.692 54.0803 146.021 56.1839 C148.35 58.2876 150.632 60.4405 152.868 62.6428 C155.104 64.8451 157.291 67.0946 159.43 69.3914 C161.569 71.6882 163.657 74.0302 165.694 76.4172 C167.732 78.8043 169.717 81.2342 171.649 83.707 C173.581 86.1799 175.46 88.6933 177.283 91.2473 C179.107 93.8013 180.875 96.3935 182.587 99.024 C184.298 101.654 185.953 104.321 187.549 107.022 C189.146 109.724 190.683 112.459 192.161 115.228 C193.64 117.996 195.058 120.795 196.415 123.625 C197.772 126.454 199.068 129.312 200.302 132.198 C201.536 135.083 202.707 137.994 203.815 140.93 C204.923 143.867 205.967 146.825 206.947 149.807 C207.927 152.788 208.843 155.789 209.693 158.81 C210.544 161.831 211.328 164.869 212.048 167.924 C212.767 170.979 213.42 174.048 214.006 177.131 L107.003 197.488 C106.416 194.403 105.697 191.35 104.847 188.327 C103.996 185.305 103.016 182.325 101.907 179.388 C100.799 176.45 99.5656 173.566 98.2076 170.735 C96.8496 167.904 95.3719 165.137 93.7746 162.434 C92.1773 159.73 90.4663 157.101 88.6416 154.546 C86.817 151.991 84.8854 149.519 82.847 147.131 C80.8086 144.743 78.6709 142.447 76.434 140.244 C74.1971 138.04 71.8692 135.938 69.4505 133.936 C67.0317 131.934 64.531 130.04 61.9485 128.254 C59.3659 126.468 56.7111 124.797 53.9841 123.241 C51.257 121.685 48.4679 120.25 45.6167 118.935 C42.7655 117.62 39.8629 116.43 36.9088 115.366 C33.9548 114.302 30.9603 113.368 27.9254 112.563 C24.8905 111.758 21.8266 111.085 18.7336 110.545 C15.6405 110.005 12.53 109.6 9.40189 109.329 C6.27377 109.058 3.13982 108.922 0 108.922 L0 0 Z" fillRule="0" gXpos="0" gYpos="0" gWidth="214.006159836336" gHeight="197.487647376362" LAYER="3"/>
+            </PAGEOBJECT>
+            <PAGEOBJECT XPOS="552.238605662205" YPOS="4797.74500804512" OwnPage="7" ItemID="192859920" PTYPE="12" WIDTH="249.364530641241" HEIGHT="269.203545071625" FRTYPE="3" CLIPEDIT="1" ANNAME="g1653" groupWidth="249.364530641241" groupHeight="269.203545071625" groupClips="1" path="M-186.325 -166.486 L249.364 -166.486 L249.364 269.204 L-186.325 269.204 L-186.325 -166.486 Z" copath="M0 0 L1 0 L1 1 L0 1 L0 0 Z" gXpos="286.293605662205" gYpos="221.117889401055" gWidth="643.776983763936" gHeight="596.77371758164" LAYER="3">
+                <PAGEOBJECT XPOS="552.238605662205" YPOS="4797.74500804512" OwnPage="7" ItemID="192862752" PTYPE="6" WIDTH="249.364530641241" HEIGHT="269.203545071625" FRTYPE="3" CLIPEDIT="1" PWIDTH="2.17844559184714" PCOLOR="FromSVG#0098bc" PLINEART="1" ANNAME=" path1661" TEXTFLOWMODE="1" path="M243.224 0.000174276 C244.269 4.31056 245.183 8.64884 245.963 13.015 C246.744 17.3812 247.391 21.7671 247.904 26.1727 C248.416 30.5784 248.794 34.9956 249.037 39.4244 C249.28 43.8531 249.388 48.2852 249.36 52.7205 C249.333 57.1558 249.169 61.5862 248.871 66.0116 C248.573 70.4369 248.14 74.8491 247.572 79.248 C247.004 83.6469 246.303 88.0244 245.467 92.3805 C244.632 96.7365 243.665 101.063 242.565 105.36 C241.466 109.657 240.236 113.916 238.877 118.138 C237.517 122.36 236.03 126.537 234.415 130.668 C232.8 134.799 231.061 138.877 229.197 142.901 C227.333 146.926 225.348 150.89 223.242 154.794 C221.136 158.697 218.913 162.533 216.573 166.301 C214.233 170.069 211.78 173.762 209.214 177.379 C206.648 180.997 203.974 184.534 201.192 187.988 C198.41 191.443 195.526 194.809 192.538 198.088 C189.551 201.366 186.466 204.55 183.284 207.64 C180.102 210.73 176.829 213.72 173.464 216.61 C170.1 219.5 166.65 222.285 163.115 224.964 C159.581 227.644 155.968 230.213 152.276 232.672 C148.584 235.13 144.821 237.474 140.987 239.703 C137.152 241.931 133.253 244.041 129.289 246.032 C125.325 248.022 121.305 249.89 117.227 251.635 C113.149 253.38 109.022 254.999 104.845 256.492 C100.669 257.985 96.4506 259.349 92.1907 260.585 C87.9308 261.82 83.6371 262.924 79.3098 263.897 C74.9824 264.87 70.6293 265.71 66.2506 266.417 C61.872 267.124 57.4758 267.697 53.0621 268.136 C48.6484 268.574 44.2255 268.878 39.7933 269.046 C35.3611 269.215 30.9279 269.248 26.4936 269.146 C22.0594 269.043 17.6324 268.806 13.2127 268.433 C8.79298 268.06 4.38875 267.553 0 266.911 L15.76 159.135 C17.9543 159.456 20.1565 159.709 22.3663 159.896 C24.5762 160.082 26.7897 160.201 29.0068 160.252 C31.2239 160.303 33.4405 160.287 35.6566 160.203 C37.8727 160.118 40.0842 159.966 42.291 159.747 C44.4979 159.528 46.696 159.241 48.8853 158.888 C51.0746 158.534 53.2512 158.114 55.4148 157.628 C57.5785 157.141 59.7254 156.589 61.8553 155.972 C63.9853 155.354 66.0944 154.672 68.1827 153.925 C70.271 153.179 72.3346 152.369 74.3734 151.497 C76.4123 150.624 78.4226 149.69 80.4045 148.695 C82.3863 147.7 84.3359 146.645 86.2532 145.531 C88.1706 144.416 90.0522 143.244 91.898 142.015 C93.7438 140.786 95.5503 139.501 97.3177 138.162 C99.0851 136.822 100.81 135.43 102.492 133.985 C104.174 132.539 105.811 131.044 107.402 129.499 C108.993 127.955 110.535 126.362 112.029 124.723 C113.523 123.084 114.965 121.401 116.356 119.673 C117.747 117.946 119.084 116.178 120.367 114.369 C121.65 112.56 122.876 110.714 124.046 108.83 C125.217 106.946 126.328 105.028 127.381 103.076 C128.434 101.125 129.427 99.1424 130.359 97.13 C131.29 95.1176 132.16 93.0787 132.967 91.0132 C133.775 88.9476 134.518 86.8594 135.198 84.7485 C135.878 82.6375 136.493 80.5078 137.043 78.3593 C137.592 76.2108 138.076 74.0476 138.494 71.8695 C138.911 69.6915 139.262 67.5028 139.546 65.3033 C139.83 63.1038 140.046 60.8977 140.196 58.6851 C140.345 56.4724 140.426 54.2572 140.44 52.0396 C140.453 49.8219 140.4 47.6059 140.279 45.3915 C140.157 43.1771 139.968 40.9685 139.712 38.7657 C139.455 36.5629 139.132 34.3699 138.742 32.1868 C138.351 30.0037 137.895 27.8346 137.372 25.6794 L243.224 0 L243.224 0.000174276 Z" fillRule="0" gXpos="0" gYpos="0" gWidth="249.364530641241" gHeight="269.203545071625" LAYER="3"/>
+            </PAGEOBJECT>
+            <PAGEOBJECT XPOS="474.383790010412" YPOS="4943.30248381816" OwnPage="7" ItemID="192854256" PTYPE="12" WIDTH="99.0210483173086" HEIGHT="122.659666416825" FRTYPE="3" CLIPEDIT="1" ANNAME="g1665" groupWidth="99.0210483173086" groupHeight="122.659666416825" groupClips="1" path="M-108.47 -312.043 L327.219 -312.043 L327.219 123.646 L-108.47 123.646 L-108.47 -312.043 Z" copath="M0 0 L1 0 L1 1 L0 1 L0 0 Z" gXpos="208.438790010412" gYpos="366.675365174096" gWidth="643.776983763936" gHeight="596.77371758164" LAYER="3">
+                <PAGEOBJECT XPOS="474.383790010412" YPOS="4943.30248381816" OwnPage="7" ItemID="192851424" PTYPE="6" WIDTH="99.0210483173086" HEIGHT="122.659666416825" FRTYPE="3" CLIPEDIT="1" PWIDTH="2.17844559184714" PCOLOR="FromSVG#006ca3" PLINEART="1" ANNAME=" path1673" TEXTFLOWMODE="1" path="M88.6673 122.66 C73.0365 121.167 57.7457 118.021 42.7951 113.222 C27.8444 108.423 13.5794 102.082 0 94.1984 L54.6874 0 C61.4771 3.94179 68.6096 7.11243 76.0849 9.51192 C83.5603 11.9114 91.2056 13.4843 99.021 14.2306 L88.6673 122.66 Z" fillRule="0" gXpos="0" gYpos="0" gWidth="99.0210483173086" gHeight="122.659666416825" LAYER="3"/>
+            </PAGEOBJECT>
+            <PAGEOBJECT XPOS="412.198452898288" YPOS="4916.22956802756" OwnPage="7" ItemID="192842928" PTYPE="12" WIDTH="121.649028867182" HEIGHT="126.502379087476" FRTYPE="3" CLIPEDIT="1" ANNAME="g1677" groupWidth="121.649028867182" groupHeight="126.502379087476" groupClips="1" path="M-46.2845 -284.97 L389.405 -284.97 L389.405 150.719 L-46.2845 150.719 L-46.2845 -284.97 Z" copath="M0 0 L1 0 L1 1 L0 1 L0 0 Z" gXpos="146.253452898289" gYpos="339.602449383488" gWidth="643.776983763936" gHeight="596.77371758164" LAYER="3">
+                <PAGEOBJECT XPOS="412.198452898288" YPOS="4916.22956802756" OwnPage="7" ItemID="192888240" PTYPE="6" WIDTH="121.649028867182" HEIGHT="126.502379087475" FRTYPE="3" CLIPEDIT="1" PWIDTH="2.17844559184714" PCOLOR="FromSVG#004281" PLINEART="1" ANNAME=" path1685" TEXTFLOWMODE="1" path="M71.7379 126.502 C57.7815 119.307 44.7552 110.704 32.6591 100.692 C20.563 90.6803 9.67666 79.4915 0 67.1256 L85.7801 0 C90.6184 6.18289 96.0616 11.7773 102.11 16.7832 C108.158 21.7891 114.671 26.0909 121.649 29.6884 L71.7379 126.502 Z" fillRule="0" gXpos="0" gYpos="0" gWidth="121.649028867182" gHeight="126.502379087476" LAYER="3"/>
+            </PAGEOBJECT>
+            <PAGEOBJECT XPOS="374.591529038211" YPOS="4879.54001309402" OwnPage="7" ItemID="192893904" PTYPE="12" WIDTH="126.849058443874" HEIGHT="112.221818639136" FRTYPE="3" CLIPEDIT="1" ANNAME="g1689" groupWidth="126.849058443874" groupHeight="112.221818639136" groupClips="1" path="M-8.67753 -248.281 L427.012 -248.281 L427.012 187.409 L-8.67753 187.409 L-8.67753 -248.281 Z" copath="M0 0 L1 0 L1 1 L0 1 L0 0 Z" gXpos="108.646529038211" gYpos="302.912894449952" gWidth="643.776983763936" gHeight="596.77371758164" LAYER="3">
+                <PAGEOBJECT XPOS="374.591529038211" YPOS="4879.54001309402" OwnPage="7" ItemID="192879744" PTYPE="6" WIDTH="126.849058443874" HEIGHT="112.221818639137" FRTYPE="3" CLIPEDIT="1" PWIDTH="2.17844559184714" PCOLOR="FromSVG#0f1957" PLINEART="1" ANNAME=" path1697" TEXTFLOWMODE="1" path="M44.5311 112.222 C34.2485 100.355 25.3529 87.5265 17.8443 73.7362 C10.3357 59.9459 4.38759 45.5125 0 30.436 L104.584 0 C106.777 7.53825 109.751 14.755 113.506 21.6501 C117.26 28.5453 121.708 34.9595 126.849 40.8929 L44.5311 112.222 Z" fillRule="0" gXpos="0" gYpos="0" gWidth="126.849058443874" gHeight="112.221818639136" LAYER="3"/>
+            </PAGEOBJECT>
+            <PAGEOBJECT XPOS="365.910381805515" YPOS="4827.87613032295" OwnPage="7" ItemID="192871248" PTYPE="12" WIDTH="114.916527021644" HEIGHT="92.4778451747352" FRTYPE="3" CLIPEDIT="1" ANNAME="g1701" groupWidth="114.916527021644" groupHeight="92.4778451747352" groupClips="1" path="M0.00361355 -196.617 L435.693 -196.617 L435.693 239.072 L0.00361355 239.072 L0.00361355 -196.617 Z" copath="M0 0 L1 0 L1 1 L0 1 L0 0 Z" gXpos="99.9653818055153" gYpos="251.249011678886" gWidth="643.776983763936" gHeight="596.77371758164" LAYER="3">
+                <PAGEOBJECT XPOS="365.910381805515" YPOS="4827.87613032295" OwnPage="7" ItemID="192885408" PTYPE="6" WIDTH="114.916527021644" HEIGHT="92.477845174735" FRTYPE="3" CLIPEDIT="1" PWIDTH="2.17844559184714" PCOLOR="FromSVG#592c6f" PLINEART="1" ANNAME=" path1709" TEXTFLOWMODE="1" path="M11.9849 92.4778 C6.84928 77.6395 3.35877 62.4237 1.51335 46.8306 C-0.332056 31.2374 -0.489723 15.6272 1.04036 0 L109.444 10.6139 C108.679 18.4275 108.758 26.2326 109.681 34.0292 C110.603 41.8258 112.349 49.4337 114.917 56.8529 L11.9849 92.4778 Z" fillRule="0" gXpos="0" gYpos="0" gWidth="114.916527021644" gHeight="92.4778451747352" LAYER="3"/>
+            </PAGEOBJECT>
+            <PAGEOBJECT XPOS="366.160739344619" YPOS="4631.25943311877" OwnPage="7" ItemID="193079952" PTYPE="12" WIDTH="217.58692949941" HEIGHT="212.661833437047" FRTYPE="3" CLIPEDIT="1" ANNAME="g1713" groupWidth="217.58692949941" groupHeight="212.661833437047" groupClips="1" path="M-0.246744 -1.08922e-06 L435.442 -1.08922e-06 L435.442 435.689 L-0.246744 435.689 L-0.246744 -1.08922e-06 Z" copath="M0 0 L1 0 L1 1 L0 1 L0 0 Z" gXpos="100.215739344619" gYpos="54.632314474703" gWidth="643.776983763936" gHeight="596.77371758164" LAYER="3">
+                <PAGEOBJECT XPOS="366.160739344619" YPOS="4631.25943311877" OwnPage="7" ItemID="193062960" PTYPE="6" WIDTH="217.58692949941" HEIGHT="212.661833437047" FRTYPE="3" CLIPEDIT="1" PWIDTH="2.17844559184714" PCOLOR="FromSVG#95467f" PLINEART="1" ANNAME=" path1721" TEXTFLOWMODE="1" path="M0 207.479 C0.164848 204.026 0.411737 200.578 0.740668 197.137 C1.0696 193.695 1.4802 190.263 1.97247 186.841 C2.46474 183.419 3.03812 180.011 3.69261 176.616 C4.3471 173.222 5.08197 169.844 5.8972 166.485 C6.71244 163.125 7.60712 159.787 8.58125 156.469 C9.55537 153.152 10.6078 149.86 11.7387 146.593 C12.8695 143.326 14.0774 140.088 15.3623 136.878 C16.6472 133.669 18.0078 130.492 19.4439 127.347 C20.8801 124.202 22.3902 121.094 23.9744 118.021 C25.5585 114.948 27.2148 111.915 28.9433 108.921 C30.6718 105.927 32.4705 102.976 34.3395 100.067 C36.2084 97.1591 38.1455 94.2969 40.1507 91.4808 C42.1559 88.6648 44.2269 85.898 46.3638 83.1805 C48.5006 80.4631 50.7009 77.798 52.9646 75.1853 C55.2284 72.5727 57.5529 70.0153 59.9384 67.5133 C62.3238 65.0113 64.7674 62.5675 67.2691 60.1818 C69.7709 57.7962 72.3279 55.4714 74.9403 53.2075 C77.5527 50.9436 80.2175 48.7432 82.9346 46.6062 C85.6518 44.4692 88.4182 42.398 91.2339 40.3927 C94.0496 38.3874 96.9114 36.4503 99.8193 34.5813 C102.727 32.7122 105.678 30.9135 108.671 29.185 C111.665 27.4564 114.698 25.8001 117.77 24.216 C120.843 22.6319 123.951 21.1218 127.095 19.6857 C130.239 18.2496 133.416 16.8891 136.625 15.6043 C139.834 14.3194 143.071 13.1117 146.338 11.981 C149.604 10.8503 152.896 9.79797 156.212 8.82401 C159.529 7.85005 162.867 6.95556 166.226 6.14054 C169.585 5.32551 172.962 4.59088 176.356 3.93663 C179.75 3.28239 183.157 2.70927 186.579 2.21729 C190 1.7253 193.431 1.315 196.872 0.986391 C200.313 0.65778 203.76 0.411229 207.212 0.246737 C210.665 0.0822458 214.12 -1.81291e-08 217.576 5.68434e-14 L217.587 108.922 C215.859 108.922 214.131 108.964 212.405 109.046 C210.678 109.129 208.955 109.252 207.234 109.416 C205.513 109.581 203.798 109.786 202.087 110.032 C200.376 110.279 198.672 110.565 196.975 110.892 C195.278 111.22 193.589 111.587 191.91 111.995 C190.23 112.402 188.561 112.85 186.902 113.337 C185.244 113.824 183.598 114.35 181.965 114.916 C180.331 115.481 178.713 116.085 177.108 116.728 C175.503 117.37 173.915 118.051 172.343 118.769 C170.771 119.487 169.216 120.242 167.68 121.034 C166.144 121.826 164.627 122.654 163.131 123.519 C161.634 124.383 160.158 125.282 158.704 126.217 C157.25 127.152 155.819 128.12 154.411 129.123 C153.004 130.126 151.62 131.161 150.262 132.23 C148.903 133.298 147.571 134.398 146.265 135.53 C144.958 136.662 143.68 137.825 142.429 139.018 C141.178 140.21 139.956 141.432 138.764 142.683 C137.571 143.934 136.409 145.213 135.277 146.519 C134.145 147.826 133.045 149.158 131.976 150.517 C130.908 151.875 129.873 153.259 128.87 154.667 C127.867 156.075 126.899 157.506 125.965 158.96 C125.03 160.414 124.131 161.889 123.267 163.386 C122.403 164.883 121.574 166.4 120.782 167.936 C119.99 169.473 119.236 171.027 118.518 172.599 C117.8 174.171 117.119 175.76 116.477 177.364 C115.835 178.969 115.231 180.588 114.666 182.222 C114.1 183.855 113.574 185.501 113.087 187.159 C112.6 188.818 112.153 190.487 111.746 192.167 C111.338 193.846 110.971 195.535 110.644 197.232 C110.317 198.929 110.03 200.633 109.784 202.344 C109.538 204.055 109.333 205.771 109.169 207.491 C109.004 209.212 108.881 210.935 108.799 212.662 L0 207.479 Z" fillRule="0" gXpos="0" gYpos="0" gWidth="217.58692949941" gHeight="212.661833437047" LAYER="3"/>
+            </PAGEOBJECT>
+            <PAGEOBJECT XPOS="583.755868202426" YPOS="4631.25943202955" OwnPage="7" ItemID="193068624" PTYPE="12" WIDTH="0.0244707901437096" HEIGHT="108.922279592357" FRTYPE="3" CLIPEDIT="1" ANNAME="g1725" groupWidth="0.0244707901437096" groupHeight="108.922279592357" groupClips="1" path="M-217.842 1.42109e-13 L217.847 1.42109e-13 L217.847 435.689 L-217.842 435.689 L-217.842 1.42109e-13 Z" copath="M0 0 L1 0 L1 1 L0 1 L0 0 Z" gXpos="317.810868202426" gYpos="54.6323133854803" gWidth="643.776983763936" gHeight="596.77371758164" LAYER="3">
+                <PAGEOBJECT XPOS="583.755868202426" YPOS="4631.25943202955" OwnPage="7" ItemID="193071456" PTYPE="6" WIDTH="0.0244707901437096" HEIGHT="108.922279592357" FRTYPE="3" CLIPEDIT="1" PWIDTH="2.17844559184714" PCOLOR="FromSVG#cb688b" PLINEART="1" ANNAME=" path1733" TEXTFLOWMODE="1" path="M0.00268633 0 C-0.00450254 0 0.0027299 3.63074e-07 0.0244708 1.08922e-06 L0.0135786 108.922 C0.0135786 108.922 0.00922167 108.922 0.00268633 108.922 L0.00268633 0 Z" fillRule="0" gXpos="0" gYpos="0" gWidth="0.0244707901437096" gHeight="108.922279592357" LAYER="3"/>
+            </PAGEOBJECT>
+        </PAGEOBJECT>
+    </DOCUMENT>
+</SCRIBUSUTF8NEW>
