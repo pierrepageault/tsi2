@@ -1,0 +1,33 @@
+\documentclass[tikz,border=5pt]{standalone}
+\input{./style/style.tex}
+
+\begin{document}
+\begin{tikzpicture}[>=stealth, thick, every node/.style={font=\large}]
+
+% Plan Vect(epsilon_1,...,epsilon_k) figuré par deux arêtes
+\coordinate (O) at (-3.4,-2.2);
+\draw (O) -- (3.6,-2.2);
+\draw (O) -- (0.8,-1.25);
+\draw (-2.7,-2.2) arc (0:20:0.7);
+\node[below] at (-1.5,-2.55) {$\operatorname{Vect}(\varepsilon_1,\dots,\varepsilon_k)$};
+
+% Décomposition de e_{k+1} (détail au-dessus du plan)
+\coordinate (O') at (0.2,0.8);
+\fill (O') circle (2pt);
+
+\draw[->] (O') -- (2.4,0.8);
+\node[below right] at (2.4,0.75) {$p(e_{k+1})$};
+
+\draw[->] (O') -- (0.2,2.8);
+\node[above left] at (0.15,2.8) {$e^{*}_{k+1}$};
+
+\draw[->] (O') -- (2.4,2.8);
+\node[right] at (2.45,2.8) {$e_{k+1}$};
+
+\draw[dashed] (2.4,2.8) -- (2.4,0.8);
+
+% Équerre à l'origine du détail
+\draw (0.44,0.8) -- (0.44,1.04) -- (0.2,1.04);
+
+\end{tikzpicture}
+\end{document}

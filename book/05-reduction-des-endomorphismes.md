@@ -32,8 +32,6 @@ possible.
 
 ::: {#def-matrice}
 
-#### Matrice dans une base
-
 Soit $\mathcal{B}=(e_{1},\dots,e_{n})$ une base de $E$ et $f \in
 \mathcal{L}(E)$. La **matrice de $f$ dans la base $\mathcal{B}$** est la
 matrice dont les colonnes sont constituées de *coordonnées* des images
@@ -53,8 +51,6 @@ $$
 :::
 
 ::: {#def-matrice-passage}
-
-#### Matrice de passage
 
 Soit $\mathcal{B}=(e_1,\dots,e_n)$ et
 $\mathcal{B}'=(\varepsilon_1,\dots,\varepsilon_n)$ deux bases de $E$. La
@@ -112,8 +108,6 @@ $\mathcal{M}_{\mathcal{B}'}(f)$ motive la définition suivante :
 
 ::: {#def-matrice-semblable}
 
-#### Matrices semblables
-
 Deux matrices $A,B \in \mathcal{M}_{n}(\mathbb{K})$ sont dites **semblables**
 s'il existe une matrice inversible $P \in \operatorname{GL}_{n}(\mathbb{K})$
 telle que 
@@ -152,8 +146,6 @@ réciproquement se poser la question suivante : existe-t-il un endomorphisme
 *naturel* dont la matrice serait $A$ ? La réponse est positive, et d'usage constant :
 
 ::: {#def-endomorphisme-canoniquement-associe}
-
-#### Endomorphisme canoniquement associé à $A$
 
 Soit $A \in \mathcal{M}_{n}(\mathbb{K})$. L'endomorphisme **canoniquement
 associé à $A$** est l'endomorphisme
@@ -194,8 +186,6 @@ $A$.
 
 ::: {#def-valeur-propre}
 
-#### Valeurs propres
-
 Soit $f \in \mathcal{L}(E)$ et $\lambda \in \mathbb{K}$. On dit que $\lambda$
 est une **valeur propre** de $f$ s'il existe un vecteur *non nul* v de $E$ tel
 que $f(v) = \lambda v$.
@@ -213,8 +203,6 @@ elle, peut tout à fait être nulle.
 
 ::: {#def-vecteur-propre}
 
-#### Vecteurs propres
-
 Soit $f \in \mathcal{L}(E)$. On dit que $v$ est un **vecteur propre** de $f$
 *associé* à la valeur propre $\lambda \in \mathbb{K}$ si 
 
@@ -226,16 +214,12 @@ Soit $f \in \mathcal{L}(E)$. On dit que $v$ est un **vecteur propre** de $f$
 
 ::: {#def-spectre}
 
-#### Spectre
-
 Le **spectre** d'un endomorphisme $f \in \mathcal{L}(E)$ est l'ensemble de ses
 valeurs propres. On ne note $\operatorname{Sp}f$.
 
 :::
 
 ::: {#def-sous-espace-propre}
-
-#### Sous espaces propres
 
 Soit $f \in \mathcal{L}(E)$ et $\lambda \in \operatorname{Sp}(f)$. Le **sous
 espace propre** associé à la valeur propre $\lambda$ est l'ensemble
@@ -523,8 +507,6 @@ mathématicien norvégien Niels Henrik Abel, en 1824].
 
 ::: {#def-polynome-caracteristique-matrice}
 
-#### Polynôme caractéristique
-
 Soit $A \in \mathcal{M}_{n}(\mathbb{K})$. Le **polynôme caractéristique** de
 $A$ est le polynôme
 
@@ -630,8 +612,6 @@ Deux matrices semblables ont même polynôme caractéristique.
 
 ::: {#def-polynome-caractéristique-endomorphisme}
 
-#### Polynôme caractéristique d'un endomorphisme
-
 Le **polynôme caractéristique** d'un *endomorphisme* $f \in \mathcal{L}(E)$ est
 le polynôme caractéristique de n'importe quelle matrice représentant $f$ dans
 une base $\mathcal{B}$ de $E$. On le note $P_{f}(X)$.
@@ -685,8 +665,6 @@ $0$.
 
 
 ::: {#def-multiplicite}
-
-#### Multiplicite algebrique d'une valeur propre
 
 Si $\lambda\in \operatorname{Sp}f$, l'**ordre de multiplicité** de $\lambda$
 est l'ordre de multiplicité de $\lambda$ en tant que racine de $P_{f}(X)$ i.e.
@@ -862,8 +840,6 @@ une *droite vectorielle*.
 
 ::: {#def-endomorphisme-diag}
 
-#### Endomorphisme diagonalisable
-
 Un endomorphisme $f \in \mathcal{L}(E)$ est **diagonalisable** s'il existe une
 base $\mathcal{B}$ de $E$ dans laquelle la matrice de $f$ est diagonale. Une
 telle base s'appelle alors une **base de diagonalisation** de $f$.
@@ -984,8 +960,6 @@ référence à l'endomorphisme canoniquement associé. On effectue ensuite le li
 entre matrices et endomorphismes (via la formule de changement de base.)
 
 ::: {#def-matrice-diag}
-
-#### Matrice diagonalisable
 
 Une matrice $A \in \mathcal{M}_{n}(\mathbb{K})$ est **diagonalisable** si $A$ est
 semblable à une matrice diagonale.
@@ -1152,8 +1126,6 @@ notamment de relier la trace et le déterminant d'une matrice à son spectre
 
 ::: {#def-endo-trig}
 
-#### Endomorphismes trigonalisables
-
 Un endomorphisme $f \in \mathcal{L}(E)$ est dit **trigonalisable** s'il existe
 une base $\mathcal{B}$ de $E$ dans laquelle la matrice de $f$ est triangulaire
 (supérieure). Une telle base s'appelle une **base de trigonalisation** de $f$.
@@ -1185,10 +1157,8 @@ caractéristique est scindé sur $\mathbb{K}$.
 
 ::: {#def-matrice-trig}
 
-#### Matrices trigonalisables
-
-Une matrice $A \in \mathcal{M}_{n}(\mathbb{K})$ est trigonalisable si elle est
-semblable à une matrice triangulaire. 
+Une matrice $A \in \mathcal{M}_{n}(\mathbb{K})$ est **trigonalisable** si elle
+est semblable à une matrice triangulaire.
 
 :::
 
@@ -1250,8 +1220,6 @@ spectre.
 
 ::: {#def-polynome}
 
-#### Polynômes de matrices 
-
 Pour tout polynôme $P= \sum_{k=0}^{n}a_{k}X^{k}\in \mathbb{K}[X]$, et toute matrice $A \in
 \mathcal{M}_{n}(\mathbb{K})$, on pose 
 
@@ -1276,9 +1244,7 @@ Pour tout polyôme $P,Q \in \mathbb{R}[X]$, pour toute matrice $A \in \mathcal{M
 
 ::: {#def-annulateur}
 
-#### Polynôme annulateur
-
-On dit que $P \in \mathbb{K}[X]$ est un **polynome annulateur** de $A \in
+On dit que $P \in \mathbb{K}[X]$ est un **polynôme annulateur** de $A \in
 \mathcal{M}_{n}(\mathbb{K})$ si $P(A)=0_{\mathcal{M}_{n}(\mathbb{K})}$.
 
 :::
@@ -1444,6 +1410,7 @@ alors :
    $$
     \mathcal{F} = \operatorname{Vect}(\lambda_{1}^{n},\lambda_{2}^{n}),
    $$
+
 2. si $(e)$ possède une racine double $\lambda \in \mathbb{C}$, on a 
 $$
     \mathcal{F} = \operatorname{Vect}(\lambda^{n},n \lambda^{n}).

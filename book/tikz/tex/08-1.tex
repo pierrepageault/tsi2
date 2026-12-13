@@ -1,0 +1,23 @@
+\documentclass[tikz,border=5pt]{standalone}
+\input{./style/style.tex}
+
+\begin{document}
+\begin{tikzpicture}[>=stealth, thick, every node/.style={font=\large}]
+
+% Vecteur u (long, presque horizontal)
+\draw[->] (0,0) -- (3.6,0.5);
+\node[below] at (3.3,0.28) {$u$};
+
+% Vecteur v (plus court, plus raide)
+\draw[->] (0,0) -- (2.0,2.2);
+\node[above] at (1.85,2.3) {$v$};
+
+% Angle entre u et v
+\draw (8:0.85) arc (8:48:0.85);
+\node at (28:1.2) {$\theta$};
+
+% Origine
+\fill (0,0) circle (2pt);
+
+\end{tikzpicture}
+\end{document}

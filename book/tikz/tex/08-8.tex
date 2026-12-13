@@ -1,0 +1,28 @@
+\documentclass[tikz,border=5pt]{standalone}
+\input{./style/style.tex}
+
+\begin{document}
+\begin{tikzpicture}[>=stealth, thick, every node/.style={font=\large}]
+
+% Plan P figuré par deux arêtes (angle aigu à gauche)
+\coordinate (O) at (-3.4,-1.0);
+\draw (O) -- (3.8,-1.0);
+\draw (O) -- (1.8,1.35);
+\draw (-2.6,-1.0) arc (0:24:0.8);
+\node at (-1.9,-0.72) {$P$};
+
+% Droite D = Vect(n), perpendiculaire au plan, le traversant entre les deux arêtes
+\coordinate (P1) at (0.3,-1.0);
+\coordinate (P2) at (0.3,0.65);
+\draw[->] (0.3,-2.2) -- (0.3,2.4);
+\draw[dashed] (P2) -- (P1);
+\node[right] at (0.5,2.1) {$D$};
+\node[right] at (0.55,1.2) {$n$};
+
+% Équerre à l'intersection de D et du plan
+\draw (0.52,-1.0) -- (0.52,-0.78) -- (0.3,-0.78);
+
+\fill (P1) circle (2pt);
+
+\end{tikzpicture}
+\end{document}

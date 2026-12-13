@@ -216,8 +216,6 @@ On montre toujours que $F$ est non vide en montrant que $0_{E}\in F$.
 
 ::: {#def-sous-espace-engendre}
 
-#### Sous espace engendré par une partie
-
 Soit $\mathcal{G}$ une partie non vide de $E$. On note
 $\mathrm{Vect}(\mathcal{G})$ l'ensemble des combinaisons linéaires de
 $\mathcal{G}$. Alors $\mathrm{Vect}(\mathcal{G})$ est un sous espace vectoriel
@@ -418,8 +416,6 @@ directe (ce qui est en général plus simple que de la définir partout).
 
 ::: {#def-base-adapte}
 
-#### Base adaptée
-
 Si $E=\bigoplus_{i=1}^{n} F_{i}$ et si $\mathcal{B}_i$ est une base de $F_{i}$
 pour $i=1,\dots,n$, alors la famille
 $\mathcal{B}=(\mathcal{B}_{1},\dots,\mathcal{B}_{n})$ obtenue en mettant bout à
@@ -432,8 +428,6 @@ La notion de base adaptée mêne à l'écriture des matrices d'applications
 linéaires par *blocs*, ce que nous expliquons maintenant. 
 
 ::: {#def-matrice-par-bloc}
-
-#### Matrices par blocs
 
 Une matrice est dite écrite par **blocs** si elle est divisée en *sous
 matrices* (les blocs) figurés à l'aide de lignes horizontales et/ou verticales.
@@ -534,8 +528,6 @@ la somme  directe $E = \bigoplus_{i=1}^{n} F_{i}$, alors la matrice de $f \in
 
 ::: {#def-sous-espace-stable}
 
-#### Sous espace stable par un endomorphisme
-
 Soit $f \in \mathcal{L}(E)$ et $F$ un sous espace vectoriel de $E$. On dit que
 $F$ est **stable** par $f$ si 
 
@@ -579,8 +571,6 @@ Le plan d'une réflexion $s$ de $\mathbb{R}^{3}$ est stable par $s$.
 :::
 
 ::: {#def-endomorphisme-induit}
-
-#### Endomorphisme induit par restriction
 
 Si $F$ est un sous espace vectoriel de $E$ stable par un endomorphisme $f$ de
 $E$, alors la restriction de $f$ à $F$ définit un endomorphisme de $F$. On
@@ -764,8 +754,6 @@ observation suggère la définition suivante :
 
 ::: {#def-projecteur}
 
-#### Projecteur
-
 Un endomorphisme $p$ de $E$ est un **projecteur** si $p \circ p = p$.
 
 :::
@@ -861,8 +849,6 @@ sur $G$ car c'est le cas de $\pm \id$. Ceci motive la définition suivante :
 
 ::: {#def-symetrie}
 
-#### Symétrie
-
 Un endomorphisme $s$ de $E$ est une **symétrie** de $E$ si $s \circ s = \id$.
 
 :::
@@ -896,8 +882,6 @@ endomorphismes et dans le chapitre sur les espaces préhilbertiens réels.
 
 ::: {#def-transpose}
 
-#### Transposée d'une matrice 
-
 Soit $A \in \mathcal{M}_{n,p}(\mathbb{R})$, $n,p \geqslant 1$. La
 **transposée** de $A$ est la matrice $A^{T}\in \mathcal{M}_{p,n}(\mathbb{R})$
 obtenue en échangeant les lignes et les colonnes de $A$ i.e. définie par 
@@ -924,10 +908,8 @@ spectral dans le cours sur les espaces préhilbertiens réels.
 
 ::: {#def-matrice-symetrique-antisymetrique}
 
-#### Matrices symétriques et antisymétriques
-
-Une matrice $A\in\mathcal{M}_n(\mathbb{R})$ est dite \textbf{symétrique} si
-$A^T=A$ et \textbf{antisymétrique} si $A^T=-A$. On note
+Une matrice $A\in\mathcal{M}_n(\mathbb{R})$ est dite **symétrique** si
+$A^T=A$ et **antisymétrique** si $A^T=-A$. On note
 $\mathcal{S}_n(\mathbb{R})$ (resp. $\mathcal{A}_n(\mathbb{R})$) l'ensemble des
 matrices symétriques (resp. antisymétriques) de $\mathcal{M}_n(\mathbb{R})$.
 
@@ -998,8 +980,6 @@ $(A^{T})^{-1}=(A^{-1})^{T}$.
 
 ::: {#def-trace}
 
-#### Trace d'une matrice carrée
-
 Soit $A = (a_{ij})_{1 \leqslant i,j \leqslant n}\in
 \mathcal{M}_{n}(\mathbb{K})$. La **trace** de $A$ est le scalaire 
 
@@ -1064,8 +1044,6 @@ en dimension finie, de définir la trace d'un *endomorphisme* comme la trace de
 n'importe quelle matrice le représentant.
 
 ::: {#def-trace-endo}
-
-#### Trace d'un endomorphisme
 
 Si $E$ est de dimension finie et si $f \in \mathcal{L}(E)$, la **trace** de $f$
 est par définition égale à la trace de n'importe quelle matrice représentant $f$.

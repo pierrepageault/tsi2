@@ -1,0 +1,30 @@
+\documentclass[tikz,border=5pt]{standalone}
+\input{./style/style.tex}
+
+\begin{document}
+\begin{tikzpicture}[>=stealth, thick, every node/.style={font=\large}]
+
+% Plan F figuré par deux arêtes (angle aigu à gauche)
+\coordinate (O) at (-3.4,-1.6);
+\draw (O) -- (3.8,-1.6);
+\draw (O) -- (1.4,-0.15);
+\draw (-2.7,-1.6) arc (0:22:0.7);
+\node at (-2.2,-1.35) {$F$};
+
+% Point u au-dessus du plan
+\coordinate (u) at (0.2,1.7);
+\node at (u) {$\times$};
+\node[above] at (u) {$u$};
+
+% Segments de u vers des points au milieu du plan
+\draw (u) -- (-1.5,-1.2);
+\draw (u) -- (2.4,-0.7);
+\node at (-1.5,-1.2) {$\times$};
+\node at (2.4,-0.7) {$\times$};
+
+% Plus court segment, en pointillés
+\draw[dashed] (u) -- (0.5,-0.9);
+\fill (0.5,-0.9) circle (2pt);
+
+\end{tikzpicture}
+\end{document}

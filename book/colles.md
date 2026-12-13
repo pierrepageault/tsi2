@@ -160,3 +160,22 @@ La seule méthode de résolution au programme d'une EdO d'ordre $2$ est la
 méthode d'abaissement de l'ordre.
 
 Les éventuels exercices de recollement doivent être guidés.
+
+## Programme 12 - du 14/12 au 18/12
+
+Le contenu du cours en ligne n'est pas exactement dans le même ordre que celui
+du cours. Voici un programme détaillé:
+
+- définition d'un produit scalaire
+- norme associée à un produit scalaire
+- inégalité de Cauchy-Schawrz et cas d'égalité
+- orthogonalité de deux vecteurs, de deux sous-espaces
+- sous-espace orthogonaux
+- orthogonal d'un sous-espace vectoriel
+- caractérisation à l'aide d'une famille génératrice 
+- supplémentarité, dans le cas d'un sous-espace vectoriel $F$ de dimension
+  finie, de $F$ et $F^{\perp}$
+- double orthognal
+- famille orthogonale, orthonormée
+- procédé d'orthogonalisation de Gram-Schmidt
+

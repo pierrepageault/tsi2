@@ -250,6 +250,7 @@ On suppose que les séries $\sum_{n \geqslant n_{0}} u_{n}$ et $\sum_{n \geqslan
    u_{n} + \lambda\sum_{k=n_{0}}^{+\infty} v_{n},\quad \textit{(linéarité de la
    somme)}
    $$
+
 2. si $\mathbb{K}=\mathbb{R}$ et si 
 
 $$
@@ -261,6 +262,7 @@ $$
     \sum_{k=n_{0}}^{+\infty} u_{n} \leqslant\sum_{k=n_{0}}^{+\infty}
 v_{n},\quad \textit{(croissance de la somme)}
 $$
+
 3. la relation de Chasles est satisfaite pour les séries convergentes.
 
 :::
@@ -495,8 +497,10 @@ Soient $\sum u_{n}$ et $\sum v_{n}$ deux séries à termes *positifs*. Alors
 
 1. si  $u_{n} \leqslant Av_{n}$ avec $A \geqslant 0$, et si la série $\sum v_{n}$
    converge, alors $\sum u_{n}$ converge,
+
 2. si $u_{n}=o(v_{n})$ et si $\sum v_{n}$ converge, alors $\sum u_{n}$
    converge,
+
 3. si $u_{n} \sim v_{n}$, alors les séries $\sum u_{n}$ et $\sum v_{n}$ ont
    même nature.
 
@@ -729,7 +733,9 @@ quotient $\frac{u_{n+1}}{u_{n}}$ tend vers une limite finie $\lambda \geqslant
 0$. Alors
 
 1. si $\lambda > 1$, la série $\sum u_{n}$ diverge grossièrement,
+
 2. si $0 \leqslant \lambda < 1$, la série $\sum u_{n}$ converge,
+
 3. si $\lambda = 1$, le critère de d'Alembert ne permet pas de conclure.
 
 :::
@@ -826,6 +832,7 @@ de $S$).
 On retient le critère des séries alternées en se souvenant que :
 
 1. la somme est encadrée par les sommes partielles paires et impaires,
+
 2. toute l'information du reste (signe et taille) est donnée par son *premier
    terme*.
 

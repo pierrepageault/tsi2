@@ -29,10 +29,9 @@ L'énoncé moderne correspondant est le suivant:
 
 ::: {#def-somme-riemann}
 
-#### Sommes de Riemann
-
 Soit $f:[a,b] \to \mathbb{R}$ une fonction continue sur $[a,b]$, avec $a,b \in
-\mathbb{R}$, $a \leqslant b$. Pour tout $n \geqslant 1$, on définit
+\mathbb{R}$, $a \leqslant b$. Pour tout $n \geqslant 1$, on définit les
+**sommes de Riemann**
 
 $$
     U_{n} = \frac{b-a}{n}\sum_{k=0}^{n-1}f \left(a + k \frac{b-a}{n}\right)
@@ -148,8 +147,6 @@ Jusqu'à présent, on s'est seulement entendu sur le sens de la phrase
 *convergence*.
 
 ::: {#def-cv-integrale-intervalle-semi-ouvert} 
-
-#### Cas d'un intervalle semi ouvert à droite 
 
 Soit $f:[a,b[ \to \mathbb{K}$ une fonction continue. On dit que l'intégrale de
 $f$ sur $[a,b[$ **converge** si l'intégrale partielle
@@ -331,8 +328,6 @@ relation de Chasles -- que l'on veut valide pour les intégrales généralisées
 suggère la définition suivante dans le cas d'un intervalle ouvert.
 
 ::: {#def-cv-intervalle-ouvert}
-
-#### Cas d'un intervalle ouvert
 
 Soit $f:]a,b[ \to \mathbb{K}$ une fonction continue. On dit que l'intégrale de
 $f$ sur $]a,b[$ **converge** si elle converge **en $\boldsymbol{a}$** *et* en
@@ -521,6 +516,7 @@ Soient $f,g:I\to \mathbb{R}$ des fonctions continues sur $I$. On
 suppose que 
 
 1. $\forall t \in I,\ 0 \leqslant f(t) \leqslant g(t),$
+
 2. l'intégrale de $g$ sur $I$ converge. 
 
 Alors l'intégrale de $f$ sur $I$ converge. 
@@ -756,12 +752,14 @@ suppose que $f$ et $g$ ne s'annulent pas au voisinage de $\alpha$. On dit que
 $$
 	\left|\frac{f(t)}{g(t)}\right|\underset{\substack{t \to \alpha \\ t \in I}}{\longrightarrow} 0,
 $$
+
 2. la fonction $f$ est **dominée** par $g$ au voisinage de $\alpha$, et on note
 	 $f = O_{\alpha}(g)$, si le quotient $f/g$ est borné au voisinage de $\alpha$, i.e. s'il existe un voisinage $V$ de $\alpha$ dans $I$ et une constante
 $M \geqslant 0$ tels que   
 $$ 
 \forall t \in V,\ \left|\frac{f(t)}{g(t)}\right|\leqslant M 
 $$
+
 3. la fonction $f$ est **équivalente** à $g$ en $\alpha$, et on note $f
 	 \underset{\alpha}{\sim}g$, si 
 $$
@@ -804,6 +802,7 @@ Soit $\alpha \in \mathbb{R}$. Alors la fonction $t \mapsto
 \frac{1}{t^{\alpha}}$ est 
 
 1. intégrable au voisinage de $0$ ssi $\alpha<1$,
+
 2. intégrable au voisinage de $+\infty$ ssi $\alpha>1$.
 
 :::
@@ -1020,8 +1019,10 @@ les intégrales de $f$ et $g$ sur $I$ *convergent*. Alors
 1. pour tout $\lambda \in \mathbb{K}$, l'intégrale de $f+\lambda g$ sur $I$
    converge et $$ \int_I (f + \lambda g) = \int_I f + \lambda \int_I g, \quad
    \textit{(linéarité de l'intégrale)} $$
+
 2. la *relation de Chasles* est vérifiée pour tout point $c$ de $I$, $\quad
    \textit{(relation de Chasles)}$
+
 3. si $\mathbb{K}=\mathbb{R}$ et si $f \leqslant g$ sur $I$, alors $$ \int_I f
    \leqslant \int_I g, \quad \textit{(croissance de l'intégrale)}. $$
 
@@ -1082,7 +1083,9 @@ Concernant l'intégration par parties, il n'y a pas (en TSI) d'énoncé propre a
 intégrales généralisées. Il faudra systématiquement :
 
 1. revenir à une intégrale partielle,
+
 2. effectuer une intégration par parties classique,
+
 3. passer à la limite pour obtenir un résultat sur des intégrales généralisées.
 
 :::
@@ -1195,6 +1198,7 @@ Alors
 1. les intégrales $\int_{J}f(x)dx$ et
 	 $\int_{I}f\bigl(\varphi(t)\bigr)|\varphi'(t)|dt$ ont
 	 *même nature*,
+
 2. elles sont *égales* en cas de convergence.
 
 :::

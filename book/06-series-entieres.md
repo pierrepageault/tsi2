@@ -41,8 +41,6 @@ structure la plus générale.
 
 ::: {#def-serie-entiere}
 
-#### Série entière
-
 On appelle **série entière** en la variable $z\in \mathbb{K}$ toute série numérique de la forme $\sum a_nz^n$ où $(a_n)$ est une suite de $\mathbb{K}$. Les scalaires $a_n$ s'appellent les *coefficients* de la série entière $\sum a_nz^n$.
 
 :::
@@ -124,8 +122,6 @@ On note $\sup A$ la borne supérieure de $A$. Si $A$ n'est pas majorée, on pose
 
 ::: {#def-rayon-convergence}
 
-#### Rayon de convergence 
-
 Le **rayon de convergence** de la série entière $\sum a_{n}z^{n}$ est le réel
 $R \in \mathbb{R}_+ \cup \{+\infty\}$ défini par 
 
@@ -159,8 +155,6 @@ grossière à l'extérieur, et tous les scénarios possibles sur le cercle $|z|=
 :::
 
 ::: {#def-disque}
-
-#### Disque ouvert de convergence
 
 Le **disque ouvert de convergence** d'une série entière $\sum a_{n}z^{n}$ de
 rayon de convergence $R>0$ est l'ensemble 
@@ -414,8 +408,6 @@ convergence supérieur ou égal à $1$.
 
 ::: {#def-somme-serie-entiere}
 
-#### Somme d'une série entière
-
 La **somme** d'une série entière $\sum_{n \geqslant 0} a_n x^n$, de rayon de
 convergence $R>0$, est la fonction $f$ définie sur $]-R,R[$ par
 
@@ -548,8 +540,6 @@ On dit que de telles fonctions sont
 
 ::: {#def-developpee-en-serie-entiere}
 
-#### Fonction développable en série entière
-
 Soit $r>0$. On dit qu'une fonction $f$ est **développable en série entière**
 sur $]-r,r[$ s'il existe une série entière $\sum a_n x^n$ de rayon de
 convergence $R \geqslant r > 0$ telle que
@@ -680,10 +670,9 @@ retrouver les développements limités usuels.
 
 ::: {#def-exponentielle-complexe}
 
-#### Exponentielle complexe
-
 La série entière $\sum_{n \in \mathbb{N}} \frac{z^n}{n!}$ possède un rayon de
-convergence égal à $+\infty$, et on pose
+convergence égal à $+\infty$. On définit alors l'**exponentielle complexe** de
+$z \in \mathbb{C}$ par
 
 $$
 \forall z \in \mathbb{C},\ \exp(z) = \sum_{n=0}^{+\infty} \frac{z^n}{n!}.

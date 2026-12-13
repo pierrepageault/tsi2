@@ -7,9 +7,7 @@ intervalle non vide de $\mathbb{R}$.
 
 ::: {#def-edl1}
 
-#### Équation différentielle linéaire d'ordre $1$
-
-On appelle *équation différentielle linéaire d'ordre $1$* une équation de la
+On appelle **équation différentielle linéaire d'ordre $1$** une équation de la
 forme
 
 $$\label{E1}
@@ -41,9 +39,7 @@ représentent la même équation différentielle.
 
 ::: {#def-solution-ordre-1}
 
-#### Solution
-
-Une *solution* de \eqref{E1} est une fonction $y:I \to \mathbb{K}$ *dérivable*,
+Une **solution** de \eqref{E1} est une fonction $y:I \to \mathbb{K}$ *dérivable*,
 telle que 
 
 $$
@@ -67,9 +63,7 @@ $C^{1}$ sur $I$ i.e. que $y$ est de classe $C^{2}$ sur $I$, etc.
 :::
 ::: {#def-h1}
 
-#### Équation homogène associée
-
-L'*équation homogène* associée à l'équation \eqref{E1} est l'équation différentielle
+L'**équation homogène** associée à l'équation \eqref{E1} est l'équation différentielle
 
 $$\label{H1}
 \forall t \in I,\quad y'(t) + a(t)y(t) = 0. \tag{H1}
@@ -329,9 +323,7 @@ admet une unique solution sur $I$.
 
 ::: {#def-courbe-integrale}
 
-#### Courbe intégrale
-
-Le graphe d'une solution de \eqref{E1} s'appelle une *courbe intégrale* de
+Le graphe d'une solution de \eqref{E1} s'appelle une **courbe intégrale** de
 \eqref{E1}.
 
 :::
@@ -358,9 +350,7 @@ du demi-plan $t>0$ passe une unique courbe intégrale.
 
 ::: {#def-systeme}
 
-#### Système différentiel linéaire homogène à coefficients constants
-
-Un *système différentiel linéaire homogène à coefficients constants* est un
+Un **système différentiel linéaire homogène à coefficients constants** est un
 système du type
 
 $$\label{S}
@@ -673,8 +663,6 @@ $$
 
 ::: {#def-edl2}
 
-#### Équation différentielle linéaire d'ordre $2$
-
 Une **équation différentielle linéaire d'ordre $2$** est une équation de la
 forme
 
@@ -687,8 +675,6 @@ où $a$, $b$ et $c$ sont des fonctions de $I$ dans $\mathbb{K}$.
 :::
 
 ::: {#def-h2}
-
-#### Équation homogène associée
 
 L'**équation homogène** associée à (E2) est l'équation
 
