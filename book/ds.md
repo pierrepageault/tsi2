@@ -4,4 +4,4 @@
 
 ---
 
-[DS 02 - Réduction](./pdf/ds/ds2.pdf}) <!-- DIVERS/04_Suites-arithmético-géométriques-matricielles  -->
+[DS 02 - Réduction](./pdf/ds/ds2.pdf) <!-- DIVERS/04_Suites-arithmético-géométriques-matricielles  -->

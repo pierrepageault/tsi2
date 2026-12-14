@@ -3,3 +3,11 @@ _book
 tikz/svg/
 
 **/*.quarto_ipynb
+
+# Fichiers intermédiaires de compilation TikZ
+tikz/tex/*.aux
+tikz/tex/*.log
+tikz/tex/*.pdf
+tikz/tex/*.dvi
+tikz/tex/*.fls
+tikz/tex/*.fdb_latexmk
