@@ -56,7 +56,13 @@ $$
 qui contient toute l'intuition d'un produit scalaire général (Cauchy-Schwarz,
 orthogonalité,...)
 
-DESSIN 1
+::: {#fig-08-produit-scalaire-plan}
+
+![](./tikz/svg/08-1.svg)
+
+Produit scalaire dans le plan.
+
+:::
 
 :::
 
@@ -174,7 +180,15 @@ $d(u,v) = \lVert u - v \rVert$.
 
 :::
 
-DESSIN 3
+::: {#fig-08-distance-vecteurs layout-ncol=2}
+
+![](./tikz/svg/08-3a.svg)
+
+![](./tikz/svg/08-3b.svg)
+
+Distance entre deux vecteurs. Lorsqu'on parle de distance entre $u$ et $v$, il est plus clair de ne pas représenter l'origine, et de voir $u$ et $v$ comme des « points ».
+
+:::
 
 ::: {#exm-distance-plan}
 
@@ -206,7 +220,13 @@ Soit $(E,\varphi)$ un espace préhilbertien réel, de distance associée $d$. Al
     d(u,v) \leqslant d(u,w)+ d(w,v).
    $$
 
-DESSIN 2
+::: {#fig-08-inegalite-triangulaire}
+
+![](./tikz/svg/08-2.svg)
+
+Inégalité triangulaire.
+
+:::
 
 :::
 
@@ -238,7 +258,13 @@ seulement si pour tout $u \in F$ et $v \in G$, on a $\langle u,v \rangle = 0$.
 On note alors $F \perp G$ et on les représente à l'aide d'un angle droit.
 
 
-DESSIN 4
+::: {#fig-08-sev-orthogonaux}
+
+![](./tikz/svg/08-4.svg)
+
+Deux sous-espaces orthogonaux.
+
+:::
 
 :::
 
@@ -262,7 +288,13 @@ Si $F \perp G$, la somme $F+G$ est nécessairement directe i.e.  $F \cap G = \{0
 Deux plans de l'espace ne peuvent pas être orthogonaux (car leur intersection
 contient au moins une droite).
 
-DESSIN 5
+::: {#fig-08-plans-non-orthogonaux}
+
+![](./tikz/svg/08-5.svg)
+
+Deux plans de l'espace ne sont jamais orthogonaux.
+
+:::
 
 :::
 
@@ -273,7 +305,13 @@ est l'ensemble
 
 $$F^{\perp} = \{ v \in E \mid \forall u \in F,\ \langle u,v \rangle = 0 \}.$$
 
-DESSIN 6
+::: {#fig-08-orthogonal-sev}
+
+![](./tikz/svg/08-6.svg)
+
+Orthogonal d'un sous-espace vectoriel.
+
+:::
 
 :::
 
@@ -288,7 +326,13 @@ Soit $F$ un sous-espace vectoriel de $(E,\varphi)$. Alors
 2. Si $G$ est un sous-espace vectoriel de $E$ orthogonal à $F$, alors $G
    \subset F^{\perp}$.
 
-DESSIN 7
+::: {#fig-08-orthogonal-plus-grand}
+
+![](./tikz/svg/08-7.svg)
+
+L'orthogonal de $F$ est le plus grand sous-espace vectoriel orthogonal à $F$ (au sens de l'inclusion).
+
+:::
 
 :::
 
@@ -309,7 +353,13 @@ seulement si pour tout $u \in \mathcal{G}$, on a $\langle u,v \rangle = 0$.
 Dans $\mathbb{R}^{3}$, l'orthogonale de la droite $D$ engendrée par un vecteur
 non nul $n=(a,b,c)$ est le plan vectoriel d'équation cartésienne $ax+by+cz=0$.
 
-DESSIN 8
+::: {#fig-08-orthogonal-droite}
+
+![](./tikz/svg/08-8.svg)
+
+Orthogonal de la droite $D = \operatorname{Vect}(n)$.
+
+:::
 
 :::
 
@@ -372,7 +422,13 @@ Dans le cas général, on dispose seulement de l'inclusion $F \subset (F^{\perp}
 Soit $F$ un sous-esapce vectoriel de *dimension finie* de $(E,\varphi)$. Le
 projecteur orthogonal sur $F$ est le projecteur sur $F$ parallèlement à $F^{\perp}$.
 
-DESSIN 9
+::: {#fig-08-projection-orthogonale}
+
+![](./tikz/svg/08-9.svg)
+
+Projection orthogonale sur $F$.
+
+:::
 
 :::
 
@@ -382,7 +438,13 @@ Un projecteur orthogonal est avant tout un projecteur ! En particulier, si $q$
 désigne la projetion orthogonale sur $F^{\perp}$, alors
 $p+q=\operatorname{Id}$.
 
-DESSIN 9
+::: {#fig-08-lien-p-q}
+
+![](./tikz/svg/08-10.svg)
+
+Lien entre $p$ et $q$ : $u - p(u) = q(u)$.
+
+:::
 
 :::
 
@@ -417,7 +479,13 @@ $$
     d(v,F) = \inf_{u \in F} d(u,v) = \inf_{u \in F} \lVert u-v \lVert.
 $$
 
-DESSIN 10
+::: {#fig-08-distance-sev}
+
+![](./tikz/svg/08-11.svg)
+
+Distance à un sous-espace vectoriel de dimension finie.
+
+:::
 
 :::
 
@@ -458,7 +526,13 @@ Soit $F$ un sous-espace vectoriel de dimension *finie* de $(E,\varphi)$ et $v
 \in E$. Alors l'$\inf$ définissant la distance de $v$ à $F$ est un $\min$,
 atteint en un *unique* point qui est le projeté orthogonal $p(v)$ de $v$ sur $F$. 
 
-DESSIN 11
+::: {#fig-08-theoreme-projection}
+
+![](./tikz/svg/08-12.svg)
+
+Théorème de projection.
+
+:::
 
 :::
 
@@ -661,7 +735,13 @@ Le procédé de Gram-Schmidt se résume simplement : l'itération consite à ret
 au vecteur suivant sa projection orthogonale sur l'espace vectoriel engendré
 par les vecteurs précédent, puis à normer le résultat.
 
-DESSIN 12
+::: {#fig-08-gram-schmidt}
+
+![](./tikz/svg/08-13.svg)
+
+Procédé de Gram-Schmidt : on « redresse » le vecteur $e_{k+1}$ en lui retirant sa projection orthogonale sur $\operatorname{Vect}(\varepsilon_1,\dots,\varepsilon_k)$.
+
+:::
 
 :::
 

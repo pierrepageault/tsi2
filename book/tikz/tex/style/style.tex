@@ -9,7 +9,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{amsmath,amsfonts}
 \usepackage{xcolor}
-\usetikzlibrary{patterns}
+\usetikzlibrary{patterns,angles,quotes}
 \usepgfplotslibrary{fillbetween}
 
 % ---- Couleurs standard ----
@@ -33,6 +33,28 @@
     /pgfplots/forget plot,
   },
   hachure/.default=black,
+}
+
+% ============================================================
+%  Géométrie (espaces préhilbertiens)
+% ============================================================
+\tikzset{
+  % Point représenté par une croix : \pic at (A) {croix};
+  pics/croix/.style={code={
+    \draw[thick] (-#1,-#1) -- (#1,#1) (-#1,#1) -- (#1,-#1);
+  }},
+  pics/croix/.default=0.09,
+  % Plan représenté "en angle" : une arête horizontale, une arête
+  % oblique et un arc marquant l'angle, avec l'étiquette dans l'angle.
+  % \pic at (O) {plan={longueur}{angle}{étiquette}};
+  pics/plan/.style n args={3}{code={
+    \draw (0,0) -- (#1,0);
+    \draw (0,0) -- (#2:2.8);
+    \draw (0.8,0) arc (0:#2:0.8);
+    \node at ({#2/2}:1.4) {#3};
+  }},
+  % Marque d'angle droit : \pic[angle droit] {right angle = A--O--B};
+  angle droit/.style={draw, thin, angle radius=2.2mm},
 }
 
 % ============================================================

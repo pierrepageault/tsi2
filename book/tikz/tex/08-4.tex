@@ -3,18 +3,18 @@
 
 \begin{document}
 \begin{tikzpicture}[>=stealth, thick, every node/.style={font=\large}]
+% Deux sous-espaces orthogonaux (deux droites)
+\coordinate (O) at (0,0);
+\coordinate (F1) at (-0.55,-2.2);
+\coordinate (F2) at (0.55,2.2);
+\coordinate (G1) at (-2.9,0.725);
+\coordinate (G2) at (2.9,-0.725);
 
-% Droite G (peu inclinée) et droite F (perpendiculaire)
-\draw (-2.6,0.8) -- (2.8,-1.0);
-\node[below right] at (2.8,-1.0) {$G$};
+\draw (F1) -- (F2);
+\draw (G1) -- (G2);
+\pic[angle droit] {right angle = G2--O--F2};
 
-\draw (-0.85,-2.4) -- (0.85,2.4);
-\node[below] at (-0.85,-2.4) {$F$};
-
-% Équerre à l'intersection (sous G, à droite de F)
-\begin{scope}[rotate=-19]
-  \draw (0.25,0) -- ++(0,-0.25) -- ++(-0.25,0);
-\end{scope}
-
+\node[below] at (F1) {$F$};
+\node[below right] at (G2) {$G$};
 \end{tikzpicture}
 \end{document}

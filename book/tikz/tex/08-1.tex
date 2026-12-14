@@ -3,21 +3,13 @@
 
 \begin{document}
 \begin{tikzpicture}[>=stealth, thick, every node/.style={font=\large}]
+% Produit scalaire dans le plan : deux vecteurs et l'angle qu'ils forment
+\coordinate (O) at (0,0);
+\coordinate (u) at (4.2,0.4);
+\coordinate (v) at (2.4,1.5);
 
-% Vecteur u (long, presque horizontal)
-\draw[->] (0,0) -- (3.6,0.5);
-\node[below] at (3.3,0.28) {$u$};
-
-% Vecteur v (plus court, plus raide)
-\draw[->] (0,0) -- (2.0,2.2);
-\node[above] at (1.85,2.3) {$v$};
-
-% Angle entre u et v
-\draw (8:0.85) arc (8:48:0.85);
-\node at (28:1.2) {$\theta$};
-
-% Origine
-\fill (0,0) circle (2pt);
-
+\draw[->] (O) -- (u) node[below, pos=0.85] {$u$};
+\draw[->] (O) -- (v) node[above, pos=0.9] {$v$};
+\pic[draw, thin, angle radius=1.1cm, "$\theta$", angle eccentricity=1.35] {angle = u--O--v};
 \end{tikzpicture}
 \end{document}

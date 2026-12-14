@@ -1,0 +1,20 @@
+\documentclass[tikz,border=5pt]{standalone}
+\input{./style/style.tex}
+
+\begin{document}
+\begin{tikzpicture}[>=stealth, thick, every node/.style={font=\large}]
+% Distance entre deux vecteurs : u et v vus comme des points
+\coordinate (O) at (0,0);
+\coordinate (u) at (-1.4,3.2);
+\coordinate (v) at (1.6,3.4);
+
+\draw[thin, monGris] (O) -- (u) (O) -- (v);
+\draw[->] (v) -- (u) node[above, midway] {$u-v$};
+\pic at (u) {croix};
+\pic at (v) {croix};
+
+\node[left] at (u) {$u$};
+\node[right] at (v) {$v$};
+\fill[monGris] (O) circle (2pt) node[below] {$0$};
+\end{tikzpicture}
+\end{document}
