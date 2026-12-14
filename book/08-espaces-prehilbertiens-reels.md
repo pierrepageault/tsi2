@@ -1,5 +1,6 @@
 # Espaces préhilbertiens réels
 
+
 Dans ce chapitre, $E$ désigne un $\mathbb{R}$-espace vectoriel.
 
 ## Produit scalaire et norme {#sec-08-produit-scalaire}
@@ -92,31 +93,30 @@ $\varphi(P,Q) = \int_0^1 P(t)Q(t)\,dt$ est un produit scalaire.
 ::: {.details}
 
 Pour $P,Q \in \mathbb{R}[X]$, la fonction $t \mapsto P(t)Q(t)$ est continue sur
-le segment $[0,1]$ : $\varphi(P,Q)$ est donc bien défini.
+le segment $[0,1]$, donc $\varphi(P,Q)$ est bien défini et est réel.
 
 1. *Symétrie.* Pour tout $P,Q \in \mathbb{R}[X]$, $\varphi(P,Q) = \int_0^1
-   P(t)Q(t)\,dt = \int_0^1 Q(t)P(t)\,dt = \varphi(Q,P)$.
+   P(t)Q(t)\,dt = \int_0^1 Q(t)P(t)\,dt = \varphi(Q,P)$. Donc $\varphi$ est symétrique. 
 
-2. *Bilinéarité.* Pour $P_1,P_2,Q \in \mathbb{R}[X]$ et
-   $\lambda,\mu \in \mathbb{R}$, la linéarité de l'intégrale donne
+2. *Bilinéarité.* Pour $P,Q ,R\in \mathbb{R}[X]$ et
+   $\lambda \in \mathbb{R}$, la linéarité de l'intégrale donne
 
    $$
-   \varphi(\lambda P_1 + \mu P_2, Q)
-   = \lambda \int_0^1 P_1(t)Q(t)\,dt + \mu \int_0^1 P_2(t)Q(t)\,dt
-   = \lambda\, \varphi(P_1,Q) + \mu\, \varphi(P_2,Q).
+   \varphi(\lambda P + \lambda Q, R)
+   = \lambda \int_0^1 P(t)R(t)\,dt + \lambda \int_0^1 Q(t)R(t)\,dt
+   = \lambda\, \varphi(P,R) + \lambda\, \varphi(Q,R).
    $$
 
-   $\varphi$ est donc linéaire par rapport à sa première variable, et par
-   symétrie, elle l'est aussi par rapport à la seconde.
+   Donc $\varphi$ est linéaire par rapport à sa première variable, donc bilinéaire par symétrie.
 
 3. *Caractère défini positif.* Soit $P \in \mathbb{R}[X]$. La fonction
    $t \mapsto P(t)^2$ est continue et positive sur $[0,1]$, donc
    $\varphi(P,P) = \int_0^1 P(t)^2\,dt \geqslant 0$. Si de plus
    $\varphi(P,P) = 0$, alors d'après la @prp-ps, $P(t)^2 = 0$ pour tout
-   $t \in [0,1]$. Le polynôme $P$ possède alors une infinité de racines : c'est
+   $t \in [0,1]$. Le polynôme $P$ possède alors une infinité de racines ; c'est
    le polynôme nul.
 
-$\varphi$ est donc bien un produit scalaire sur $\mathbb{R}[X]$.
+Donc $\varphi$ définit bien un produit scalaire sur $\mathbb{R}[X]$.
 
 :::
 
@@ -837,12 +837,12 @@ $v = (2,1,1)$ à l'aide du procédé de Gram-Schmidt.
 
 On munit $\mathbb{R}^{3}$ de son produit scalaire canonique.
 
-1. *Premier vecteur.* On norme $u$ : $\lVert u \rVert = \sqrt{2}$, donc
+1. *Etape 1: normer $u$.* On a $\lVert u \rVert = \sqrt{2}$, donc
    $$\varepsilon_1 = \frac{u}{\lVert u \rVert} = \frac{1}{\sqrt{2}}(1,-1,0).$$
 
-2. *Second vecteur.* On retire à $v$ sa projection orthogonale sur
+2. *Etape 2:* On retire à $v$ sa projection orthogonale sur
    $\operatorname{Vect}(\varepsilon_1)$. Comme
-   $\langle v, \varepsilon_1 \rangle = \frac{2-1}{\sqrt{2}} = \frac{1}{\sqrt{2}}$,
+   $\langle v, \varepsilon_1 \rangle = \frac{2-1}{\sqrt{2}} = \frac{1}{\sqrt{2}}$, on obtient
 
    $$
    \varepsilon_2^{*} = v - \langle v, \varepsilon_1 \rangle\, \varepsilon_1
@@ -850,8 +850,7 @@ On munit $\mathbb{R}^{3}$ de son produit scalaire canonique.
    = \left(\frac{3}{2}, \frac{3}{2}, 1\right).
    $$
 
-   On vérifie que $\langle \varepsilon_2^{*}, u \rangle = \frac{3}{2} -
-   \frac{3}{2} + 0 = 0$. Enfin, $\lVert \varepsilon_2^{*} \rVert^{2} =
+   Enfin, $\lVert \varepsilon_2^{*} \rVert^{2} =
    \frac{9}{4} + \frac{9}{4} + 1 = \frac{11}{2}$, d'où
 
    $$
