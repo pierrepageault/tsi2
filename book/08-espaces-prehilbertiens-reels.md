@@ -91,7 +91,32 @@ $\varphi(P,Q) = \int_0^1 P(t)Q(t)\,dt$ est un produit scalaire.
 
 ::: {.details}
 
-TODO
+Pour $P,Q \in \mathbb{R}[X]$, la fonction $t \mapsto P(t)Q(t)$ est continue sur
+le segment $[0,1]$ : $\varphi(P,Q)$ est donc bien défini.
+
+1. *Symétrie.* Pour tout $P,Q \in \mathbb{R}[X]$, $\varphi(P,Q) = \int_0^1
+   P(t)Q(t)\,dt = \int_0^1 Q(t)P(t)\,dt = \varphi(Q,P)$.
+
+2. *Bilinéarité.* Pour $P_1,P_2,Q \in \mathbb{R}[X]$ et
+   $\lambda,\mu \in \mathbb{R}$, la linéarité de l'intégrale donne
+
+   $$
+   \varphi(\lambda P_1 + \mu P_2, Q)
+   = \lambda \int_0^1 P_1(t)Q(t)\,dt + \mu \int_0^1 P_2(t)Q(t)\,dt
+   = \lambda\, \varphi(P_1,Q) + \mu\, \varphi(P_2,Q).
+   $$
+
+   $\varphi$ est donc linéaire par rapport à sa première variable, et par
+   symétrie, elle l'est aussi par rapport à la seconde.
+
+3. *Caractère défini positif.* Soit $P \in \mathbb{R}[X]$. La fonction
+   $t \mapsto P(t)^2$ est continue et positive sur $[0,1]$, donc
+   $\varphi(P,P) = \int_0^1 P(t)^2\,dt \geqslant 0$. Si de plus
+   $\varphi(P,P) = 0$, alors d'après la @prp-ps, $P(t)^2 = 0$ pour tout
+   $t \in [0,1]$. Le polynôme $P$ possède alors une infinité de racines : c'est
+   le polynôme nul.
+
+$\varphi$ est donc bien un produit scalaire sur $\mathbb{R}[X]$.
 
 :::
 
@@ -501,14 +526,14 @@ lorsque $a,b$ et $c$ parcourent $\mathbb{R}$ revient à calculer une distance.
 
 ::: {.details}
 
-On considère l'espace vectoriel $E=C^{0}([0,pi],\mathbb{R})$ muni du produit
+On considère l'espace vectoriel $E=C^{0}([0,\pi],\mathbb{R})$ muni du produit
 scalaire
 
 $$
    \forall f,g \in E,\ \langle f,g \rangle = \int_{0}^{\pi} f(t)g(t)dt.
 $$
 
-Puique $\sqrt{\int_{0}^{\pi}(\sin t- at^{2}-bt-c)^{2}dt}= \lVert \sin - P \rVert^{2}$ avec
+Puisque $\sqrt{\int_{0}^{\pi}(\sin t- at^{2}-bt-c)^{2}dt}= \lVert \sin - P \rVert$ avec
 $P(t)=at^{2}+bt+c$. Il s'agit donc de calculer $d(\sin,F)$ avec $F =
 \operatorname{Vect}(t \mapsto 1,\ t \mapsto t, t \mapsto t^{2})$.
 
@@ -566,7 +591,7 @@ $$
 ::: {#tip-caractérisation .callout-tip}
 
 Si $F= \operatorname{Vect}(e_{1},\dots,e_{n})$, la première condition fournit
-$n$ *équations*, tandis que la deuixième condition fournit $n$ équations.
+$n$ *équations*, tandis que la deuxième condition fournit $n$ équations.
 
 :::
 
@@ -620,7 +645,65 @@ $$
 La résolution de ce système donne le triplet $(a,b,c)$ optimal (tous les
 calculs sont explicites). 
 
-<!-- A faire : application numérique et tracé  -->
+Les coefficients de $G$ et du second membre se calculent ici à la main : pour
+$i,j \in \{0,1,2\}$, $\langle t^{i},t^{j}\rangle = \frac{\pi^{i+j+1}}{i+j+1}$,
+et par intégrations par parties,
+
+$$
+    \langle \sin,1 \rangle = 2,\quad
+    \langle \sin,t \rangle = \pi,\quad
+    \langle \sin,t^{2} \rangle = \pi^{2}-4.
+$$
+
+On obtient
+
+$$
+    a = \frac{60}{\pi^{3}} - \frac{720}{\pi^{5}} \approx -0{,}4177,\quad
+    b = -\frac{60}{\pi^{2}} + \frac{720}{\pi^{4}} \approx 1{,}3122,\quad
+    c = \frac{12}{\pi} - \frac{120}{\pi^{3}} \approx -0{,}0505,
+$$
+
+et la distance cherchée vaut $d(\sin,F) = \lVert \sin - P \rVert \approx
+0{,}0306$.
+
+Ces calculs se mènent aussi numériquement en Python. On calcule les produits
+scalaires avec `quad`, puis on résout le système avec `np.linalg.solve`.
+
+```python
+import numpy as np
+import scipy.integrate as integr
+import matplotlib.pyplot as plt
+
+def ps(f, g):
+    """Produit scalaire de f et g sur [0, pi]."""
+    return integr.quad(lambda t: f(t) * g(t), 0, np.pi)[0]
+
+inconnues = [lambda t: t**2, lambda t: t, lambda t: 1]  # coefficients a, b, c
+tests = [lambda t: 1, lambda t: t, lambda t: t**2]      # une équation par fonction
+
+G = np.array([[ps(f, g) for f in inconnues] for g in tests])  # matrice de Gram
+B = np.array([ps(np.sin, g) for g in tests])                  # second membre
+a, b, c = np.linalg.solve(G, B)
+
+P = lambda t: a * t**2 + b * t + c
+d = np.sqrt(ps(lambda t: np.sin(t) - P(t), lambda t: np.sin(t) - P(t)))
+print(a, b, c, d)
+
+t = np.linspace(0, np.pi, 200)
+plt.plot(t, np.sin(t), label="sin")
+plt.plot(t, P(t), "--", label="P")
+plt.legend()
+plt.show()
+```
+
+::: {#fig-08-approximation-sin}
+
+![](./tikz/svg/08-14.svg)
+
+La fonction $\sin$ et sa meilleure approximation $P$ sur $[0,\pi]$ par un
+polynôme de degré au plus $2$, au sens de la norme associée au produit scalaire.
+
+:::
 
 :::
 
@@ -752,7 +835,32 @@ $v = (2,1,1)$ à l'aide du procédé de Gram-Schmidt.
 
 ::: {.details}
 
-<!-- TODO: -->
+On munit $\mathbb{R}^{3}$ de son produit scalaire canonique.
+
+1. *Premier vecteur.* On norme $u$ : $\lVert u \rVert = \sqrt{2}$, donc
+   $$\varepsilon_1 = \frac{u}{\lVert u \rVert} = \frac{1}{\sqrt{2}}(1,-1,0).$$
+
+2. *Second vecteur.* On retire à $v$ sa projection orthogonale sur
+   $\operatorname{Vect}(\varepsilon_1)$. Comme
+   $\langle v, \varepsilon_1 \rangle = \frac{2-1}{\sqrt{2}} = \frac{1}{\sqrt{2}}$,
+
+   $$
+   \varepsilon_2^{*} = v - \langle v, \varepsilon_1 \rangle\, \varepsilon_1
+   = (2,1,1) - \frac{1}{2}(1,-1,0)
+   = \left(\frac{3}{2}, \frac{3}{2}, 1\right).
+   $$
+
+   On vérifie que $\langle \varepsilon_2^{*}, u \rangle = \frac{3}{2} -
+   \frac{3}{2} + 0 = 0$. Enfin, $\lVert \varepsilon_2^{*} \rVert^{2} =
+   \frac{9}{4} + \frac{9}{4} + 1 = \frac{11}{2}$, d'où
+
+   $$
+   \varepsilon_2 = \frac{\varepsilon_2^{*}}{\lVert \varepsilon_2^{*} \rVert}
+   = \frac{1}{\sqrt{22}}(3,3,2).
+   $$
+
+La famille $\left(\frac{1}{\sqrt{2}}(1,-1,0),\ \frac{1}{\sqrt{22}}(3,3,2)\right)$
+est orthonormée et engendre le même plan que $(u,v)$.
 
 :::
 
