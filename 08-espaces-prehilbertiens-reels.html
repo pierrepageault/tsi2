@@ -26,6 +26,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -336,7 +371,20 @@ Figure&nbsp;8.1: Produit scalaire dans le plan.
 <p><span class="theorem-title"><strong>Exemple 8.2</strong></span> Sur <span class="math inline">\(\mathbb{R}[X]\)</span>, l’application <span class="math inline">\(\varphi(P,Q) = \int_0^1 P(t)Q(t)\,dt\)</span> est un produit scalaire.</p>
 <details>
 <div>
-<p>TODO</p>
+<p>Pour <span class="math inline">\(P,Q \in \mathbb{R}[X]\)</span>, la fonction <span class="math inline">\(t \mapsto P(t)Q(t)\)</span> est continue sur le segment <span class="math inline">\([0,1]\)</span>, donc <span class="math inline">\(\varphi(P,Q)\)</span> est bien défini et est réel.</p>
+<ol type="1">
+<li><p><em>Symétrie.</em> Pour tout <span class="math inline">\(P,Q \in \mathbb{R}[X]\)</span>, <span class="math inline">\(\varphi(P,Q) = \int_0^1
+P(t)Q(t)\,dt = \int_0^1 Q(t)P(t)\,dt = \varphi(Q,P)\)</span>. Donc <span class="math inline">\(\varphi\)</span> est symétrique.</p></li>
+<li><p><em>Bilinéarité.</em> Pour <span class="math inline">\(P,Q ,R\in \mathbb{R}[X]\)</span> et <span class="math inline">\(\lambda \in \mathbb{R}\)</span>, la linéarité de l’intégrale donne</p>
+<p><span class="math display">\[
+\varphi(\lambda P + \lambda Q, R)
+= \lambda \int_0^1 P(t)R(t)\,dt + \lambda \int_0^1 Q(t)R(t)\,dt
+= \lambda\, \varphi(P,R) + \lambda\, \varphi(Q,R).
+\]</span></p>
+<p>Donc <span class="math inline">\(\varphi\)</span> est linéaire par rapport à sa première variable, donc bilinéaire par symétrie.</p></li>
+<li><p><em>Caractère défini positif.</em> Soit <span class="math inline">\(P \in \mathbb{R}[X]\)</span>. La fonction <span class="math inline">\(t \mapsto P(t)^2\)</span> est continue et positive sur <span class="math inline">\([0,1]\)</span>, donc <span class="math inline">\(\varphi(P,P) = \int_0^1 P(t)^2\,dt \geqslant 0\)</span>. Si de plus <span class="math inline">\(\varphi(P,P) = 0\)</span>, alors d’après la <a href="#prp-ps" class="quarto-xref">Proposition&nbsp;<span>8.1</span></a>, <span class="math inline">\(P(t)^2 = 0\)</span> pour tout <span class="math inline">\(t \in [0,1]\)</span>. Le polynôme <span class="math inline">\(P\)</span> possède alors une infinité de racines ; c’est le polynôme nul.</p></li>
+</ol>
+<p>Donc <span class="math inline">\(\varphi\)</span> définit bien un produit scalaire sur <span class="math inline">\(\mathbb{R}[X]\)</span>.</p>
 </div>
 </details>
 </div>
@@ -626,11 +674,11 @@ Figure&nbsp;8.11: Distance à un sous-espace vectoriel de dimension finie.
 <p>lorsque <span class="math inline">\(a,b\)</span> et <span class="math inline">\(c\)</span> parcourent <span class="math inline">\(\mathbb{R}\)</span> revient à calculer une distance.</p>
 <details>
 <div>
-<p>On considère l’espace vectoriel <span class="math inline">\(E=C^{0}([0,pi],\mathbb{R})\)</span> muni du produit scalaire</p>
+<p>On considère l’espace vectoriel <span class="math inline">\(E=C^{0}([0,\pi],\mathbb{R})\)</span> muni du produit scalaire</p>
 <p><span class="math display">\[
    \forall f,g \in E,\ \langle f,g \rangle = \int_{0}^{\pi} f(t)g(t)dt.
 \]</span></p>
-<p>Puique <span class="math inline">\(\sqrt{\int_{0}^{\pi}(\sin t- at^{2}-bt-c)^{2}dt}= \lVert \sin - P \rVert^{2}\)</span> avec <span class="math inline">\(P(t)=at^{2}+bt+c\)</span>. Il s’agit donc de calculer <span class="math inline">\(d(\sin,F)\)</span> avec <span class="math inline">\(F =
+<p>Puisque <span class="math inline">\(\sqrt{\int_{0}^{\pi}(\sin t- at^{2}-bt-c)^{2}dt}= \lVert \sin - P \rVert\)</span> avec <span class="math inline">\(P(t)=at^{2}+bt+c\)</span>. Il s’agit donc de calculer <span class="math inline">\(d(\sin,F)\)</span> avec <span class="math inline">\(F =
 \operatorname{Vect}(t \mapsto 1,\ t \mapsto t, t \mapsto t^{2})\)</span>.</p>
 </div>
 </details>
@@ -674,7 +722,7 @@ Astuce&nbsp;8.1
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Si <span class="math inline">\(F= \operatorname{Vect}(e_{1},\dots,e_{n})\)</span>, la première condition fournit <span class="math inline">\(n\)</span> <em>équations</em>, tandis que la deuixième condition fournit <span class="math inline">\(n\)</span> équations.</p>
+<p>Si <span class="math inline">\(F= \operatorname{Vect}(e_{1},\dots,e_{n})\)</span>, la première condition fournit <span class="math inline">\(n\)</span> <em>équations</em>, tandis que la deuxième condition fournit <span class="math inline">\(n\)</span> équations.</p>
 </div>
 </div>
 <div id="exm-calcul-sin" class="theorem example">
@@ -714,7 +762,55 @@ Astuce&nbsp;8.1
     \end{pmatrix}
 \]</span></p>
 <p>La résolution de ce système donne le triplet <span class="math inline">\((a,b,c)\)</span> optimal (tous les calculs sont explicites).</p>
-<!-- A faire : application numérique et tracé  -->
+<p>Les coefficients de <span class="math inline">\(G\)</span> et du second membre se calculent ici à la main : pour <span class="math inline">\(i,j \in \{0,1,2\}\)</span>, <span class="math inline">\(\langle t^{i},t^{j}\rangle = \frac{\pi^{i+j+1}}{i+j+1}\)</span>, et par intégrations par parties,</p>
+<p><span class="math display">\[
+    \langle \sin,1 \rangle = 2,\quad
+    \langle \sin,t \rangle = \pi,\quad
+    \langle \sin,t^{2} \rangle = \pi^{2}-4.
+\]</span></p>
+<p>On obtient</p>
+<p><span class="math display">\[
+    a = \frac{60}{\pi^{3}} - \frac{720}{\pi^{5}} \approx -0{,}4177,\quad
+    b = -\frac{60}{\pi^{2}} + \frac{720}{\pi^{4}} \approx 1{,}3122,\quad
+    c = \frac{12}{\pi} - \frac{120}{\pi^{3}} \approx -0{,}0505,
+\]</span></p>
+<p>et la distance cherchée vaut <span class="math inline">\(d(\sin,F) = \lVert \sin - P \rVert \approx
+0{,}0306\)</span>.</p>
+<p>Ces calculs se mènent aussi numériquement en Python. On calcule les produits scalaires avec <code>quad</code>, puis on résout le système avec <code>np.linalg.solve</code>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> scipy.integrate <span class="im">as</span> integr</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> ps(f, g):</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Produit scalaire de f et g sur [0, pi]."""</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> integr.quad(<span class="kw">lambda</span> t: f(t) <span class="op">*</span> g(t), <span class="dv">0</span>, np.pi)[<span class="dv">0</span>]</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>inconnues <span class="op">=</span> [<span class="kw">lambda</span> t: t<span class="op">**</span><span class="dv">2</span>, <span class="kw">lambda</span> t: t, <span class="kw">lambda</span> t: <span class="dv">1</span>]  <span class="co"># coefficients a, b, c</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>tests <span class="op">=</span> [<span class="kw">lambda</span> t: <span class="dv">1</span>, <span class="kw">lambda</span> t: t, <span class="kw">lambda</span> t: t<span class="op">**</span><span class="dv">2</span>]      <span class="co"># une équation par fonction</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> np.array([[ps(f, g) <span class="cf">for</span> f <span class="kw">in</span> inconnues] <span class="cf">for</span> g <span class="kw">in</span> tests])  <span class="co"># matrice de Gram</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>B <span class="op">=</span> np.array([ps(np.sin, g) <span class="cf">for</span> g <span class="kw">in</span> tests])                  <span class="co"># second membre</span></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>a, b, c <span class="op">=</span> np.linalg.solve(G, B)</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>P <span class="op">=</span> <span class="kw">lambda</span> t: a <span class="op">*</span> t<span class="op">**</span><span class="dv">2</span> <span class="op">+</span> b <span class="op">*</span> t <span class="op">+</span> c</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>d <span class="op">=</span> np.sqrt(ps(<span class="kw">lambda</span> t: np.sin(t) <span class="op">-</span> P(t), <span class="kw">lambda</span> t: np.sin(t) <span class="op">-</span> P(t)))</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(a, b, c, d)</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> np.linspace(<span class="dv">0</span>, np.pi, <span class="dv">200</span>)</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>plt.plot(t, np.sin(t), label<span class="op">=</span><span class="st">"sin"</span>)</span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>plt.plot(t, P(t), <span class="st">"--"</span>, label<span class="op">=</span><span class="st">"P"</span>)</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>plt.legend()</span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<div id="fig-08-approximation-sin" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-08-approximation-sin-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="./tikz/svg/08-14.svg" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-08-approximation-sin-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;8.13: La fonction <span class="math inline">\(\sin\)</span> et sa meilleure approximation <span class="math inline">\(P\)</span> sur <span class="math inline">\([0,\pi]\)</span> par un polynôme de degré au plus <span class="math inline">\(2\)</span>, au sens de la norme associée au produit scalaire.
+</figcaption>
+</figure>
+</div>
 </div>
 </section>
 <section id="familles-orthogonales-orthonormées" class="level3" data-number="8.3.2">
@@ -787,7 +883,7 @@ Astuce&nbsp;8.3: Procédé de Gram-Schmidt
 <img src="./tikz/svg/08-13.svg" class="img-fluid figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-08-gram-schmidt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;8.13: Procédé de Gram-Schmidt : on « redresse » le vecteur <span class="math inline">\(e_{k+1}\)</span> en lui retirant sa projection orthogonale sur <span class="math inline">\(\operatorname{Vect}(\varepsilon_1,\dots,\varepsilon_k)\)</span>.
+Figure&nbsp;8.14: Procédé de Gram-Schmidt : on « redresse » le vecteur <span class="math inline">\(e_{k+1}\)</span> en lui retirant sa projection orthogonale sur <span class="math inline">\(\operatorname{Vect}(\varepsilon_1,\dots,\varepsilon_k)\)</span>.
 </figcaption>
 </figure>
 </div>
@@ -797,7 +893,23 @@ Figure&nbsp;8.13: Procédé de Gram-Schmidt : on « redresse » le vecteur <span
 <p><span class="theorem-title"><strong>Exemple 8.11</strong></span> Orthonormaliser dans <span class="math inline">\(\mathbb{R}^3\)</span> la famille <span class="math inline">\(u = (1,-1,0)\)</span> et <span class="math inline">\(v = (2,1,1)\)</span> à l’aide du procédé de Gram-Schmidt.</p>
 <details>
 <div>
-<!-- TODO: -->
+<p>On munit <span class="math inline">\(\mathbb{R}^{3}\)</span> de son produit scalaire canonique.</p>
+<ol type="1">
+<li><p><em>Etape 1: normer <span class="math inline">\(u\)</span>.</em> On a <span class="math inline">\(\lVert u \rVert = \sqrt{2}\)</span>, donc <span class="math display">\[\varepsilon_1 = \frac{u}{\lVert u \rVert} = \frac{1}{\sqrt{2}}(1,-1,0).\]</span></p></li>
+<li><p><em>Etape 2:</em> On retire à <span class="math inline">\(v\)</span> sa projection orthogonale sur <span class="math inline">\(\operatorname{Vect}(\varepsilon_1)\)</span>. Comme <span class="math inline">\(\langle v, \varepsilon_1 \rangle = \frac{2-1}{\sqrt{2}} = \frac{1}{\sqrt{2}}\)</span>, on obtient</p>
+<p><span class="math display">\[
+\varepsilon_2^{*} = v - \langle v, \varepsilon_1 \rangle\, \varepsilon_1
+= (2,1,1) - \frac{1}{2}(1,-1,0)
+= \left(\frac{3}{2}, \frac{3}{2}, 1\right).
+\]</span></p>
+<p>Enfin, <span class="math inline">\(\lVert \varepsilon_2^{*} \rVert^{2} =
+\frac{9}{4} + \frac{9}{4} + 1 = \frac{11}{2}\)</span>, d’où</p>
+<p><span class="math display">\[
+\varepsilon_2 = \frac{\varepsilon_2^{*}}{\lVert \varepsilon_2^{*} \rVert}
+= \frac{1}{\sqrt{22}}(3,3,2).
+\]</span></p></li>
+</ol>
+<p>La famille <span class="math inline">\(\left(\frac{1}{\sqrt{2}}(1,-1,0),\ \frac{1}{\sqrt{22}}(3,3,2)\right)\)</span> est orthonormée et engendre le même plan que <span class="math inline">\((u,v)\)</span>.</p>
 </div>
 </details>
 </div>
