@@ -571,7 +571,7 @@ Figure&nbsp;8.8: Orthogonal de la droite <span class="math inline">\(D = \operat
 </figure>
 </div>
 </div>
-<div id="prp-somme-directe" class="theorem proposition">
+<div id="prp-somme-directe-orthogonal" class="theorem proposition">
 <p><span class="theorem-title"><strong>Proposition 8.8 (Somme directe)</strong></span> Si <span class="math inline">\(F\)</span> est un sous esapce vectoriel de <em>dimendion finie</em> de <span class="math inline">\((E,\varphi)\)</span>, alors</p>
 <p><span class="math display">\[
     E = F \oplus F^{\perp}.
@@ -777,7 +777,8 @@ Astuce&nbsp;8.1
 <p>et la distance cherchée vaut <span class="math inline">\(d(\sin,F) = \lVert \sin - P \rVert \approx
 0{,}0306\)</span>.</p>
 <p>Ces calculs se mènent aussi numériquement en Python. On calcule les produits scalaires avec <code>quad</code>, puis on résout le système avec <code>np.linalg.solve</code>.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<div id="757c5c3d" class="cell" data-execution_count="1">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> scipy.integrate <span class="im">as</span> integr</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a></span>
@@ -794,22 +795,32 @@ Astuce&nbsp;8.1
 <span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>P <span class="op">=</span> <span class="kw">lambda</span> t: a <span class="op">*</span> t<span class="op">**</span><span class="dv">2</span> <span class="op">+</span> b <span class="op">*</span> t <span class="op">+</span> c</span>
 <span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>d <span class="op">=</span> np.sqrt(ps(<span class="kw">lambda</span> t: np.sin(t) <span class="op">-</span> P(t), <span class="kw">lambda</span> t: np.sin(t) <span class="op">-</span> P(t)))</span>
-<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(a, b, c, d)</span>
-<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> np.linspace(<span class="dv">0</span>, np.pi, <span class="dv">200</span>)</span>
-<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>plt.plot(t, np.sin(t), label<span class="op">=</span><span class="st">"sin"</span>)</span>
-<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>plt.plot(t, P(t), <span class="st">"--"</span>, label<span class="op">=</span><span class="st">"P"</span>)</span>
-<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>plt.legend()</span>
-<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"a = </span><span class="sc">{</span>a<span class="sc">:.4f}</span><span class="ss">, b = </span><span class="sc">{</span>b<span class="sc">:.4f}</span><span class="ss">, c = </span><span class="sc">{</span>c<span class="sc">:.4f}</span><span class="ss">, d(sin, F) = </span><span class="sc">{</span>d<span class="sc">:.4f}</span><span class="ss">"</span>)</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>a = -0.4177, b = 1.3122, c = -0.0505, d(sin, F) = 0.0306</code></pre>
+</div>
+</div>
+<p>On trace enfin <span class="math inline">\(\sin\)</span> et sa meilleure approximation <span class="math inline">\(P\)</span> sur la même figure.</p>
+<div id="cell-fig-08-approximation-sin" class="cell" data-execution_count="2">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>t <span class="op">=</span> np.linspace(<span class="dv">0</span>, np.pi, <span class="dv">200</span>)</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>plt.figure(figsize<span class="op">=</span>(<span class="dv">6</span>, <span class="fl">3.5</span>))</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>plt.plot(t, np.sin(t), label<span class="op">=</span><span class="vs">r"</span><span class="dv">$\s</span><span class="vs">in</span><span class="dv">$</span><span class="vs">"</span>)</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>plt.plot(t, P(t), <span class="st">"--"</span>, label<span class="op">=</span><span class="vs">r"</span><span class="dv">$</span><span class="vs">P</span><span class="dv">$</span><span class="vs">"</span>)</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>plt.xticks([<span class="dv">0</span>, np.pi <span class="op">/</span> <span class="dv">2</span>, np.pi], [<span class="st">"$0$"</span>, <span class="vs">r"</span><span class="dv">$</span><span class="ch">\f</span><span class="vs">rac{</span><span class="er">\</span><span class="vs">pi}</span><span class="op">{2}</span><span class="dv">$</span><span class="vs">"</span>, <span class="vs">r"</span><span class="dv">$</span><span class="er">\</span><span class="vs">pi</span><span class="dv">$</span><span class="vs">"</span>])</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>plt.legend()</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-display">
 <div id="fig-08-approximation-sin" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-08-approximation-sin-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="./tikz/svg/08-14.svg" class="img-fluid figure-img">
+<img src="08-espaces-prehilbertiens-reels_files/figure-html/fig-08-approximation-sin-output-1.png" width="496" height="302" class="figure-img">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-08-approximation-sin-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;8.13: La fonction <span class="math inline">\(\sin\)</span> et sa meilleure approximation <span class="math inline">\(P\)</span> sur <span class="math inline">\([0,\pi]\)</span> par un polynôme de degré au plus <span class="math inline">\(2\)</span>, au sens de la norme associée au produit scalaire.
 </figcaption>
 </figure>
+</div>
+</div>
 </div>
 </div>
 </section>
