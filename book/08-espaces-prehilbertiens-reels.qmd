@@ -602,7 +602,7 @@ orthogonal.
 
 ::: {.details}
 
-Celui-ci est carctérisé par les trois équations
+Celui-ci est caractérisé par les trois équations
 
 $$
     \begin{cases}
