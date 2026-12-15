@@ -1,0 +1,6 @@
+# Environnement Python du livre (exécution des blocs ```{python} par Quarto)
+# Création : uv venv .venv && uv pip install --python .venv -r requirements.txt
+jupyter
+numpy
+scipy
+matplotlib

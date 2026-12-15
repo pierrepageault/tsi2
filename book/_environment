@@ -1,0 +1,3 @@
+# Variables lues par Quarto à chaque rendu
+# Python de l'environnement local .venv (voir requirements.txt)
+QUARTO_PYTHON=.venv/bin/python

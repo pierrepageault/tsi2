@@ -11,3 +11,6 @@ tikz/tex/*.pdf
 tikz/tex/*.dvi
 tikz/tex/*.fls
 tikz/tex/*.fdb_latexmk
+
+# Environnement Python local (recréé depuis requirements.txt)
+.venv/

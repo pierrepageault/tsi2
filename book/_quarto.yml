@@ -21,6 +21,11 @@ book:
     - dm.qmd
   downloads: [pdf, epub]
 
+execute:
+  # Le code Python n'est réexécuté que dans les fichiers modifiés
+  # (résultats conservés dans _freeze/, à commiter)
+  freeze: auto
+
 filters:
     - cours
 
