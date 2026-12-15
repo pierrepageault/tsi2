@@ -726,7 +726,10 @@ Astuce&nbsp;8.1
 </div>
 </div>
 <div id="exm-calcul-sin" class="theorem example">
-<p><span class="theorem-title"><strong>Exemple 8.9</strong></span> On reprend l’<a href="#exm-distance-sin" class="quarto-xref">Exemple&nbsp;<span>8.7</span></a>. Il s’agit de calculer le projeté orthogonal de <span class="math inline">\(\sin\)</span> sur <span class="math inline">\(F=\operatorname{Vect}(1,t,t^{2})\)</span>. Notons <span class="math inline">\(P= at^{2}+bt+c\)</span> ce projeté orthogonal. Celui-ci est carctérisé par les trois équations</p>
+<p><span class="theorem-title"><strong>Exemple 8.9</strong></span> On reprend l’<a href="#exm-distance-sin" class="quarto-xref">Exemple&nbsp;<span>8.7</span></a>. Il s’agit de calculer le projeté orthogonal de <span class="math inline">\(\sin\)</span> sur <span class="math inline">\(F=\operatorname{Vect}(1,t,t^{2})\)</span>. Notons <span class="math inline">\(P= at^{2}+bt+c\)</span> ce projeté orthogonal.</p>
+<details>
+<div>
+<p>Celui-ci est caractérisé par les trois équations</p>
 <p><span class="math display">\[
     \begin{cases}
        \langle \sin - P, 1\rangle =0,\\
@@ -777,7 +780,7 @@ Astuce&nbsp;8.1
 <p>et la distance cherchée vaut <span class="math inline">\(d(\sin,F) = \lVert \sin - P \rVert \approx
 0{,}0306\)</span>.</p>
 <p>Ces calculs se mènent aussi numériquement en Python. On calcule les produits scalaires avec <code>quad</code>, puis on résout le système avec <code>np.linalg.solve</code>.</p>
-<div id="757c5c3d" class="cell" data-execution_count="1">
+<div id="7bff90ce" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> scipy.integrate <span class="im">as</span> integr</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
@@ -822,6 +825,8 @@ Figure&nbsp;8.13: La fonction <span class="math inline">\(\sin\)</span> et sa me
 </div>
 </div>
 </div>
+</div>
+</details>
 </div>
 </section>
 <section id="familles-orthogonales-orthonormées" class="level3" data-number="8.3.2">
