@@ -8,17 +8,17 @@ book:
   author: "Pierre Pageault"
   date: today 
   chapters:
-    - index.md
-    - 01-integrales-generalisees.md
-    - 02-series-numeriques.md
-    - 03-complements-algebre-lineaire.md
-    - 04-determinants.md
-    - 05-reduction-des-endomorphismes.md
-    - 06-series-entieres.md
-    - 07-equations-differentielles.md
-    - 08-espaces-prehilbertiens-reels.md
-    - colles.md
-    - dm.md
+    - index.qmd
+    - 01-integrales-generalisees.qmd
+    - 02-series-numeriques.qmd
+    - 03-complements-algebre-lineaire.qmd
+    - 04-determinants.qmd
+    - 05-reduction-des-endomorphismes.qmd
+    - 06-series-entieres.qmd
+    - 07-equations-differentielles.qmd
+    - 08-espaces-prehilbertiens-reels.qmd
+    - colles.qmd
+    - dm.qmd
   downloads: [pdf, epub]
 
 filters:

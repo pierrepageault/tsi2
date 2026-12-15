@@ -868,4 +868,4 @@ $y(x) = x^{2}\ln(x) + Ax^{2} + \frac{B}{x}$, $A,B \in \mathbb{K}$.
 
 ## Exercices {.unnumbered}
 
-{{< include ./td/07.md >}}
+{{< include ./td/07.qmd >}}

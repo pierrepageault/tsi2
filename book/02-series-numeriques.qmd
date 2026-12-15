@@ -843,4 +843,4 @@ On retient le critère des séries alternées en se souvenant que :
 
 ## Exercices {.unnumbered}
 
-{{< include ./td/02.md >}}
+{{< include ./td/02.qmd >}}

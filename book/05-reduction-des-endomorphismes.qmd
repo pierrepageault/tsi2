@@ -1545,5 +1545,5 @@ quelconque. Des exemples seront vus en TD.
 
 ## Exercices {.unnumbered}
 
-{{< include ./td/05.md >}}
+{{< include ./td/05.qmd >}}
 

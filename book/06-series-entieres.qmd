@@ -701,5 +701,5 @@ $$
 
 ## Exercices {.unnumbered}
 
-{{< include ./td/06.md >}}
+{{< include ./td/06.qmd >}}
 

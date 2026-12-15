@@ -1,4 +1,4 @@
-{{< include _macros.md >}}
+{{< include _macros.qmd >}}
 
 # Compléments d'algèbre linéaire
 
@@ -1054,5 +1054,5 @@ est par définition égale à la trace de n'importe quelle matrice représentant
 
 ## Exercices {.unnumbered}
 
-{{< include ./td/03.md >}}
+{{< include ./td/03.qmd >}}
 

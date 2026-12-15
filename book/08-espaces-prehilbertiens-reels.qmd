@@ -878,4 +878,4 @@ Tout espace euclidien possède une base orthonormée.
 
 ## Exercices {.unnumbered}
 
-{{< include ./td/08.md >}}
+{{< include ./td/08.qmd >}}
