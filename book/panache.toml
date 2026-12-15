@@ -1,0 +1,18 @@
+# Configuration de panache (serveur LSP, formateur et linter Markdown/Quarto)
+# https://panache.bz
+
+# Les fichiers .md du livre sont des documents Quarto
+# (renvois @def-..., @prp-..., shortcodes {{< include >}}).
+flavor = "quarto"
+
+[format]
+# Même largeur que textwidth dans Neovim (ftplugin/markdown.lua)
+line-width = 79
+
+[lint]
+ignore = [
+  # Espace avant « ; », « : », « ? », « ! » : règle de typographie française
+  "space-before-punctuation",
+  # Titres #### dans les blocs (définitions, propriétés...) sous un ##
+  "heading-hierarchy",
+]

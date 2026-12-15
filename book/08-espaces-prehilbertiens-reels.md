@@ -1,6 +1,5 @@
 # Espaces préhilbertiens réels
 
-
 Dans ce chapitre, $E$ désigne un $\mathbb{R}$-espace vectoriel.
 
 ## Produit scalaire et norme {#sec-08-produit-scalaire}
@@ -440,7 +439,7 @@ Dans le cas général, on dispose seulement de l'inclusion $F \subset (F^{\perp}
 
 ### Projection orthogonale
 
-::: {#def-projecteur-orthogonal}
+::: {#def-projection-orthogonale}
 
 #### Projection orthogonale sur un sous-esapce de dimension finie
 
