@@ -668,7 +668,7 @@ et la distance cherchée vaut $d(\sin,F) = \lVert \sin - P \rVert \approx
 Ces calculs se mènent aussi numériquement en Python. On calcule les produits
 scalaires avec `quad`, puis on résout le système avec `np.linalg.solve`.
 
-```python
+```{python}
 import numpy as np
 import scipy.integrate as integr
 import matplotlib.pyplot as plt
@@ -686,23 +686,22 @@ a, b, c = np.linalg.solve(G, B)
 
 P = lambda t: a * t**2 + b * t + c
 d = np.sqrt(ps(lambda t: np.sin(t) - P(t), lambda t: np.sin(t) - P(t)))
-print(a, b, c, d)
+print(f"a = {a:.4f}, b = {b:.4f}, c = {c:.4f}, d(sin, F) = {d:.4f}")
+```
 
+On trace enfin $\sin$ et sa meilleure approximation $P$ sur la même figure.
+
+```{python}
+#| label: fig-08-approximation-sin
+#| fig-cap: 'La fonction $\sin$ et sa meilleure approximation $P$ sur $[0,\pi]$ par un polynôme de degré au plus $2$, au sens de la norme associée au produit scalaire.'
 t = np.linspace(0, np.pi, 200)
-plt.plot(t, np.sin(t), label="sin")
-plt.plot(t, P(t), "--", label="P")
+plt.figure(figsize=(6, 3.5))
+plt.plot(t, np.sin(t), label=r"$\sin$")
+plt.plot(t, P(t), "--", label=r"$P$")
+plt.xticks([0, np.pi / 2, np.pi], ["$0$", r"$\frac{\pi}{2}$", r"$\pi$"])
 plt.legend()
 plt.show()
 ```
-
-::: {#fig-08-approximation-sin}
-
-![](./tikz/svg/08-14.svg)
-
-La fonction $\sin$ et sa meilleure approximation $P$ sur $[0,\pi]$ par un
-polynôme de degré au plus $2$, au sens de la norme associée au produit scalaire.
-
-:::
 
 :::
 
