@@ -14,3 +14,6 @@ tikz/tex/*.fdb_latexmk
 
 # Environnement Python local (recréé depuis requirements.txt)
 .venv/
+
+# Figures intermédiaires produites par Quarto lors du rendu du code
+*_files/

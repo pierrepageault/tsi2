@@ -598,7 +598,11 @@ $n$ *équations*, tandis que la deuxième condition fournit $n$ équations.
 
 On reprend l'@exm-distance-sin. Il s'agit de calculer le projeté orthogonal 
 de $\sin$ sur $F=\operatorname{Vect}(1,t,t^{2})$. Notons $P= at^{2}+bt+c$ ce projeté
-orthogonal. Celui-ci est carctérisé par les trois équations
+orthogonal. 
+
+::: {.details}
+
+Celui-ci est carctérisé par les trois équations
 
 $$
     \begin{cases}
@@ -702,6 +706,7 @@ plt.xticks([0, np.pi / 2, np.pi], ["$0$", r"$\frac{\pi}{2}$", r"$\pi$"])
 plt.legend()
 plt.show()
 ```
+:::
 
 :::
 
