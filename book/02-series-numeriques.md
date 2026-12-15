@@ -669,7 +669,7 @@ $\sum |u_{n}|$ converge.
 
 :::
 
-::: {#prp-absolue-convergence}
+::: {#prp-absolue-convergence-serie}
 
 Si une série est absolument convergente, elle est convergente.
 

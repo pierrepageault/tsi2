@@ -74,7 +74,7 @@ $$
 
 :::
 
-::: {#exm-polynome}
+::: {#exm-polynome-serie-entiere}
 
 Un polynôme est une série entière dont tous les coefficients sont nuls à partir
 d'un certain rang. 

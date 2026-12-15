@@ -420,7 +420,7 @@ $$
 
 :::
 
-::: {#exm-polynome}
+::: {#exm-polynome-coordonnees}
 
 On considère les polynômes $P=X(X-1)$, $Q=(X-1)(X-2)$ et $R=X(X-2)$. Puisque $P
 = X^{2}-X$, les coordonnées de $P$ dans la base canonique $\mathcal{B}_{\operatorname{can}} = (1,X,X^{2})$ de $\mathbb{R}_{2}[X]$ sont $\begin{pmatrix}
@@ -448,7 +448,7 @@ respectives de $\mathbb{R}^{3}$ et $\mathbb{R}^{2}[X]$.
 
 :::
 
-::: {#exm-base}
+::: {#exm-base-determinant}
 
 Si $E$ est un espace vectoriel de dimension $n$, et si $(v_{1},\dots,v_{n})$
 est une base de $E$, alors $(v_{1}+v_{2},\dots,v_{n-1}+ v_{n}, v_{n})$ est

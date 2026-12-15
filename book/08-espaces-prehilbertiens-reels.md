@@ -388,7 +388,7 @@ Orthogonal de la droite $D = \operatorname{Vect}(n)$.
 :::
 
 
-::: {#prp-somme-directe}
+::: {#prp-somme-directe-orthogonal}
 
 #### Somme directe 
 

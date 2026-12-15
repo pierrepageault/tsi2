@@ -18,7 +18,7 @@ La fonction $t \mapsto a(t)$ s'appelle le *coefficient* de l'équation et $t \ma
 
 :::
 
-::: {#rem-muette}
+::: {#rem-muette-equation}
 
 La variable $t$ et le nom de la fonction inconnue $y$ sont muets. Par exemple,
 les équations
