@@ -163,7 +163,7 @@ convergence ou la divergence d'une intégrale s'appelle sa **nature**.
 
 :::{#fig-integrale-partielle-droite }
 
-![](./tikz/svg/01-1a.svg){#fig-integrale-partielle-droite}
+![](./tikz/svg/01-1a.svg)
 
 Intégrale partielle et généralisée dans le cas $b=+\infty$.
 :::
@@ -1028,7 +1028,7 @@ les intégrales de $f$ et $g$ sur $I$ *convergent*. Alors
 
 :::
 
-::: {#rem-positivite} 
+::: {#rem-integrale-positive} 
 
 On dit aussi que l'intégrale est *positive*^[On affinera cette propriété dans
 le cours sur les espaces préhilbertiens en démontrant que l'intégrale est même

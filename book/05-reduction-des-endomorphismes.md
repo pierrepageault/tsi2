@@ -578,7 +578,7 @@ exactement les racines de son polynôme caractéristique.
 
 :::
 
-::: {#exm-matrice-A}
+::: {#exm-matrice-A-polynome-caracteristique}
 
 Puisque $X^{2} - 3X -4 = (X+1)(X-4)$, les valeurs propres de $A =
 \begin{pmatrix} 1&6\\1&2 \end{pmatrix}$ sont $-1$ et $4$.
@@ -1027,7 +1027,7 @@ $$
 
 :::
 
-::: {#nte-base-diag .callout-note}
+::: {#nte-base-diag-matrice .callout-note}
 
 On obtient une base de diagonalisation $\mathcal{B}=(u_{1},\dots,u_{n})$ de
 $f_{A}$ en mettant bout à bout des bases des sous espaces propres de $A$. En

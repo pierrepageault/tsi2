@@ -553,7 +553,7 @@ pourtant la situation que nous rencontrerons le plus fréquemment !
 :::
 
 
-::: {#exm-derivation}
+::: {#exm-derivation-stable}
 
 Le sous espace $\mathbb{R}_{n}[X]$ est stable par dérivation. 
 
@@ -578,7 +578,7 @@ l'appelle l'endomorphisme **induit par restriction** de $f$ à $F$.
 
 :::
 
-::: {#exm-derivation}
+::: {#exm-derivation-restriction}
 
 Puisque $\mathbb{R}_{n}[X]$ est stable par dérivation, on peut restreindre la
 dérivation à $\mathbb{R}_{n}[X]$. On obtient ainsi un endomorphisme de
@@ -586,7 +586,7 @@ $\mathbb{R}_{n}[X]$ défini par $P \mapsto P'$.
 
 :::
 
-::: {#nte-restriction .callout-note}
+::: {#nte-restriction-avantages .callout-note}
 
 Restreindre un endomorphisme peut présenter plusieurs avantages, notamment :
 

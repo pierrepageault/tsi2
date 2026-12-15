@@ -350,7 +350,7 @@ $$
 Cette technique permet aussi de calculer explicitement les restes des séries
 géométriques convergentes:
 
-::: {#exm-reste-geometrique}
+::: {#exm-reste-geometrique-general}
 
 Soit $q \in \mathbb{K}$ avec $|q|<1$. Alors 
 
