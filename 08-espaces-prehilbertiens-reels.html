@@ -334,18 +334,18 @@ Note&nbsp;8.1: Notations
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>On note souvent <span class="math inline">\(\langle u, v \rangle\)</span> ou <span class="math inline">\(u \cdot v\)</span> le produit scalaire de <span class="math inline">\(u\)</span> et de <span class="math inline">\(v\)</span>. Avec cette dernière notation, les deux premières propriétés d’un produit scalaire sont plus communément appelées <em>commutativité</em> et <em>distributivité</em> ; elles indiquent bien que l’on <em>calcule</em> avec un produit scalaire comme l’on calcul avec le produit usuel des réels.</p>
+<p>On note souvent <span class="math inline">\(\langle u, v \rangle\)</span> ou <span class="math inline">\(u \cdot v\)</span> le produit scalaire de <span class="math inline">\(u\)</span> et de <span class="math inline">\(v\)</span>. Avec cette dernière notation, les deux premières propriétés d’un produit scalaire sont plus communément appelées <em>commutativité</em> et <em>distributivité</em> ; elles indiquent bien que l’on <em>calcule</em> avec un produit scalaire comme l’on calcule avec le produit usuel des réels.</p>
 </div>
 </div>
 <div id="exm-ps-canoniques" class="theorem example">
 <p><span class="theorem-title"><strong>Exemple 8.1 (Produit scalaire euclidien sur <span class="math inline">\(\mathbb{R}^{n}\)</span>)</strong></span> Le produit scalaire le plus important est le produit scalaire <em>euclidien</em> ou <em>canonique</em> usuel sur <span class="math inline">\(\mathbb{R}^{n}\)</span> :</p>
 <p><span class="math display">\[
-    \forall x,y \in \mathbb{R}^{n},\ \langle u,v\rangle = \sum_{i=1}^{n}x_{i}y_{i}.
+    \forall x,y \in \mathbb{R}^{n},\ \langle x,y\rangle = \sum_{i=1}^{n}x_{i}y_{i}.
 \]</span></p>
 <p>Pour <span class="math inline">\(n=2\)</span>, on dispose de la formule bien connue</p>
 <p><span class="math display">\[
     \langle x,y \rangle = \lVert x \rVert \cdot \lVert y \rVert \cos
-    \theta.
+    \theta,
 \]</span></p>
 <p>qui contient toute l’intuition d’un produit scalaire général (Cauchy-Schwarz, orthogonalité,…)</p>
 <div id="fig-08-produit-scalaire-plan" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -377,9 +377,10 @@ Figure&nbsp;8.1: Produit scalaire dans le plan.
 P(t)Q(t)\,dt = \int_0^1 Q(t)P(t)\,dt = \varphi(Q,P)\)</span>. Donc <span class="math inline">\(\varphi\)</span> est symétrique.</p></li>
 <li><p><em>Bilinéarité.</em> Pour <span class="math inline">\(P,Q ,R\in \mathbb{R}[X]\)</span> et <span class="math inline">\(\lambda \in \mathbb{R}\)</span>, la linéarité de l’intégrale donne</p>
 <p><span class="math display">\[
-\varphi(\lambda P + \lambda Q, R)
-= \lambda \int_0^1 P(t)R(t)\,dt + \lambda \int_0^1 Q(t)R(t)\,dt
-= \lambda\, \varphi(P,R) + \lambda\, \varphi(Q,R).
+\varphi(\lambda P + Q, R)
+= \int_0^1 \big(\lambda P(t) + Q(t)\big)R(t)\,dt
+= \lambda \int_0^1 P(t)R(t)\,dt + \int_0^1 Q(t)R(t)\,dt
+= \lambda\, \varphi(P,R) + \varphi(Q,R).
 \]</span></p>
 <p>Donc <span class="math inline">\(\varphi\)</span> est linéaire par rapport à sa première variable, donc bilinéaire par symétrie.</p></li>
 <li><p><em>Caractère défini positif.</em> Soit <span class="math inline">\(P \in \mathbb{R}[X]\)</span>. La fonction <span class="math inline">\(t \mapsto P(t)^2\)</span> est continue et positive sur <span class="math inline">\([0,1]\)</span>, donc <span class="math inline">\(\varphi(P,P) = \int_0^1 P(t)^2\,dt \geqslant 0\)</span>. Si de plus <span class="math inline">\(\varphi(P,P) = 0\)</span>, alors d’après la <a href="#prp-ps" class="quarto-xref">Proposition&nbsp;<span>8.1</span></a>, <span class="math inline">\(P(t)^2 = 0\)</span> pour tout <span class="math inline">\(t \in [0,1]\)</span>. Le polynôme <span class="math inline">\(P\)</span> possède alors une infinité de racines ; c’est le polynôme nul.</p></li>
@@ -669,7 +670,7 @@ Figure&nbsp;8.11: Distance à un sous-espace vectoriel de dimension finie.
 <div id="exm-distance-sin" class="theorem example">
 <p><span class="theorem-title"><strong>Exemple 8.7</strong></span> Minimiser la quantité</p>
 <p><span class="math display">\[
-    \sqrt{\int_0^{\pi} (\sin t - at^{2} -bt-c)^{2}dt},
+    \sqrt{\int_0^{\pi} (\sin t - a - bt - ct^{2})^{2}dt},
 \]</span></p>
 <p>lorsque <span class="math inline">\(a,b\)</span> et <span class="math inline">\(c\)</span> parcourent <span class="math inline">\(\mathbb{R}\)</span> revient à calculer une distance.</p>
 <details>
@@ -678,7 +679,7 @@ Figure&nbsp;8.11: Distance à un sous-espace vectoriel de dimension finie.
 <p><span class="math display">\[
    \forall f,g \in E,\ \langle f,g \rangle = \int_{0}^{\pi} f(t)g(t)dt.
 \]</span></p>
-<p>Puisque <span class="math inline">\(\sqrt{\int_{0}^{\pi}(\sin t- at^{2}-bt-c)^{2}dt}= \lVert \sin - P \rVert\)</span> avec <span class="math inline">\(P(t)=at^{2}+bt+c\)</span>. Il s’agit donc de calculer <span class="math inline">\(d(\sin,F)\)</span> avec <span class="math inline">\(F =
+<p>Puisque <span class="math inline">\(\sqrt{\int_{0}^{\pi}(\sin t - a - bt - ct^{2})^{2}dt}= \lVert \sin - P \rVert\)</span> avec <span class="math inline">\(P(t)=a+bt+ct^{2}\)</span>. Il s’agit donc de calculer <span class="math inline">\(d(\sin,F)\)</span> avec <span class="math inline">\(F =
 \operatorname{Vect}(t \mapsto 1,\ t \mapsto t, t \mapsto t^{2})\)</span>.</p>
 </div>
 </details>
@@ -726,7 +727,7 @@ Astuce&nbsp;8.1
 </div>
 </div>
 <div id="exm-calcul-sin" class="theorem example">
-<p><span class="theorem-title"><strong>Exemple 8.9</strong></span> On reprend l’<a href="#exm-distance-sin" class="quarto-xref">Exemple&nbsp;<span>8.7</span></a>. Il s’agit de calculer le projeté orthogonal de <span class="math inline">\(\sin\)</span> sur <span class="math inline">\(F=\operatorname{Vect}(1,t,t^{2})\)</span>. Notons <span class="math inline">\(P= at^{2}+bt+c\)</span> ce projeté orthogonal.</p>
+<p><span class="theorem-title"><strong>Exemple 8.9</strong></span> On reprend l’<a href="#exm-distance-sin" class="quarto-xref">Exemple&nbsp;<span>8.7</span></a>. Il s’agit de calculer le projeté orthogonal de <span class="math inline">\(\sin\)</span> sur <span class="math inline">\(F=\operatorname{Vect}(1,t,t^{2})\)</span>. Notons <span class="math inline">\(P= a+bt+ct^{2}\)</span> ce projeté orthogonal.</p>
 <details>
 <div>
 <p>Celui-ci est caractérisé par les trois équations</p>
@@ -740,20 +741,20 @@ Astuce&nbsp;8.1
 <p>i.e.&nbsp;</p>
 <p><span class="math display">\[
     \begin{cases}
-        a \langle t^{2},1\rangle + b \langle  t,1 \rangle + c
-        \langle 1,1 \rangle = \langle \sin,1 \rangle,\\
-        a \langle t^{2},t\rangle + b \langle t,t \rangle + c
-        \langle 1,t \rangle = \langle \sin,t \rangle,\\
-        a \langle t^{2},t^{2}\rangle + b \langle t,t^{2} \rangle + c
-        \langle 1,t^{2} \rangle = \langle \sin,t^{2} \rangle.
+        a \langle 1,1\rangle + b \langle t,1 \rangle + c
+        \langle t^{2},1 \rangle = \langle \sin,1 \rangle,\\
+        a \langle 1,t\rangle + b \langle t,t \rangle + c
+        \langle t^{2},t \rangle = \langle \sin,t \rangle,\\
+        a \langle 1,t^{2}\rangle + b \langle t,t^{2} \rangle + c
+        \langle t^{2},t^{2} \rangle = \langle \sin,t^{2} \rangle.
     \end{cases}
 \]</span></p>
 <p>La matrice associée à ce système est la <em>matrice de Gram</em></p>
 <p><span class="math display">\[
     G = \begin{pmatrix}
-       \langle t^{2},1 \rangle &amp;\langle t,1 \rangle &amp;\langle 1,1 \rangle\\
-\langle t^{2},t \rangle&amp;\langle t,t \rangle&amp;\langle 1,t \rangle\\
-\langle t^{2},t^{2} \rangle&amp;\langle t,t^{2} \rangle&amp;\langle 1,t^{2} \rangle
+        \langle 1,1 \rangle &amp; \langle t,1 \rangle &amp; \langle t^{2},1 \rangle\\
+        \langle 1,t \rangle &amp; \langle t,t \rangle &amp; \langle t^{2},t \rangle\\
+        \langle 1,t^{2} \rangle &amp; \langle t,t^{2} \rangle &amp; \langle t^{2},t^{2} \rangle
     \end{pmatrix} \in \mathcal{M}_{3}(\mathbb{R}).
 \]</span></p>
 <p>et le second membre est</p>
@@ -773,14 +774,14 @@ Astuce&nbsp;8.1
 \]</span></p>
 <p>On obtient</p>
 <p><span class="math display">\[
-    a = \frac{60}{\pi^{3}} - \frac{720}{\pi^{5}} \approx -0{,}4177,\quad
+    a = \frac{12}{\pi} - \frac{120}{\pi^{3}} \approx -0{,}0505,\quad
     b = -\frac{60}{\pi^{2}} + \frac{720}{\pi^{4}} \approx 1{,}3122,\quad
-    c = \frac{12}{\pi} - \frac{120}{\pi^{3}} \approx -0{,}0505,
+    c = \frac{60}{\pi^{3}} - \frac{720}{\pi^{5}} \approx -0{,}4177,
 \]</span></p>
 <p>et la distance cherchée vaut <span class="math inline">\(d(\sin,F) = \lVert \sin - P \rVert \approx
 0{,}0306\)</span>.</p>
 <p>Ces calculs se mènent aussi numériquement en Python. On calcule les produits scalaires avec <code>quad</code>, puis on résout le système avec <code>np.linalg.solve</code>.</p>
-<div id="7bff90ce" class="cell" data-execution_count="1">
+<div id="18dd5e6b" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> scipy.integrate <span class="im">as</span> integr</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
@@ -789,18 +790,17 @@ Astuce&nbsp;8.1
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Produit scalaire de f et g sur [0, pi]."""</span></span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> integr.quad(<span class="kw">lambda</span> t: f(t) <span class="op">*</span> g(t), <span class="dv">0</span>, np.pi)[<span class="dv">0</span>]</span>
 <span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>inconnues <span class="op">=</span> [<span class="kw">lambda</span> t: t<span class="op">**</span><span class="dv">2</span>, <span class="kw">lambda</span> t: t, <span class="kw">lambda</span> t: <span class="dv">1</span>]  <span class="co"># coefficients a, b, c</span></span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>tests <span class="op">=</span> [<span class="kw">lambda</span> t: <span class="dv">1</span>, <span class="kw">lambda</span> t: t, <span class="kw">lambda</span> t: t<span class="op">**</span><span class="dv">2</span>]      <span class="co"># une équation par fonction</span></span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> np.array([[ps(f, g) <span class="cf">for</span> f <span class="kw">in</span> inconnues] <span class="cf">for</span> g <span class="kw">in</span> tests])  <span class="co"># matrice de Gram</span></span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>B <span class="op">=</span> np.array([ps(np.sin, g) <span class="cf">for</span> g <span class="kw">in</span> tests])                  <span class="co"># second membre</span></span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>a, b, c <span class="op">=</span> np.linalg.solve(G, B)</span>
-<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>P <span class="op">=</span> <span class="kw">lambda</span> t: a <span class="op">*</span> t<span class="op">**</span><span class="dv">2</span> <span class="op">+</span> b <span class="op">*</span> t <span class="op">+</span> c</span>
-<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>d <span class="op">=</span> np.sqrt(ps(<span class="kw">lambda</span> t: np.sin(t) <span class="op">-</span> P(t), <span class="kw">lambda</span> t: np.sin(t) <span class="op">-</span> P(t)))</span>
-<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"a = </span><span class="sc">{</span>a<span class="sc">:.4f}</span><span class="ss">, b = </span><span class="sc">{</span>b<span class="sc">:.4f}</span><span class="ss">, c = </span><span class="sc">{</span>c<span class="sc">:.4f}</span><span class="ss">, d(sin, F) = </span><span class="sc">{</span>d<span class="sc">:.4f}</span><span class="ss">"</span>)</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>base <span class="op">=</span> [<span class="kw">lambda</span> t: <span class="dv">1</span>, <span class="kw">lambda</span> t: t, <span class="kw">lambda</span> t: t<span class="op">**</span><span class="dv">2</span>]       <span class="co"># base de F</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>G <span class="op">=</span> np.array([[ps(f, g) <span class="cf">for</span> f <span class="kw">in</span> base] <span class="cf">for</span> g <span class="kw">in</span> base])  <span class="co"># matrice de Gram</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>B <span class="op">=</span> np.array([ps(np.sin, g) <span class="cf">for</span> g <span class="kw">in</span> base])            <span class="co"># second membre</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>a, b, c <span class="op">=</span> np.linalg.solve(G, B)</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>P <span class="op">=</span> <span class="kw">lambda</span> t: a <span class="op">+</span> b <span class="op">*</span> t <span class="op">+</span> c <span class="op">*</span> t<span class="op">**</span><span class="dv">2</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>d <span class="op">=</span> np.sqrt(ps(<span class="kw">lambda</span> t: np.sin(t) <span class="op">-</span> P(t), <span class="kw">lambda</span> t: np.sin(t) <span class="op">-</span> P(t)))</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="ss">f"a = </span><span class="sc">{</span>a<span class="sc">:.4f}</span><span class="ss">, b = </span><span class="sc">{</span>b<span class="sc">:.4f}</span><span class="ss">, c = </span><span class="sc">{</span>c<span class="sc">:.4f}</span><span class="ss">, d(sin, F) = </span><span class="sc">{</span>d<span class="sc">:.4f}</span><span class="ss">"</span>)</span></code></pre></div><button title="Copier vers le presse-papier" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>a = -0.4177, b = 1.3122, c = -0.0505, d(sin, F) = 0.0306</code></pre>
+<pre><code>a = -0.0505, b = 1.3122, c = -0.4177, d(sin, F) = 0.0306</code></pre>
 </div>
 </div>
 <p>On trace enfin <span class="math inline">\(\sin\)</span> et sa meilleure approximation <span class="math inline">\(P\)</span> sur la même figure.</p>
