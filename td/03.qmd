@@ -26,7 +26,7 @@ pour tout $x \in \mathbb{R},\ e^{kx}=(e^x)^k$.*
 
 :::
 
-### Sous espaces vectoriels 
+### Sous-espaces vectoriels 
 
 ::: {#exr-03-vect}
 
@@ -50,7 +50,7 @@ en $0$ forment un sous-espace vectoriel de $C^{0}(\mathbb{R})$.
 
 ####  $\star$ 
 
-(Fonctions à croissance sous linéaire). 
+(Fonctions à croissance sous-linéaire). 
 
 Soit $E = \mathcal{C}^{0}(\mathbb{R})$ et 
 
@@ -58,13 +58,13 @@ $$
     F=\{f \in E,\ \exists M \geqslant 0,\ \forall x \in \mathbb{R},\ |f(x)|\leqslant M(1+|x|)\}.
 $$
 
-Montrer que $F$ est un sous espace vectoriel de $E$.
+Montrer que $F$ est un sous-espace vectoriel de $E$.
 
 :::
 
 ::: {#exr-03-supp}
 
-(Deux sous espaces supplémentaires de $\mathbb{R}^{3}$). On pose $P = \{(x,y,z)\in\mathbb{R}^3,\ x+2y-z=0\}$ et
+(Deux sous-espaces supplémentaires de $\mathbb{R}^{3}$). On pose $P = \{(x,y,z)\in\mathbb{R}^3,\ x+2y-z=0\}$ et
 $D =\{(x,y,z)\in\mathbb{R}^3,\ x=y=2z\}$.
 
 1. Montrer que $P$ et $D$ sont supplémentaires dans $\mathbb{R}^3$ et
@@ -114,14 +114,14 @@ sous-espace vectoriel de $\mathbb{R}[X]$ et que $\mathbb{R}[X] = H\oplus\mathbb{
 
 (Somme directe des fonctions paires et impaires). On note $\mathcal{P}$ (resp. $\mathcal{I}$) l'ensemble des fonctions continues
 paires (resp. impaires) de $\mathbb{R}$ dans $\mathbb{R}$. Montrer que
-$\mathcal{P}$ et $\mathcal{I}$ sont deux sous espaces vectoriels supplémentaires
+$\mathcal{P}$ et $\mathcal{I}$ sont deux sous-espaces vectoriels supplémentaires
 dans $C^{0}(\mathbb{R})$.
 
 :::
 
 :::{#exr-03-stabilite}
 
-(Sous espaces stables).
+(Sous-espaces stables).
 
 1. Montrer que l'application $\varphi :\mathbb{R}[X] \to \mathbb{R}[X]$
    définie par 

@@ -11,9 +11,9 @@ consiste à chercher une décomposition en somme directe $E =
 \bigoplus_{i=1}^{n}F_{i}$ telle que la restriction de $f$ à chacun des $F_i$
 soit la plus simple possible -- idéalement un multiple de l'identité. 
 
-On est donc naturellement amené à rechercher des sous espaces sur lesquels $f$
+On est donc naturellement amené à rechercher des sous-espaces sur lesquels $f$
 se comporte comme un multiple de l'identité ; c'est l'origine des notions de
-vecteurs propres, de valeurs propres et de sous espaces propres. 
+vecteurs propres, de valeurs propres et de sous-espaces propres. 
 
 Lorsqu'une telle décomposition est possible (on dira que l'endomorphisme est
 *diagonalisable*), de nombreux problèmes initialement difficiles (comme le
@@ -190,7 +190,7 @@ $A$.
 
 ## Eléments propres d'un endomorphisme {#sec-05-elements-propres}
 
-### Valeurs propres, vecteurs propres, sous espaces propres
+### Valeurs propres, vecteurs propres, sous-espaces propres
 
 ::: {#def-valeur-propre}
 
@@ -252,7 +252,7 @@ L'ensemble $E_{\lambda}(f)$ contient le vecteur nul (qui n'est pas un vecteur
 propre), mais il
 n'est pas *réduit* au vecteur nul (par définition d'une valeur propre), et tout
 élément *non nul* de $E_{\lambda}(f)$ est un vecteur propre de $f$. Puisque
-c'est un sous espace vectoriel, il contient donc une *infinité* de vecteurs
+c'est un sous-espace vectoriel, il contient donc une *infinité* de vecteurs
 propres de $f$, associés à la même valeur propre $\lambda$. 
 
 :::
@@ -278,7 +278,7 @@ $f$ s'y restreint en un multiple de l'identité
 #### Les projecteurs
 
 Soit $p$ le projecteur sur $F$ parallèlement
-à $G$ où $F$ et $G$ sont deux sous espaces vectoriels non triviaux
+à $G$ où $F$ et $G$ sont deux sous-espaces vectoriels non triviaux
 supplémentaires dans $E$. Alors $0$ et $1$ sont valeurs propres de $p$ et 
 
 $$
@@ -351,14 +351,14 @@ s'appelle simplement un *vecteur propre de $A$*.
 
 - le spectre de $f_A$ s'appelle simplement le *spectre de $A$*,
 
-- le sous espace propre $E_{\lambda}(f_{A})$, c'est à dire 
+- le sous-espace propre $E_{\lambda}(f_{A})$, c'est à dire 
 
 $$
     E_{\lambda}(f_A) =\{X \in \mathcal{M}_{n,1}(\mathbb{K}),\ AX = \lambda
 X\} = \ker (A - \lambda \operatorname{I}_{n}),
 $$
 
-se note simplement $E_{\lambda}(A)$ et s'appelle le *sous espace propre de
+se note simplement $E_{\lambda}(A)$ et s'appelle le *sous-espace propre de
 $A$* associé à la valeur propre $\lambda$.
 
 :::
@@ -404,7 +404,7 @@ $$
 
 Donc $\{-1,4\} \subset \operatorname{Sp}A$.
 
-Calculons maintenant les sous espaces propres associés. Par définition
+Calculons maintenant les sous-espaces propres associés. Par définition
 
 $$
     E_{4}(A) = \ker (A - 4 \operatorname{I}_{2}).
@@ -457,13 +457,13 @@ On retrouve en particulier le vecteur $\begin{pmatrix}
 
 
 On continue maintenant à avancer dans la réduction de l'endomorphisme $f$ en
-montrant l'aspect *directe* d'une somme de sous espaces propres.
+montrant l'aspect *directe* d'une somme de sous-espaces propres.
 
 ::: {#prp-somme-directe}
 
-#### Somme directe des sous espaces propres
+#### Somme directe des sous-espaces propres
 
-Toute somme de sous espace propres de $f$ associés à des valeurs propres deux à deux distinctes est *directe*.
+Toute somme de sous-espace propres de $f$ associés à des valeurs propres deux à deux distinctes est *directe*.
 
 :::
 
@@ -892,7 +892,7 @@ diagonalisable.
 On énonce maintenant les deux résultats principaux concernant la
 diagonalisation des endomorphismes ; une condition nécessaire et une condition
 nécessaire et suffisante. C'est pour énoncer cette dernière que nous avons
-défini la somme d'un nombre quelconque de sous espaces vectoriels. 
+défini la somme d'un nombre quelconque de sous-espaces vectoriels. 
 
 ::: {#thm-cs}
 
@@ -917,7 +917,7 @@ $$
     m(\lambda),
 $$
 
-3. l'espace $E$ est la somme directe des sous espaces propres de $f$ : 
+3. l'espace $E$ est la somme directe des sous-espaces propres de $f$ : 
 $$
     E = \bigoplus_{\lambda \in \operatorname{Sp}(f)} E_{\lambda}(f).
 $$
@@ -927,7 +927,7 @@ $$
 ::: {#rem-philo}
 
 En substance, le deuxième point signifie que $f$ possède *autant de valeurs
-propres que possible* (polynôme caractéristique scindé), et que ses sous espaces
+propres que possible* (polynôme caractéristique scindé), et que ses sous-espaces
 propres sont de *dimension maximale*.
 
 :::
@@ -935,7 +935,7 @@ propres sont de *dimension maximale*.
 ::: {#nte-base-diag .callout-note}
 
 Concrètement, on obtient une base de diagonalisation de $f$ en *mettant bout à
-bout* des bases de chacun des sous espaces propres de $f$ i.e. en considérant
+bout* des bases de chacun des sous-espaces propres de $f$ i.e. en considérant
 une base *adaptée* à la somme directe $E = \bigoplus_{\lambda \in
 \operatorname{Sp}(f)} E_{\lambda}(f)$.
 
@@ -1056,7 +1056,7 @@ $$
 ::: {#nte-base-diag-matrice .callout-note}
 
 On obtient une base de diagonalisation $\mathcal{B}=(u_{1},\dots,u_{n})$ de
-$f_{A}$ en mettant bout à bout des bases des sous espaces propres de $A$. En
+$f_{A}$ en mettant bout à bout des bases des sous-espaces propres de $A$. En
 notant $P$ la matrice de passage de la base canonique de
 $\mathcal{M}_{n,1}(\mathbb{K})$ à $\mathcal{B}$ (c'est à dire la matrice dont
 les colonnes sont $u_1,\dots,u_{n}$), la formule de changement de
@@ -1415,7 +1415,7 @@ Le calcul de $X_{n}$ est immédiat (complexité linéaire versus complexité cub
 
 ### Suites récurrentes linéaires d'ordre $2$ à coefficients constantes
 
-On donne dans cette sous section un exemple d'application des suites
+On donne dans cette sous-section un exemple d'application des suites
 géométriques matricielles, très fréquent en pratique : les suites récurrentes
 linéaires d'ordre $2$ à coefficients constant.
 

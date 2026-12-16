@@ -14,7 +14,7 @@ $$
     \end{pmatrix}
 $$
 
-2. Déterminer les sous espaces propres réels, puis complexes de $J$.
+2. Déterminer les sous-espaces propres réels, puis complexes de $J$.
 
 :::
 
@@ -47,7 +47,7 @@ $\lambda I_n$ est $\lambda I_n$.
 Soit $f$ un endomorphisme de $E$, supposé de dimension finie.
 
 1. Montrer que $0$ est valeur propre de $f$ ssi $f$ n'est pas bijective. Quel est
-alors le nom usuel du sous espace propre $E_{0}(f)$ ?
+alors le nom usuel du sous-espace propre $E_{0}(f)$ ?
 
 2. Quelle est la version matricielle de ce résultat ?
 
@@ -260,7 +260,7 @@ $v$ est stable par $f$.
 
 #### $\star$
 
-(Stabilité des sous espaces propres d'endomorphismes commutant). Soient $f$ et
+(Stabilité des sous-espaces propres d'endomorphismes commutant). Soient $f$ et
 $g$ deux endomorphismes de $E$ qui commutent. Montrer que les sous-espaces
 propres de $f$ sont stables par $g$, et réciproquement.
 

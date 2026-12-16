@@ -198,18 +198,18 @@ souvent identifiés à tort.
 
 ## Sous-espaces vectoriels {#sec-03-sous-espaces-vectoriels}
 
-Pour nous, les sous espaces vectoriels seront surtout un outil pour comprendre
+Pour nous, les sous-espaces vectoriels seront surtout un outil pour comprendre
 et définir des applications linéaires, via les notions de *somme directe*.
 
 On commence par quelques rappels de première année.
 
-### Sous espaces vectoriels
+### Sous-espaces vectoriels
 
 ::: {#prp-caractérisation}
 
-#### Caractérisation des sous espaces vectoriels
+#### Caractérisation des sous-espaces vectoriels
 
-Un sous-ensemble $F$ de $E$ est un sous espace vectoriel de $E$ si $F$ est non
+Un sous-ensemble $F$ de $E$ est un sous-espace vectoriel de $E$ si $F$ est non
 vide et si $F$ est stable par combinaisons linéaires, c-à-d 
 
 $$
@@ -230,7 +230,7 @@ On montre toujours que $F$ est non vide en montrant que $0_{E}\in F$.
 
 Soit $\mathcal{G}$ une partie non vide de $E$. On note
 $\mathrm{Vect}(\mathcal{G})$ l'ensemble des combinaisons linéaires de
-$\mathcal{G}$. Alors $\mathrm{Vect}(\mathcal{G})$ est un sous espace vectoriel
+$\mathcal{G}$. Alors $\mathrm{Vect}(\mathcal{G})$ est un sous-espace vectoriel
 de $E$, dit **engendré** par $\mathcal{G}$, et $\mathcal{G}$ est une famille
 génératrice de $\mathrm{Vect}(\mathcal{G})$.
 
@@ -267,7 +267,7 @@ vectoriel de $\mathcal{M}_{2}(\mathbb{R})$.
 
 :::
 
-### Somme de sous espaces vectoriels
+### Somme de sous-espaces vectoriels
 
 Les sous-espaces vectoriels sont stables par intersection mais pas par réunion
 (considérer par exemple la réunion de deux droites dans le plan, qui n'est
@@ -278,28 +278,28 @@ par la notion de *somme*.
 
 #### Somme de sous-espaces vectoriels
 
-Soient $F_{1},\dots,F_{n}$ des sous espaces vectoriel de $E$. On appelle
-**somme** des sous espaces $F_1,\dots,F_{n}$ le sous ensemble 
+Soient $F_{1},\dots,F_{n}$ des sous-espaces vectoriel de $E$. On appelle
+**somme** des sous-espaces $F_1,\dots,F_{n}$ le sous-ensemble 
 
 $$
     F = \{v_1 + \cdots + v_{n}, v_{i} \in F_{i},\ i=1,\dots,n\}.
 $$
 
 On la note $F_{1}+ \dots + F_{n}$ ou $\displaystyle \sum_{i=1}^{n}F_{i}$. Les
-sous espaces vectoriels $F_{1},\dots,F_{n}$ s'appellent les **facteurs** de la
+sous-espaces vectoriels $F_{1},\dots,F_{n}$ s'appellent les **facteurs** de la
 somme. 
 
 :::
 
 ::: {#prp-somme}
 
-La somme $F_{1}+\dots +F_{n}$ est un sous espace vectoriel de $E$.
+La somme $F_{1}+\dots +F_{n}$ est un sous-espace vectoriel de $E$.
 
 :::
 
 ::: {#rem-somme}
 
-La somme $F_{1}+ \dots + F_{n}$ est le plus petit sous espace vectoriel de $E$
+La somme $F_{1}+ \dots + F_{n}$ est le plus petit sous-espace vectoriel de $E$
 (au sens de l'inclusion) contenant $F_{1},\dots,F_{n}$.
 
 :::
@@ -342,7 +342,7 @@ symétrie,...). Il est aussi plus simple à traiter.
 
 #### Cas de deux facteurs
 
-Soit $F$ et $G$ deux sous espaces vectoriels de $E$. Alors la somme $F + G$ est
+Soit $F$ et $G$ deux sous-espaces vectoriels de $E$. Alors la somme $F + G$ est
 directe ssi $F \cap G = \{0_E\}$.
 
 :::
@@ -368,7 +368,7 @@ si $E=F \oplus G$.
 #### Caractérisation des supplémentaires en dimension finie
 
 Si $E$ est un $\mathbb{K}$-espace vectoriel de dimension *finie* et si $F$ et
-$G$ sont deux sous espaces vectoriels de $E$, alors $E=F \oplus G$ ssi $F \cap
+$G$ sont deux sous-espaces vectoriels de $E$, alors $E=F \oplus G$ ssi $F \cap
 G = \{0_{E}\}$ et $\dim E = \dim F + \dim G$.
 
 :::
@@ -387,7 +387,7 @@ par une matrice *par blocs*.
 
 #### Restriction d'une application linéaire
 
-Soit $F$ un sous espace vectoriel de $E$ et $f$ une application linéaire de $E$
+Soit $F$ un sous-espace vectoriel de $E$ et $f$ une application linéaire de $E$
 dans $E'$.  La **restriction** de $f$ à $F$ est l'application linéaire
 $f_{|F}:F \to E'$ définie par
 
@@ -548,13 +548,13 @@ la somme  directe $E = \bigoplus_{i=1}^{n} F_{i}$, alors la matrice de $f \in
 :::
 
 
-### Sous espaces stables par un endomorphisme
+### Sous-espaces stables par un endomorphisme
 
 ::: {#def-sous-espace-stable}
 
 #### Sous-espace stable
 
-Soit $f \in \mathcal{L}(E)$ et $F$ un sous espace vectoriel de $E$. On dit que
+Soit $f \in \mathcal{L}(E)$ et $F$ un sous-espace vectoriel de $E$. On dit que
 $F$ est **stable** par $f$ si 
 
 $$
@@ -581,7 +581,7 @@ pourtant la situation que nous rencontrerons le plus fréquemment !
 
 ::: {#exm-derivation-stable}
 
-Le sous espace $\mathbb{R}_{n}[X]$ est stable par dérivation. 
+Le sous-espace $\mathbb{R}_{n}[X]$ est stable par dérivation. 
 
 :::
 
@@ -600,7 +600,7 @@ Le plan d'une réflexion $s$ de $\mathbb{R}^{3}$ est stable par $s$.
 
 #### Endomorphisme induit
 
-Si $F$ est un sous espace vectoriel de $E$ stable par un endomorphisme $f$ de
+Si $F$ est un sous-espace vectoriel de $E$ stable par un endomorphisme $f$ de
 $E$, alors la restriction de $f$ à $F$ définit un endomorphisme de $F$. On
 l'appelle l'endomorphisme **induit par restriction** de $f$ à $F$.
 
@@ -624,7 +624,7 @@ Restreindre un endomorphisme peut présenter plusieurs avantages, notamment :
 
 :::
 
-Lorsque l'on cherche à montrer qu'un sous espace est stable par un
+Lorsque l'on cherche à montrer qu'un sous-espace est stable par un
 endomorphisme, on peut avantageusement utiliser une famille *génératrice*
 (notamment, une *base*) de $F$ : 
 
@@ -632,7 +632,7 @@ endomorphisme, on peut avantageusement utiliser une famille *génératrice*
 
 #### Caractérisation de la stabilité à l'aide d'une famille génératrice
 
-Soit $F$ un sous espace vectoriel de $E$ et $f \in \mathcal{L}(E)$. Soit
+Soit $F$ un sous-espace vectoriel de $E$ et $f \in \mathcal{L}(E)$. Soit
 $\mathcal{G}$ une famille génératrice de $F$. Alors $F$ est stable par $f$ ssi 
 
 $$
@@ -641,7 +641,7 @@ $$
 
 :::
 
-Visuellement, la stabilité d'un sous espace par un endomorphisme se traduit sur
+Visuellement, la stabilité d'un sous-espace par un endomorphisme se traduit sur
 sa matrice dans une base adaptée par des blocs de $0$. On l'illustre dans le
 cas d'une somme directe à *deux* facteurs.
 
