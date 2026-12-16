@@ -248,10 +248,10 @@ window.Quarto = {
   </ul></li>
   <li><a href="#sec-03-sous-espaces-vectoriels" id="toc-sec-03-sous-espaces-vectoriels" class="nav-link" data-scroll-target="#sec-03-sous-espaces-vectoriels"><span class="header-section-number">3.2</span> Sous-espaces vectoriels</a>
   <ul class="collapse">
-  <li><a href="#sous-espaces-vectoriels" id="toc-sous-espaces-vectoriels" class="nav-link" data-scroll-target="#sous-espaces-vectoriels"><span class="header-section-number">3.2.1</span> Sous espaces vectoriels</a></li>
-  <li><a href="#somme-de-sous-espaces-vectoriels" id="toc-somme-de-sous-espaces-vectoriels" class="nav-link" data-scroll-target="#somme-de-sous-espaces-vectoriels"><span class="header-section-number">3.2.2</span> Somme de sous espaces vectoriels</a></li>
+  <li><a href="#sous-espaces-vectoriels" id="toc-sous-espaces-vectoriels" class="nav-link" data-scroll-target="#sous-espaces-vectoriels"><span class="header-section-number">3.2.1</span> Sous-espaces vectoriels</a></li>
+  <li><a href="#somme-de-sous-espaces-vectoriels" id="toc-somme-de-sous-espaces-vectoriels" class="nav-link" data-scroll-target="#somme-de-sous-espaces-vectoriels"><span class="header-section-number">3.2.2</span> Somme de sous-espaces vectoriels</a></li>
   <li><a href="#définir-une-application-linéaire-à-laide-dune-somme-directe" id="toc-définir-une-application-linéaire-à-laide-dune-somme-directe" class="nav-link" data-scroll-target="#définir-une-application-linéaire-à-laide-dune-somme-directe"><span class="header-section-number">3.2.3</span> Définir une application linéaire à l’aide d’une somme directe</a></li>
-  <li><a href="#sous-espaces-stables-par-un-endomorphisme" id="toc-sous-espaces-stables-par-un-endomorphisme" class="nav-link" data-scroll-target="#sous-espaces-stables-par-un-endomorphisme"><span class="header-section-number">3.2.4</span> Sous espaces stables par un endomorphisme</a></li>
+  <li><a href="#sous-espaces-stables-par-un-endomorphisme" id="toc-sous-espaces-stables-par-un-endomorphisme" class="nav-link" data-scroll-target="#sous-espaces-stables-par-un-endomorphisme"><span class="header-section-number">3.2.4</span> Sous-espaces stables par un endomorphisme</a></li>
   </ul></li>
   <li><a href="#sec-03-projecteurs-et-symetries" id="toc-sec-03-projecteurs-et-symetries" class="nav-link" data-scroll-target="#sec-03-projecteurs-et-symetries"><span class="header-section-number">3.3</span> Projecteurs et symétries</a>
   <ul class="collapse">
@@ -266,7 +266,7 @@ window.Quarto = {
   <li><a href="#exercices" id="toc-exercices" class="nav-link" data-scroll-target="#exercices">Exercices</a>
   <ul class="collapse">
   <li><a href="#familles-quelconques-de-vecteurs" id="toc-familles-quelconques-de-vecteurs" class="nav-link" data-scroll-target="#familles-quelconques-de-vecteurs"><span class="header-section-number">3.4.3</span> Familles quelconques de vecteurs</a></li>
-  <li><a href="#sous-espaces-vectoriels-1" id="toc-sous-espaces-vectoriels-1" class="nav-link" data-scroll-target="#sous-espaces-vectoriels-1"><span class="header-section-number">3.4.4</span> Sous espaces vectoriels</a></li>
+  <li><a href="#sous-espaces-vectoriels-1" id="toc-sous-espaces-vectoriels-1" class="nav-link" data-scroll-target="#sous-espaces-vectoriels-1"><span class="header-section-number">3.4.4</span> Sous-espaces vectoriels</a></li>
   <li><a href="#projecteurs-et-symétries" id="toc-projecteurs-et-symétries" class="nav-link" data-scroll-target="#projecteurs-et-symétries"><span class="header-section-number">3.4.5</span> Projecteurs et symétries</a></li>
   <li><a href="#matrices" id="toc-matrices" class="nav-link" data-scroll-target="#matrices"><span class="header-section-number">3.4.6</span> Matrices</a></li>
   <li><a href="#divers" id="toc-divers" class="nav-link" data-scroll-target="#divers"><span class="header-section-number">3.4.7</span> Divers</a></li>
@@ -393,12 +393,12 @@ i\,j\in\{1,\dots,j\}\}\)</span> où <span class="math inline">\(E_{ij}\)</span> 
 </section>
 <section id="sec-03-sous-espaces-vectoriels" class="level2" data-number="3.2">
 <h2 data-number="3.2" class="anchored" data-anchor-id="sec-03-sous-espaces-vectoriels"><span class="header-section-number">3.2</span> Sous-espaces vectoriels</h2>
-<p>Pour nous, les sous espaces vectoriels seront surtout un outil pour comprendre et définir des applications linéaires, via les notions de <em>somme directe</em>.</p>
+<p>Pour nous, les sous-espaces vectoriels seront surtout un outil pour comprendre et définir des applications linéaires, via les notions de <em>somme directe</em>.</p>
 <p>On commence par quelques rappels de première année.</p>
 <section id="sous-espaces-vectoriels" class="level3" data-number="3.2.1">
-<h3 data-number="3.2.1" class="anchored" data-anchor-id="sous-espaces-vectoriels"><span class="header-section-number">3.2.1</span> Sous espaces vectoriels</h3>
+<h3 data-number="3.2.1" class="anchored" data-anchor-id="sous-espaces-vectoriels"><span class="header-section-number">3.2.1</span> Sous-espaces vectoriels</h3>
 <div id="prp-caractérisation" class="theorem proposition">
-<p><span class="theorem-title"><strong>Proposition 3.4 (Caractérisation des sous espaces vectoriels)</strong></span> Un sous-ensemble <span class="math inline">\(F\)</span> de <span class="math inline">\(E\)</span> est un sous espace vectoriel de <span class="math inline">\(E\)</span> si <span class="math inline">\(F\)</span> est non vide et si <span class="math inline">\(F\)</span> est stable par combinaisons linéaires, c-à-d</p>
+<p><span class="theorem-title"><strong>Proposition 3.4 (Caractérisation des sous-espaces vectoriels)</strong></span> Un sous-ensemble <span class="math inline">\(F\)</span> de <span class="math inline">\(E\)</span> est un sous-espace vectoriel de <span class="math inline">\(E\)</span> si <span class="math inline">\(F\)</span> est non vide et si <span class="math inline">\(F\)</span> est stable par combinaisons linéaires, c-à-d</p>
 <p><span class="math display">\[
     \forall u,v \in F,\ \forall \lambda \in \mathbb{K}, u+\lambda v \in F.
 \]</span></p>
@@ -407,7 +407,7 @@ i\,j\in\{1,\dots,j\}\}\)</span> où <span class="math inline">\(E_{ij}\)</span> 
 <p><span class="proof-title"><em>Remarque 3.2</em>. </span>On montre toujours que <span class="math inline">\(F\)</span> est non vide en montrant que <span class="math inline">\(0_{E}\in F\)</span>.</p>
 </div>
 <div id="def-sous-espace-engendre" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 3.6 (Sous-espace vectoriel engendré)</strong></span> Soit <span class="math inline">\(\mathcal{G}\)</span> une partie non vide de <span class="math inline">\(E\)</span>. On note <span class="math inline">\(\mathrm{Vect}(\mathcal{G})\)</span> l’ensemble des combinaisons linéaires de <span class="math inline">\(\mathcal{G}\)</span>. Alors <span class="math inline">\(\mathrm{Vect}(\mathcal{G})\)</span> est un sous espace vectoriel de <span class="math inline">\(E\)</span>, dit <strong>engendré</strong> par <span class="math inline">\(\mathcal{G}\)</span>, et <span class="math inline">\(\mathcal{G}\)</span> est une famille génératrice de <span class="math inline">\(\mathrm{Vect}(\mathcal{G})\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 3.6 (Sous-espace vectoriel engendré)</strong></span> Soit <span class="math inline">\(\mathcal{G}\)</span> une partie non vide de <span class="math inline">\(E\)</span>. On note <span class="math inline">\(\mathrm{Vect}(\mathcal{G})\)</span> l’ensemble des combinaisons linéaires de <span class="math inline">\(\mathcal{G}\)</span>. Alors <span class="math inline">\(\mathrm{Vect}(\mathcal{G})\)</span> est un sous-espace vectoriel de <span class="math inline">\(E\)</span>, dit <strong>engendré</strong> par <span class="math inline">\(\mathcal{G}\)</span>, et <span class="math inline">\(\mathcal{G}\)</span> est une famille génératrice de <span class="math inline">\(\mathrm{Vect}(\mathcal{G})\)</span>.</p>
 </div>
 <div id="tip-sous-espace-engendre" class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -436,20 +436,20 @@ Astuce&nbsp;3.1
 </div>
 </section>
 <section id="somme-de-sous-espaces-vectoriels" class="level3" data-number="3.2.2">
-<h3 data-number="3.2.2" class="anchored" data-anchor-id="somme-de-sous-espaces-vectoriels"><span class="header-section-number">3.2.2</span> Somme de sous espaces vectoriels</h3>
+<h3 data-number="3.2.2" class="anchored" data-anchor-id="somme-de-sous-espaces-vectoriels"><span class="header-section-number">3.2.2</span> Somme de sous-espaces vectoriels</h3>
 <p>Les sous-espaces vectoriels sont stables par intersection mais pas par réunion (considérer par exemple la réunion de deux droites dans le plan, qui n’est clairement pas stable par somme). En algèbre linéaire, la réunion est remplacée par la notion de <em>somme</em>.</p>
 <div id="def-somme" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 3.7 (Somme de sous-espaces vectoriels)</strong></span> Soient <span class="math inline">\(F_{1},\dots,F_{n}\)</span> des sous espaces vectoriel de <span class="math inline">\(E\)</span>. On appelle <strong>somme</strong> des sous espaces <span class="math inline">\(F_1,\dots,F_{n}\)</span> le sous ensemble</p>
+<p><span class="theorem-title"><strong>Définition 3.7 (Somme de sous-espaces vectoriels)</strong></span> Soient <span class="math inline">\(F_{1},\dots,F_{n}\)</span> des sous-espaces vectoriel de <span class="math inline">\(E\)</span>. On appelle <strong>somme</strong> des sous-espaces <span class="math inline">\(F_1,\dots,F_{n}\)</span> le sous-ensemble</p>
 <p><span class="math display">\[
     F = \{v_1 + \cdots + v_{n}, v_{i} \in F_{i},\ i=1,\dots,n\}.
 \]</span></p>
-<p>On la note <span class="math inline">\(F_{1}+ \dots + F_{n}\)</span> ou <span class="math inline">\(\displaystyle \sum_{i=1}^{n}F_{i}\)</span>. Les sous espaces vectoriels <span class="math inline">\(F_{1},\dots,F_{n}\)</span> s’appellent les <strong>facteurs</strong> de la somme.</p>
+<p>On la note <span class="math inline">\(F_{1}+ \dots + F_{n}\)</span> ou <span class="math inline">\(\displaystyle \sum_{i=1}^{n}F_{i}\)</span>. Les sous-espaces vectoriels <span class="math inline">\(F_{1},\dots,F_{n}\)</span> s’appellent les <strong>facteurs</strong> de la somme.</p>
 </div>
 <div id="prp-somme" class="theorem proposition">
-<p><span class="theorem-title"><strong>Proposition 3.5</strong></span> La somme <span class="math inline">\(F_{1}+\dots +F_{n}\)</span> est un sous espace vectoriel de <span class="math inline">\(E\)</span>.</p>
+<p><span class="theorem-title"><strong>Proposition 3.5</strong></span> La somme <span class="math inline">\(F_{1}+\dots +F_{n}\)</span> est un sous-espace vectoriel de <span class="math inline">\(E\)</span>.</p>
 </div>
 <div id="rem-somme" class="proof remark">
-<p><span class="proof-title"><em>Remarque 3.3</em>. </span>La somme <span class="math inline">\(F_{1}+ \dots + F_{n}\)</span> est le plus petit sous espace vectoriel de <span class="math inline">\(E\)</span> (au sens de l’inclusion) contenant <span class="math inline">\(F_{1},\dots,F_{n}\)</span>.</p>
+<p><span class="proof-title"><em>Remarque 3.3</em>. </span>La somme <span class="math inline">\(F_{1}+ \dots + F_{n}\)</span> est le plus petit sous-espace vectoriel de <span class="math inline">\(E\)</span> (au sens de l’inclusion) contenant <span class="math inline">\(F_{1},\dots,F_{n}\)</span>.</p>
 </div>
 <p>Par définition, tout élément de <span class="math inline">\(F_{1}+ \dots + F_{n}\)</span> s’écrit comme somme d’élément de <span class="math inline">\(F_{1},\dots,F_{n}\)</span>. Lorsque cette écriture est unique, on dit que la somme est <em>directe</em>.</p>
 <div id="def-somme-directe" class="theorem definition">
@@ -465,7 +465,7 @@ Astuce&nbsp;3.1
 </div>
 <p>Le cas particulier de deux facteurs est très fréquent (projecteur, symétrie,…). Il est aussi plus simple à traiter.</p>
 <div id="prp-deux-facteurs" class="theorem proposition">
-<p><span class="theorem-title"><strong>Proposition 3.7 (Cas de deux facteurs)</strong></span> Soit <span class="math inline">\(F\)</span> et <span class="math inline">\(G\)</span> deux sous espaces vectoriels de <span class="math inline">\(E\)</span>. Alors la somme <span class="math inline">\(F + G\)</span> est directe ssi <span class="math inline">\(F \cap G = \{0_E\}\)</span>.</p>
+<p><span class="theorem-title"><strong>Proposition 3.7 (Cas de deux facteurs)</strong></span> Soit <span class="math inline">\(F\)</span> et <span class="math inline">\(G\)</span> deux sous-espaces vectoriels de <span class="math inline">\(E\)</span>. Alors la somme <span class="math inline">\(F + G\)</span> est directe ssi <span class="math inline">\(F \cap G = \{0_E\}\)</span>.</p>
 </div>
 <div id="wrn-deux-facteur" class="callout callout-style-default callout-warning callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -484,7 +484,7 @@ Avertissement&nbsp;3.1
 <p><span class="theorem-title"><strong>Définition 3.9 (Sous-espaces supplémentaires)</strong></span> Deux sous-espaces vectoriels <span class="math inline">\(F\)</span> et <span class="math inline">\(G\)</span> de <span class="math inline">\(E\)</span> sont <strong>supplémentaires</strong> dans <span class="math inline">\(E\)</span> si <span class="math inline">\(E=F \oplus G\)</span>.</p>
 </div>
 <div id="prp-caracterisation-supplementaire" class="theorem proposition">
-<p><span class="theorem-title"><strong>Proposition 3.8 (Caractérisation des supplémentaires en dimension finie)</strong></span> Si <span class="math inline">\(E\)</span> est un <span class="math inline">\(\mathbb{K}\)</span>-espace vectoriel de dimension <em>finie</em> et si <span class="math inline">\(F\)</span> et <span class="math inline">\(G\)</span> sont deux sous espaces vectoriels de <span class="math inline">\(E\)</span>, alors <span class="math inline">\(E=F \oplus G\)</span> ssi <span class="math inline">\(F \cap
+<p><span class="theorem-title"><strong>Proposition 3.8 (Caractérisation des supplémentaires en dimension finie)</strong></span> Si <span class="math inline">\(E\)</span> est un <span class="math inline">\(\mathbb{K}\)</span>-espace vectoriel de dimension <em>finie</em> et si <span class="math inline">\(F\)</span> et <span class="math inline">\(G\)</span> sont deux sous-espaces vectoriels de <span class="math inline">\(E\)</span>, alors <span class="math inline">\(E=F \oplus G\)</span> ssi <span class="math inline">\(F \cap
 G = \{0_{E}\}\)</span> et <span class="math inline">\(\dim E = \dim F + \dim G\)</span>.</p>
 </div>
 </section>
@@ -493,7 +493,7 @@ G = \{0_{E}\}\)</span> et <span class="math inline">\(\dim E = \dim F + \dim G\)
 <p>On sait qu’une application linéaire est entièrement définie par l’image d’une <em>base</em>, résumée par une <em>matrice</em> en dimension finie.</p>
 <p>De même, nous allons voir qu’une application linéaire est entièrement déterminée par ses <em>restrictions</em> aux facteurs d’une somme directe, résumées par une matrice <em>par blocs</em>.</p>
 <div id="def-restriction" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 3.10 (Restriction d’une application linéaire)</strong></span> Soit <span class="math inline">\(F\)</span> un sous espace vectoriel de <span class="math inline">\(E\)</span> et <span class="math inline">\(f\)</span> une application linéaire de <span class="math inline">\(E\)</span> dans <span class="math inline">\(E'\)</span>. La <strong>restriction</strong> de <span class="math inline">\(f\)</span> à <span class="math inline">\(F\)</span> est l’application linéaire <span class="math inline">\(f_{|F}:F \to E'\)</span> définie par</p>
+<p><span class="theorem-title"><strong>Définition 3.10 (Restriction d’une application linéaire)</strong></span> Soit <span class="math inline">\(F\)</span> un sous-espace vectoriel de <span class="math inline">\(E\)</span> et <span class="math inline">\(f\)</span> une application linéaire de <span class="math inline">\(E\)</span> dans <span class="math inline">\(E'\)</span>. La <strong>restriction</strong> de <span class="math inline">\(f\)</span> à <span class="math inline">\(F\)</span> est l’application linéaire <span class="math inline">\(f_{|F}:F \to E'\)</span> définie par</p>
 <p><span class="math display">\[
 \forall v \in F,\ f_{|F}(v) = f(v).
 \]</span></p>
@@ -605,9 +605,9 @@ Figure&nbsp;3.1
 </div>
 </section>
 <section id="sous-espaces-stables-par-un-endomorphisme" class="level3" data-number="3.2.4">
-<h3 data-number="3.2.4" class="anchored" data-anchor-id="sous-espaces-stables-par-un-endomorphisme"><span class="header-section-number">3.2.4</span> Sous espaces stables par un endomorphisme</h3>
+<h3 data-number="3.2.4" class="anchored" data-anchor-id="sous-espaces-stables-par-un-endomorphisme"><span class="header-section-number">3.2.4</span> Sous-espaces stables par un endomorphisme</h3>
 <div id="def-sous-espace-stable" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 3.13 (Sous-espace stable)</strong></span> Soit <span class="math inline">\(f \in \mathcal{L}(E)\)</span> et <span class="math inline">\(F\)</span> un sous espace vectoriel de <span class="math inline">\(E\)</span>. On dit que <span class="math inline">\(F\)</span> est <strong>stable</strong> par <span class="math inline">\(f\)</span> si</p>
+<p><span class="theorem-title"><strong>Définition 3.13 (Sous-espace stable)</strong></span> Soit <span class="math inline">\(f \in \mathcal{L}(E)\)</span> et <span class="math inline">\(F\)</span> un sous-espace vectoriel de <span class="math inline">\(E\)</span>. On dit que <span class="math inline">\(F\)</span> est <strong>stable</strong> par <span class="math inline">\(f\)</span> si</p>
 <p><span class="math display">\[
     \forall v \in F, f(v) \in F.
 \]</span></p>
@@ -626,7 +626,7 @@ Figure&nbsp;3.2
 <p><span class="theorem-title"><strong>Exemple 3.10</strong></span> Si <span class="math inline">\(F\)</span> est un sous-espace vectoriel de <span class="math inline">\(E\)</span>, alors <span class="math inline">\(F\)</span> est stable par n’importe quel multiple de l’identité i.e.&nbsp;pour tout <span class="math inline">\(\lambda \in \mathbb{K}\)</span>, <span class="math inline">\(F\)</span> est stable par <span class="math inline">\(\lambda \operatorname{Id}\)</span>. Cet exemple semble trivial, mais c’est pourtant la situation que nous rencontrerons le plus fréquemment !</p>
 </div>
 <div id="exm-derivation-stable" class="theorem example">
-<p><span class="theorem-title"><strong>Exemple 3.11</strong></span> Le sous espace <span class="math inline">\(\mathbb{R}_{n}[X]\)</span> est stable par dérivation.</p>
+<p><span class="theorem-title"><strong>Exemple 3.11</strong></span> Le sous-espace <span class="math inline">\(\mathbb{R}_{n}[X]\)</span> est stable par dérivation.</p>
 </div>
 <div id="exm-rotation" class="theorem example">
 <p><span class="theorem-title"><strong>Exemple 3.12</strong></span> L’axe d’une rotation <span class="math inline">\(r\)</span> de <span class="math inline">\(\mathbb{R}^{3}\)</span> est stable par <span class="math inline">\(r\)</span>.</p>
@@ -635,7 +635,7 @@ Figure&nbsp;3.2
 <p><span class="theorem-title"><strong>Exemple 3.13</strong></span> Le plan d’une réflexion <span class="math inline">\(s\)</span> de <span class="math inline">\(\mathbb{R}^{3}\)</span> est stable par <span class="math inline">\(s\)</span>.</p>
 </div>
 <div id="def-endomorphisme-induit" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 3.14 (Endomorphisme induit)</strong></span> Si <span class="math inline">\(F\)</span> est un sous espace vectoriel de <span class="math inline">\(E\)</span> stable par un endomorphisme <span class="math inline">\(f\)</span> de <span class="math inline">\(E\)</span>, alors la restriction de <span class="math inline">\(f\)</span> à <span class="math inline">\(F\)</span> définit un endomorphisme de <span class="math inline">\(F\)</span>. On l’appelle l’endomorphisme <strong>induit par restriction</strong> de <span class="math inline">\(f\)</span> à <span class="math inline">\(F\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 3.14 (Endomorphisme induit)</strong></span> Si <span class="math inline">\(F\)</span> est un sous-espace vectoriel de <span class="math inline">\(E\)</span> stable par un endomorphisme <span class="math inline">\(f\)</span> de <span class="math inline">\(E\)</span>, alors la restriction de <span class="math inline">\(f\)</span> à <span class="math inline">\(F\)</span> définit un endomorphisme de <span class="math inline">\(F\)</span>. On l’appelle l’endomorphisme <strong>induit par restriction</strong> de <span class="math inline">\(f\)</span> à <span class="math inline">\(F\)</span>.</p>
 </div>
 <div id="exm-derivation-restriction" class="theorem example">
 <p><span class="theorem-title"><strong>Exemple 3.14</strong></span> Puisque <span class="math inline">\(\mathbb{R}_{n}[X]\)</span> est stable par dérivation, on peut restreindre la dérivation à <span class="math inline">\(\mathbb{R}_{n}[X]\)</span>. On obtient ainsi un endomorphisme de <span class="math inline">\(\mathbb{R}_{n}[X]\)</span> défini par <span class="math inline">\(P \mapsto P'\)</span>.</p>
@@ -657,14 +657,14 @@ Note&nbsp;3.4
 </ol>
 </div>
 </div>
-<p>Lorsque l’on cherche à montrer qu’un sous espace est stable par un endomorphisme, on peut avantageusement utiliser une famille <em>génératrice</em> (notamment, une <em>base</em>) de <span class="math inline">\(F\)</span> :</p>
+<p>Lorsque l’on cherche à montrer qu’un sous-espace est stable par un endomorphisme, on peut avantageusement utiliser une famille <em>génératrice</em> (notamment, une <em>base</em>) de <span class="math inline">\(F\)</span> :</p>
 <div id="prp-caractérisation-stabilite" class="theorem proposition">
-<p><span class="theorem-title"><strong>Proposition 3.12 (Caractérisation de la stabilité à l’aide d’une famille génératrice)</strong></span> Soit <span class="math inline">\(F\)</span> un sous espace vectoriel de <span class="math inline">\(E\)</span> et <span class="math inline">\(f \in \mathcal{L}(E)\)</span>. Soit <span class="math inline">\(\mathcal{G}\)</span> une famille génératrice de <span class="math inline">\(F\)</span>. Alors <span class="math inline">\(F\)</span> est stable par <span class="math inline">\(f\)</span> ssi</p>
+<p><span class="theorem-title"><strong>Proposition 3.12 (Caractérisation de la stabilité à l’aide d’une famille génératrice)</strong></span> Soit <span class="math inline">\(F\)</span> un sous-espace vectoriel de <span class="math inline">\(E\)</span> et <span class="math inline">\(f \in \mathcal{L}(E)\)</span>. Soit <span class="math inline">\(\mathcal{G}\)</span> une famille génératrice de <span class="math inline">\(F\)</span>. Alors <span class="math inline">\(F\)</span> est stable par <span class="math inline">\(f\)</span> ssi</p>
 <p><span class="math display">\[
     \forall v \in \mathcal{G}, f(v) \in F.
 \]</span></p>
 </div>
-<p>Visuellement, la stabilité d’un sous espace par un endomorphisme se traduit sur sa matrice dans une base adaptée par des blocs de <span class="math inline">\(0\)</span>. On l’illustre dans le cas d’une somme directe à <em>deux</em> facteurs.</p>
+<p>Visuellement, la stabilité d’un sous-espace par un endomorphisme se traduit sur sa matrice dans une base adaptée par des blocs de <span class="math inline">\(0\)</span>. On l’illustre dans le cas d’une somme directe à <em>deux</em> facteurs.</p>
 <div id="prp-stabilite-bloc" class="theorem proposition">
 <p><span class="theorem-title"><strong>Proposition 3.13</strong></span> On suppose que <span class="math inline">\(E=F \oplus G\)</span>. Soit <span class="math inline">\(\mathcal{B}=(\mathcal{B}_{F},\mathcal{B}_{G})\)</span> une base adaptée à cette somme directe et soit <span class="math inline">\(f \in \mathcal{L}(E)\)</span>. Alors <span class="math inline">\(F\)</span> est stable par <span class="math inline">\(f\)</span> ssi la matrice par blocs de <span class="math inline">\(f\)</span> dans la base <span class="math inline">\(\mathcal{B}\)</span> est de la forme</p>
 <p><span class="math display">\[
@@ -989,7 +989,7 @@ e^{kx},\ k\in\mathbb{N} \}\)</span> est une famille libre de l’espace vectorie
 </div>
 </section>
 <section id="sous-espaces-vectoriels-1" class="level3" data-number="3.4.4">
-<h3 data-number="3.4.4" class="anchored" data-anchor-id="sous-espaces-vectoriels-1"><span class="header-section-number">3.4.4</span> Sous espaces vectoriels</h3>
+<h3 data-number="3.4.4" class="anchored" data-anchor-id="sous-espaces-vectoriels-1"><span class="header-section-number">3.4.4</span> Sous-espaces vectoriels</h3>
 <div id="exr-03-vect" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercice 3.4</strong></span> (Espace de matrices à paramètres). Montrer que l’ensemble <span class="math inline">\(F = \left\{\begin{pmatrix}
 a&amp;c&amp;b\\
@@ -1001,15 +1001,15 @@ b&amp;c&amp;a
 <p><span class="theorem-title"><strong>Exercice 3.5</strong></span> (Caractérisation des sous-espaces vectoriels). Montrer que l’ensemble des fonctions continues <span class="math inline">\(f:\mathbb{R} \to \mathbb{R}\)</span> s’annulant en <span class="math inline">\(0\)</span> forment un sous-espace vectoriel de <span class="math inline">\(C^{0}(\mathbb{R})\)</span>.</p>
 </div>
 <div id="exr-03-sev-carac-2" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercice 3.6 (<span class="math inline">\(\star\)</span>)</strong></span> (Fonctions à croissance sous linéaire).</p>
+<p><span class="theorem-title"><strong>Exercice 3.6 (<span class="math inline">\(\star\)</span>)</strong></span> (Fonctions à croissance sous-linéaire).</p>
 <p>Soit <span class="math inline">\(E = \mathcal{C}^{0}(\mathbb{R})\)</span> et</p>
 <p><span class="math display">\[
     F=\{f \in E,\ \exists M \geqslant 0,\ \forall x \in \mathbb{R},\ |f(x)|\leqslant M(1+|x|)\}.
 \]</span></p>
-<p>Montrer que <span class="math inline">\(F\)</span> est un sous espace vectoriel de <span class="math inline">\(E\)</span>.</p>
+<p>Montrer que <span class="math inline">\(F\)</span> est un sous-espace vectoriel de <span class="math inline">\(E\)</span>.</p>
 </div>
 <div id="exr-03-supp" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercice 3.7</strong></span> (Deux sous espaces supplémentaires de <span class="math inline">\(\mathbb{R}^{3}\)</span>). On pose <span class="math inline">\(P = \{(x,y,z)\in\mathbb{R}^3,\ x+2y-z=0\}\)</span> et <span class="math inline">\(D =\{(x,y,z)\in\mathbb{R}^3,\ x=y=2z\}\)</span>.</p>
+<p><span class="theorem-title"><strong>Exercice 3.7</strong></span> (Deux sous-espaces supplémentaires de <span class="math inline">\(\mathbb{R}^{3}\)</span>). On pose <span class="math inline">\(P = \{(x,y,z)\in\mathbb{R}^3,\ x+2y-z=0\}\)</span> et <span class="math inline">\(D =\{(x,y,z)\in\mathbb{R}^3,\ x=y=2z\}\)</span>.</p>
 <ol type="1">
 <li><p>Montrer que <span class="math inline">\(P\)</span> et <span class="math inline">\(D\)</span> sont supplémentaires dans <span class="math inline">\(\mathbb{R}^3\)</span> et déterminer une base <span class="math inline">\(\mathcal{B}\)</span> adaptée à cette décomposition.</p></li>
 <li><p>Montrer que l’endomorphisme <span class="math inline">\(f\)</span> dont la matrice dans la base canonique de <span class="math inline">\(\mathbb{R}^{3}\)</span> est</p></li>
@@ -1041,10 +1041,10 @@ b&amp;c&amp;a
 </ol>
 </div>
 <div id="exr-03-an-synt-2" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercice 3.9 (<span class="math inline">\(\star\)</span>)</strong></span> (Somme directe des fonctions paires et impaires). On note <span class="math inline">\(\mathcal{P}\)</span> (resp. <span class="math inline">\(\mathcal{I}\)</span>) l’ensemble des fonctions continues paires (resp. impaires) de <span class="math inline">\(\mathbb{R}\)</span> dans <span class="math inline">\(\mathbb{R}\)</span>. Montrer que <span class="math inline">\(\mathcal{P}\)</span> et <span class="math inline">\(\mathcal{I}\)</span> sont deux sous espaces vectoriels supplémentaires dans <span class="math inline">\(C^{0}(\mathbb{R})\)</span>.</p>
+<p><span class="theorem-title"><strong>Exercice 3.9 (<span class="math inline">\(\star\)</span>)</strong></span> (Somme directe des fonctions paires et impaires). On note <span class="math inline">\(\mathcal{P}\)</span> (resp. <span class="math inline">\(\mathcal{I}\)</span>) l’ensemble des fonctions continues paires (resp. impaires) de <span class="math inline">\(\mathbb{R}\)</span> dans <span class="math inline">\(\mathbb{R}\)</span>. Montrer que <span class="math inline">\(\mathcal{P}\)</span> et <span class="math inline">\(\mathcal{I}\)</span> sont deux sous-espaces vectoriels supplémentaires dans <span class="math inline">\(C^{0}(\mathbb{R})\)</span>.</p>
 </div>
 <div id="exr-03-stabilite" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercice 3.10</strong></span> (Sous espaces stables).</p>
+<p><span class="theorem-title"><strong>Exercice 3.10</strong></span> (Sous-espaces stables).</p>
 <ol type="1">
 <li><p>Montrer que l’application <span class="math inline">\(\varphi :\mathbb{R}[X] \to \mathbb{R}[X]\)</span> définie par</p>
 <p><span class="math display">\[

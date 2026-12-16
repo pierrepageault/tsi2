@@ -243,7 +243,7 @@ window.Quarto = {
   <li><a href="#sec-05-rappels" id="toc-sec-05-rappels" class="nav-link" data-scroll-target="#sec-05-rappels"><span class="header-section-number">5.1</span> Rappels d’algèbre linéaire</a></li>
   <li><a href="#sec-05-elements-propres" id="toc-sec-05-elements-propres" class="nav-link" data-scroll-target="#sec-05-elements-propres"><span class="header-section-number">5.2</span> Eléments propres d’un endomorphisme</a>
   <ul class="collapse">
-  <li><a href="#valeurs-propres-vecteurs-propres-sous-espaces-propres" id="toc-valeurs-propres-vecteurs-propres-sous-espaces-propres" class="nav-link" data-scroll-target="#valeurs-propres-vecteurs-propres-sous-espaces-propres"><span class="header-section-number">5.2.1</span> Valeurs propres, vecteurs propres, sous espaces propres</a></li>
+  <li><a href="#valeurs-propres-vecteurs-propres-sous-espaces-propres" id="toc-valeurs-propres-vecteurs-propres-sous-espaces-propres" class="nav-link" data-scroll-target="#valeurs-propres-vecteurs-propres-sous-espaces-propres"><span class="header-section-number">5.2.1</span> Valeurs propres, vecteurs propres, sous-espaces propres</a></li>
   <li><a href="#polynôme-caractéristique" id="toc-polynôme-caractéristique" class="nav-link" data-scroll-target="#polynôme-caractéristique"><span class="header-section-number">5.2.2</span> Polynôme caractéristique</a></li>
   </ul></li>
   <li><a href="#sec-05-diagonalisation" id="toc-sec-05-diagonalisation" class="nav-link" data-scroll-target="#sec-05-diagonalisation"><span class="header-section-number">5.3</span> Endomorphismes et matrices diagonalisables</a>
@@ -300,7 +300,7 @@ window.Quarto = {
 <h2 class="unnumbered anchored" data-anchor-id="introduction">Introduction</h2>
 <p>L’idée générale de la réduction d’un endomorphisme <span class="math inline">\(f \in \mathcal{L}(E)\)</span> consiste à chercher une décomposition en somme directe <span class="math inline">\(E =
 \bigoplus_{i=1}^{n}F_{i}\)</span> telle que la restriction de <span class="math inline">\(f\)</span> à chacun des <span class="math inline">\(F_i\)</span> soit la plus simple possible – idéalement un multiple de l’identité.</p>
-<p>On est donc naturellement amené à rechercher des sous espaces sur lesquels <span class="math inline">\(f\)</span> se comporte comme un multiple de l’identité ; c’est l’origine des notions de vecteurs propres, de valeurs propres et de sous espaces propres.</p>
+<p>On est donc naturellement amené à rechercher des sous-espaces sur lesquels <span class="math inline">\(f\)</span> se comporte comme un multiple de l’identité ; c’est l’origine des notions de vecteurs propres, de valeurs propres et de sous-espaces propres.</p>
 <p>Lorsqu’une telle décomposition est possible (on dira que l’endomorphisme est <em>diagonalisable</em>), de nombreux problèmes initialement difficiles (comme le calcul des puissances <span class="math inline">\(n\)</span> ème d’une matrice représentant <span class="math inline">\(f\)</span>) deviennent presque immédiats.</p>
 <p>Les deux prototypes d’endomorphismes pour lesquels une telle réduction est possible sont les symétries et les projecteurs. Les endomorphismes diagonalisables, en un sens, généraliseront cette situation.</p>
 <p>Lorsqu’une telle décomposition s’avère impossible, on peut à défaut chercher une base dans laquelle la matrice de l’endomorphisme est la plus simple possible.</p>
@@ -425,7 +425,7 @@ Note&nbsp;5.2
 <section id="sec-05-elements-propres" class="level2" data-number="5.2">
 <h2 data-number="5.2" class="anchored" data-anchor-id="sec-05-elements-propres"><span class="header-section-number">5.2</span> Eléments propres d’un endomorphisme</h2>
 <section id="valeurs-propres-vecteurs-propres-sous-espaces-propres" class="level3" data-number="5.2.1">
-<h3 data-number="5.2.1" class="anchored" data-anchor-id="valeurs-propres-vecteurs-propres-sous-espaces-propres"><span class="header-section-number">5.2.1</span> Valeurs propres, vecteurs propres, sous espaces propres</h3>
+<h3 data-number="5.2.1" class="anchored" data-anchor-id="valeurs-propres-vecteurs-propres-sous-espaces-propres"><span class="header-section-number">5.2.1</span> Valeurs propres, vecteurs propres, sous-espaces propres</h3>
 <div id="def-valeur-propre" class="theorem definition">
 <p><span class="theorem-title"><strong>Définition 5.5 (Valeur propre)</strong></span> Soit <span class="math inline">\(f \in \mathcal{L}(E)\)</span> et <span class="math inline">\(\lambda \in \mathbb{K}\)</span>. On dit que <span class="math inline">\(\lambda\)</span> est une <strong>valeur propre</strong> de <span class="math inline">\(f\)</span> s’il existe un vecteur <em>non nul</em> <span class="math inline">\(v\)</span> de <span class="math inline">\(E\)</span> tel que <span class="math inline">\(f(v) = \lambda v\)</span>.</p>
 </div>
@@ -469,7 +469,7 @@ Note&nbsp;5.4
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>L’ensemble <span class="math inline">\(E_{\lambda}(f)\)</span> contient le vecteur nul (qui n’est pas un vecteur propre), mais il n’est pas <em>réduit</em> au vecteur nul (par définition d’une valeur propre), et tout élément <em>non nul</em> de <span class="math inline">\(E_{\lambda}(f)\)</span> est un vecteur propre de <span class="math inline">\(f\)</span>. Puisque c’est un sous espace vectoriel, il contient donc une <em>infinité</em> de vecteurs propres de <span class="math inline">\(f\)</span>, associés à la même valeur propre <span class="math inline">\(\lambda\)</span>.</p>
+<p>L’ensemble <span class="math inline">\(E_{\lambda}(f)\)</span> contient le vecteur nul (qui n’est pas un vecteur propre), mais il n’est pas <em>réduit</em> au vecteur nul (par définition d’une valeur propre), et tout élément <em>non nul</em> de <span class="math inline">\(E_{\lambda}(f)\)</span> est un vecteur propre de <span class="math inline">\(f\)</span>. Puisque c’est un sous-espace vectoriel, il contient donc une <em>infinité</em> de vecteurs propres de <span class="math inline">\(f\)</span>, associés à la même valeur propre <span class="math inline">\(\lambda\)</span>.</p>
 </div>
 </div>
 <div id="prp-stabilite" class="theorem proposition">
@@ -479,7 +479,7 @@ Note&nbsp;5.4
 </div>
 <p>Autrement dit, chacun des sous-espaces propres de <span class="math inline">\(f\)</span> est stable par <span class="math inline">\(f\)</span>, et <span class="math inline">\(f\)</span> s’y restreint en un multiple de l’identité ; c’est le premier pas en direction de la <em>réduction</em> de l’endomorphisme <span class="math inline">\(f\)</span>.</p>
 <div id="exm-projecteur" class="theorem example">
-<p><span class="theorem-title"><strong>Exemple 5.1 (Les projecteurs)</strong></span> Soit <span class="math inline">\(p\)</span> le projecteur sur <span class="math inline">\(F\)</span> parallèlement à <span class="math inline">\(G\)</span> où <span class="math inline">\(F\)</span> et <span class="math inline">\(G\)</span> sont deux sous espaces vectoriels non triviaux supplémentaires dans <span class="math inline">\(E\)</span>. Alors <span class="math inline">\(0\)</span> et <span class="math inline">\(1\)</span> sont valeurs propres de <span class="math inline">\(p\)</span> et</p>
+<p><span class="theorem-title"><strong>Exemple 5.1 (Les projecteurs)</strong></span> Soit <span class="math inline">\(p\)</span> le projecteur sur <span class="math inline">\(F\)</span> parallèlement à <span class="math inline">\(G\)</span> où <span class="math inline">\(F\)</span> et <span class="math inline">\(G\)</span> sont deux sous-espaces vectoriels non triviaux supplémentaires dans <span class="math inline">\(E\)</span>. Alors <span class="math inline">\(0\)</span> et <span class="math inline">\(1\)</span> sont valeurs propres de <span class="math inline">\(p\)</span> et</p>
 <p><span class="math display">\[
     \begin{cases}
         E_{0}(p) = \ker (p - 0 \cdot \operatorname{Id}_E) = \ker p = G,\\
@@ -528,13 +528,13 @@ Note&nbsp;5.5: Le cas des matrices
 <p>s’appelle simplement un <em>vecteur propre de <span class="math inline">\(A\)</span></em>.</p>
 <ul>
 <li><p>le spectre de <span class="math inline">\(f_A\)</span> s’appelle simplement le <em>spectre de <span class="math inline">\(A\)</span></em>,</p></li>
-<li><p>le sous espace propre <span class="math inline">\(E_{\lambda}(f_{A})\)</span>, c’est à dire</p></li>
+<li><p>le sous-espace propre <span class="math inline">\(E_{\lambda}(f_{A})\)</span>, c’est à dire</p></li>
 </ul>
 <p><span class="math display">\[
     E_{\lambda}(f_A) =\{X \in \mathcal{M}_{n,1}(\mathbb{K}),\ AX = \lambda
 X\} = \ker (A - \lambda \operatorname{I}_{n}),
 \]</span></p>
-<p>se note simplement <span class="math inline">\(E_{\lambda}(A)\)</span> et s’appelle le <em>sous espace propre de <span class="math inline">\(A\)</span></em> associé à la valeur propre <span class="math inline">\(\lambda\)</span>.</p>
+<p>se note simplement <span class="math inline">\(E_{\lambda}(A)\)</span> et s’appelle le <em>sous-espace propre de <span class="math inline">\(A\)</span></em> associé à la valeur propre <span class="math inline">\(\lambda\)</span>.</p>
 </div>
 </div>
 <div id="exm-matrice-A" class="theorem example">
@@ -569,7 +569,7 @@ X\} = \ker (A - \lambda \operatorname{I}_{n}),
     \end{pmatrix}.
 \]</span></p>
 <p>Donc <span class="math inline">\(\{-1,4\} \subset \operatorname{Sp}A\)</span>.</p>
-<p>Calculons maintenant les sous espaces propres associés. Par définition</p>
+<p>Calculons maintenant les sous-espaces propres associés. Par définition</p>
 <p><span class="math display">\[
     E_{4}(A) = \ker (A - 4 \operatorname{I}_{2}).
 \]</span></p>
@@ -609,9 +609,9 @@ x -2y = 0
     2\\1
 \end{pmatrix}\)</span>, mais également tous les <em>multiples</em> de ce vecteur (cf <a href="#nte-sous-espace-propre" class="quarto-xref">Note&nbsp;<span>5.4</span></a> ).</p>
 </div>
-<p>On continue maintenant à avancer dans la réduction de l’endomorphisme <span class="math inline">\(f\)</span> en montrant l’aspect <em>directe</em> d’une somme de sous espaces propres.</p>
+<p>On continue maintenant à avancer dans la réduction de l’endomorphisme <span class="math inline">\(f\)</span> en montrant l’aspect <em>directe</em> d’une somme de sous-espaces propres.</p>
 <div id="prp-somme-directe" class="theorem proposition">
-<p><span class="theorem-title"><strong>Proposition 5.5 (Somme directe des sous espaces propres)</strong></span> Toute somme de sous espace propres de <span class="math inline">\(f\)</span> associés à des valeurs propres deux à deux distinctes est <em>directe</em>.</p>
+<p><span class="theorem-title"><strong>Proposition 5.5 (Somme directe des sous-espaces propres)</strong></span> Toute somme de sous-espace propres de <span class="math inline">\(f\)</span> associés à des valeurs propres deux à deux distinctes est <em>directe</em>.</p>
 </div>
 <div id="cor-liberte" class="theorem corollary">
 <p><span class="theorem-title"><strong>Corollaire 5.1 (Liberté d’une famille de vecteurs propres)</strong></span> Toute famille de vecteurs associés à des valeurs propres deux à deux distinctes de <span class="math inline">\(f\)</span> est <em>libre</em>.</p>
@@ -877,7 +877,7 @@ Note&nbsp;5.8
 <div id="exm-projecteurs" class="theorem example">
 <p><span class="theorem-title"><strong>Exemple 5.14 (Projecteurs et symétrie)</strong></span> Si <span class="math inline">\(p\)</span> est le projecteur sur <span class="math inline">\(F\)</span> parallèlement à <span class="math inline">\(G\)</span>, la matrice de <span class="math inline">\(p\)</span> dans toute base adaptée à la somme directe <span class="math inline">\(E= F \oplus G\)</span> est diagonale. Un projecteur est donc par définition diagonalisable. De même, toute symétrie est diagonalisable.</p>
 </div>
-<p>On énonce maintenant les deux résultats principaux concernant la diagonalisation des endomorphismes ; une condition nécessaire et une condition nécessaire et suffisante. C’est pour énoncer cette dernière que nous avons défini la somme d’un nombre quelconque de sous espaces vectoriels.</p>
+<p>On énonce maintenant les deux résultats principaux concernant la diagonalisation des endomorphismes ; une condition nécessaire et une condition nécessaire et suffisante. C’est pour énoncer cette dernière que nous avons défini la somme d’un nombre quelconque de sous-espaces vectoriels.</p>
 <div id="thm-cs" class="theorem">
 <p><span class="theorem-title"><strong>Théorème 5.1 (Condition suffisante de diagonalisation)</strong></span> Si <span class="math inline">\(f \in \mathcal{L}(E)\)</span> possède <span class="math inline">\(\dim E\)</span> valeurs propres <em>distinctes</em>, alors <span class="math inline">\(f\)</span> est diagonalisable.</p>
 </div>
@@ -889,13 +889,13 @@ Note&nbsp;5.8
 \forall \lambda \in \operatorname{Sp}(f),\ \dim E_{\lambda}(f) =
 m(\lambda),
 \]</span></p></li>
-<li><p>l’espace <span class="math inline">\(E\)</span> est la somme directe des sous espaces propres de <span class="math inline">\(f\)</span> : <span class="math display">\[
+<li><p>l’espace <span class="math inline">\(E\)</span> est la somme directe des sous-espaces propres de <span class="math inline">\(f\)</span> : <span class="math display">\[
 E = \bigoplus_{\lambda \in \operatorname{Sp}(f)} E_{\lambda}(f).
 \]</span></p></li>
 </ol>
 </div>
 <div id="rem-philo" class="proof remark">
-<p><span class="proof-title"><em>Remarque 5.4</em>. </span>En substance, le deuxième point signifie que <span class="math inline">\(f\)</span> possède <em>autant de valeurs propres que possible</em> (polynôme caractéristique scindé), et que ses sous espaces propres sont de <em>dimension maximale</em>.</p>
+<p><span class="proof-title"><em>Remarque 5.4</em>. </span>En substance, le deuxième point signifie que <span class="math inline">\(f\)</span> possède <em>autant de valeurs propres que possible</em> (polynôme caractéristique scindé), et que ses sous-espaces propres sont de <em>dimension maximale</em>.</p>
 </div>
 <div id="nte-base-diag" class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -907,7 +907,7 @@ Note&nbsp;5.9
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Concrètement, on obtient une base de diagonalisation de <span class="math inline">\(f\)</span> en <em>mettant bout à bout</em> des bases de chacun des sous espaces propres de <span class="math inline">\(f\)</span> i.e.&nbsp;en considérant une base <em>adaptée</em> à la somme directe <span class="math inline">\(E = \bigoplus_{\lambda \in
+<p>Concrètement, on obtient une base de diagonalisation de <span class="math inline">\(f\)</span> en <em>mettant bout à bout</em> des bases de chacun des sous-espaces propres de <span class="math inline">\(f\)</span> i.e.&nbsp;en considérant une base <em>adaptée</em> à la somme directe <span class="math inline">\(E = \bigoplus_{\lambda \in
 \operatorname{Sp}(f)} E_{\lambda}(f)\)</span>.</p>
 </div>
 </div>
@@ -978,7 +978,7 @@ Note&nbsp;5.10
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>On obtient une base de diagonalisation <span class="math inline">\(\mathcal{B}=(u_{1},\dots,u_{n})\)</span> de <span class="math inline">\(f_{A}\)</span> en mettant bout à bout des bases des sous espaces propres de <span class="math inline">\(A\)</span>. En notant <span class="math inline">\(P\)</span> la matrice de passage de la base canonique de <span class="math inline">\(\mathcal{M}_{n,1}(\mathbb{K})\)</span> à <span class="math inline">\(\mathcal{B}\)</span> (c’est à dire la matrice dont les colonnes sont <span class="math inline">\(u_1,\dots,u_{n}\)</span>), la formule de changement de base donne alors :</p>
+<p>On obtient une base de diagonalisation <span class="math inline">\(\mathcal{B}=(u_{1},\dots,u_{n})\)</span> de <span class="math inline">\(f_{A}\)</span> en mettant bout à bout des bases des sous-espaces propres de <span class="math inline">\(A\)</span>. En notant <span class="math inline">\(P\)</span> la matrice de passage de la base canonique de <span class="math inline">\(\mathcal{M}_{n,1}(\mathbb{K})\)</span> à <span class="math inline">\(\mathcal{B}\)</span> (c’est à dire la matrice dont les colonnes sont <span class="math inline">\(u_1,\dots,u_{n}\)</span>), la formule de changement de base donne alors :</p>
 <p><span class="math display">\[
     P^{-1}AP = P^{-1}\mathcal{M}_{\mathcal{B}_{\text{can}}}(f_{A})P = \mathcal{M}_{\mathcal{B}}(f)=
 \begin{array}{cccc}
@@ -1213,7 +1213,7 @@ Note&nbsp;5.13: Cas d’une matrice diagonalisable
 </section>
 <section id="suites-récurrentes-linéaires-dordre-2-à-coefficients-constantes" class="level3" data-number="5.5.3">
 <h3 data-number="5.5.3" class="anchored" data-anchor-id="suites-récurrentes-linéaires-dordre-2-à-coefficients-constantes"><span class="header-section-number">5.5.3</span> Suites récurrentes linéaires d’ordre <span class="math inline">\(2\)</span> à coefficients constantes</h3>
-<p>On donne dans cette sous section un exemple d’application des suites géométriques matricielles, très fréquent en pratique : les suites récurrentes linéaires d’ordre <span class="math inline">\(2\)</span> à coefficients constant.</p>
+<p>On donne dans cette sous-section un exemple d’application des suites géométriques matricielles, très fréquent en pratique : les suites récurrentes linéaires d’ordre <span class="math inline">\(2\)</span> à coefficients constant.</p>
 <div id="thm-complexe" class="theorem">
 <p><span class="theorem-title"><strong>Théorème 5.7 (Cas complexe)</strong></span> Soient <span class="math inline">\(a,b \in \mathbb{C}\)</span>. L’ensemble <span class="math inline">\(\mathcal{F}\)</span> des suites <span class="math inline">\((u_{n})_{n
 \in \mathbb{N}} \in \mathbb{C}^{\mathbb{N}}\)</span> vérifiant la relation de récurrence</p>
@@ -1360,7 +1360,7 @@ Note&nbsp;5.15
     \end{pmatrix}
 \]</span></p>
 <ol start="2" type="1">
-<li>Déterminer les sous espaces propres réels, puis complexes de <span class="math inline">\(J\)</span>.</li>
+<li>Déterminer les sous-espaces propres réels, puis complexes de <span class="math inline">\(J\)</span>.</li>
 </ol>
 </div>
 <div id="exr-operateur-legendre" class="theorem exercise">
@@ -1378,7 +1378,7 @@ Note&nbsp;5.15
 <p><span class="theorem-title"><strong>Exercice 5.4</strong></span> (Le cas de la valeur propre <span class="math inline">\(0\)</span>).</p>
 <p>Soit <span class="math inline">\(f\)</span> un endomorphisme de <span class="math inline">\(E\)</span>, supposé de dimension finie.</p>
 <ol type="1">
-<li><p>Montrer que <span class="math inline">\(0\)</span> est valeur propre de <span class="math inline">\(f\)</span> ssi <span class="math inline">\(f\)</span> n’est pas bijective. Quel est alors le nom usuel du sous espace propre <span class="math inline">\(E_{0}(f)\)</span> ?</p></li>
+<li><p>Montrer que <span class="math inline">\(0\)</span> est valeur propre de <span class="math inline">\(f\)</span> ssi <span class="math inline">\(f\)</span> n’est pas bijective. Quel est alors le nom usuel du sous-espace propre <span class="math inline">\(E_{0}(f)\)</span> ?</p></li>
 <li><p>Quelle est la version matricielle de ce résultat ?</p></li>
 </ol>
 </div>
@@ -1511,7 +1511,7 @@ e_{i-1}\)</span> si <span class="math inline">\(i\in\{2,\dots,n\}\)</span> et <s
 <p><span class="theorem-title"><strong>Exercice 5.15 (<span class="math inline">\(\star\)</span>)</strong></span> (Vecteurs propres et droites stables). Soit <span class="math inline">\(f\in\mathcal{L}(E)\)</span> et <span class="math inline">\(v\)</span> un élément non-nul de <span class="math inline">\(E\)</span>. Montrer que <span class="math inline">\(v\)</span> est un vecteur propre de <span class="math inline">\(f\)</span> ssi la droite vectorielle engendrée par <span class="math inline">\(v\)</span> est stable par <span class="math inline">\(f\)</span>.</p>
 </div>
 <div id="exr-com" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercice 5.16 (<span class="math inline">\(\star\)</span>)</strong></span> (Stabilité des sous espaces propres d’endomorphismes commutant). Soient <span class="math inline">\(f\)</span> et <span class="math inline">\(g\)</span> deux endomorphismes de <span class="math inline">\(E\)</span> qui commutent. Montrer que les sous-espaces propres de <span class="math inline">\(f\)</span> sont stables par <span class="math inline">\(g\)</span>, et réciproquement.</p>
+<p><span class="theorem-title"><strong>Exercice 5.16 (<span class="math inline">\(\star\)</span>)</strong></span> (Stabilité des sous-espaces propres d’endomorphismes commutant). Soient <span class="math inline">\(f\)</span> et <span class="math inline">\(g\)</span> deux endomorphismes de <span class="math inline">\(E\)</span> qui commutent. Montrer que les sous-espaces propres de <span class="math inline">\(f\)</span> sont stables par <span class="math inline">\(g\)</span>, et réciproquement.</p>
 </div>
 <div id="exr-05-commute" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercice 5.17 (<span class="math inline">\(\star\)</span>)</strong></span> (Diagonalisation simultanée). Soit <span class="math inline">\(f\)</span> et <span class="math inline">\(g\)</span> deux endomorphismes qui commutent. On suppose que <span class="math inline">\(f\)</span> est diagonalisable et que <span class="math inline">\(f\)</span> possède des valeurs propres deux à deux distinctes. En utilisant les <a href="#exr-05-stable" class="quarto-xref">Exercice&nbsp;<span>5.15</span></a> et <a href="#exr-05-commute" class="quarto-xref">Exercice&nbsp;<span>5.17</span></a>, montrer que <span class="math inline">\(g\)</span> est diagonalisable, et que toute base de diagonalisation de <span class="math inline">\(f\)</span> est également une base de diagonalisation de <span class="math inline">\(g\)</span>.</p>
