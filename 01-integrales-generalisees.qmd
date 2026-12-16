@@ -29,6 +29,8 @@ L'énoncé moderne correspondant est le suivant:
 
 ::: {#def-somme-riemann}
 
+#### Sommes de Riemann
+
 Soit $f:[a,b] \to \mathbb{R}$ une fonction continue sur $[a,b]$, avec $a,b \in
 \mathbb{R}$, $a \leqslant b$. Pour tout $n \geqslant 1$, on définit les
 **sommes de Riemann**
@@ -44,7 +46,7 @@ $$
 $$
 
 Alors les suites $(U_{n})$ et $(V_{n})$ convergent vers une limite commune
-appelée intégrale de $f$ sur $[a,b]$ et notée $\int_a^b f(t)dt$.
+appelée **intégrale** de $f$ sur $[a,b]$ et notée $\int_a^b f(t)dt$.
 :::
 
 On peut montrer alors que la fonction $x \mapsto \int_a^x f(t)dt$ est une
@@ -90,6 +92,8 @@ d'extrémités $a,b \in \mathbb{R}\cup \left\{ \pm \infty\right\}$, avec $a
 ### Intégrales généralisées
 
 ::: {#def-integrale-generalisee}
+
+#### Intégrale généralisée
 
 Soit $f:I \to \mathbb{K}$ une fonction *continue* sur $I$ et $\alpha$ une
 extrémité de $I$. On dit que l'intégrale de $f$ sur $I$ est **généralisée en
@@ -147,6 +151,8 @@ Jusqu'à présent, on s'est seulement entendu sur le sens de la phrase
 *convergence*.
 
 ::: {#def-cv-integrale-intervalle-semi-ouvert} 
+
+#### Intégrale convergente sur un intervalle semi-ouvert
 
 Soit $f:[a,b[ \to \mathbb{K}$ une fonction continue. On dit que l'intégrale de
 $f$ sur $[a,b[$ **converge** si l'intégrale partielle
@@ -298,7 +304,7 @@ Donc l'intégrale $\int_{0}^{1}\frac{dx}{x^{2}}$ diverge.
 On vient d'associer à certaines intégrales une valeur numérique. On va donc
 pouvoir commencer à *calculer* avec des intégrales généralisées. Ce point sera
 abordé plus en détail dans la @sec-01-calculer mais nous énonçons dès maintenant la
-*relation de Chasles*, attendue de toute théorie satisfaisante de
+**relation de Chasles**, attendue de toute théorie satisfaisante de
 l'intégration. 
 
 ::: {#prp-Chasles-semi-ouvert-droite}
@@ -329,8 +335,10 @@ suggère la définition suivante dans le cas d'un intervalle ouvert.
 
 ::: {#def-cv-intervalle-ouvert}
 
+#### Intégrale convergente sur un intervalle ouvert
+
 Soit $f:]a,b[ \to \mathbb{K}$ une fonction continue. On dit que l'intégrale de
-$f$ sur $]a,b[$ **converge** si elle converge **en $\boldsymbol{a}$** *et* en
+$f$ sur $]a,b[$ **converge** si elle converge **en $\boldsymbol{a}$** *et*
 **en $\boldsymbol{b}$**, c.-à.d s'il existe un  réel $c \in ]a,b[$, tel que les *deux*
 intégrales $\int_{a}^{c}f(t)dt$ et $\int_{c}^{b}f(t)dt$ convergent. On pose
 alors
@@ -410,6 +418,8 @@ point". La @prp-integrale-faussement-generalisee montre que c'est effectivement
 le cas.
 
 ::: {#def-faussement-generalisee}
+
+#### Intégrale faussement généralisée
 
 Soit $f:I \to \mathbb{K}$ une fonction continue et $\alpha$ une extrémité
 ouverte de $I$. On dit que l'intégrale de $f$ sur $I$ est  **faussement
@@ -588,6 +598,8 @@ alterne. La notion d'intégrales *absolument convergentes* et de fonctions
 
 ::: {#def-integrale-absolument-convergente}
 
+#### Intégrale absolument convergente
+
 On dit que l'intégrale de $f$ sur $I$ est **absolument convergente** si l'intégrale
 de $|f|$ sur $I$ converge.
 
@@ -645,6 +657,8 @@ Une fonction dont l'intégrale sur $I$ est absolument convergente est dite
 *intégrable* sur $I$.
 
 ::: {#def-fonction-integrable}
+
+#### Fonction intégrable
 
 On dit qu'une fonction continue $f:I \to \mathbb{K}$ est **intégrable** sur $I$
 si l'intégrale de $f$ sur $I$ est absolument convergente. 

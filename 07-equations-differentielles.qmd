@@ -7,6 +7,8 @@ intervalle non vide de $\mathbb{R}$.
 
 ::: {#def-edl1}
 
+#### Équation différentielle linéaire d'ordre $1$
+
 On appelle **équation différentielle linéaire d'ordre $1$** une équation de la
 forme
 
@@ -14,7 +16,7 @@ $$\label{E1}
 \forall t \in I,\quad y'(t) + a(t)y(t) = b(t) \tag{E1}
 $$
 
-La fonction $t \mapsto a(t)$ s'appelle le *coefficient* de l'équation et $t \mapsto b(t)$ s'appelle le *second membre*. La fonction $t \mapsto y(t)$ est l'*inconnue*. 
+La fonction $t \mapsto a(t)$ s'appelle le **coefficient** de l'équation et $t \mapsto b(t)$ s'appelle le **second membre**. La fonction $t \mapsto y(t)$ est l'**inconnue**. 
 
 :::
 
@@ -39,6 +41,8 @@ représentent la même équation différentielle.
 
 ::: {#def-solution-ordre-1}
 
+#### Solution d'une équation différentielle linéaire d'ordre $1$
+
 Une **solution** de \eqref{E1} est une fonction $y:I \to \mathbb{K}$ *dérivable*,
 telle que 
 
@@ -62,6 +66,8 @@ $C^{1}$ sur $I$ i.e. que $y$ est de classe $C^{2}$ sur $I$, etc.
 
 :::
 ::: {#def-h1}
+
+#### Équation homogène associée
 
 L'**équation homogène** associée à l'équation \eqref{E1} est l'équation différentielle
 
@@ -227,7 +233,7 @@ souvent à des calculs plus compliqués.
 
 #### Méthode de variation de la constante
 
-La *méthode de variation de la constante* consiste à chercher une solution
+La **méthode de variation de la constante** consiste à chercher une solution
 particulière de l'équation \eqref{E1} *sous la forme* $y(t) = z(t)e^{-A(t)}$,
 où $z$ est une fonction dérivable sur $I$.
 
@@ -308,7 +314,7 @@ condition initiale permet alors de déterminer uniquement la solution ; c'est le
 #### Théorème de Cauchy-Lipschitz
 
 Si $a$ et $b$ sont continues sur $I$ alors, pour tout $t_0 \in I$ et
-$y_0 \in \mathbb{K}$, le *problème de Cauchy*
+$y_0 \in \mathbb{K}$, le **problème de Cauchy**
 
 $$\label{P1}\tag{P1}
 \begin{cases}
@@ -322,6 +328,8 @@ admet une unique solution sur $I$.
 :::
 
 ::: {#def-courbe-integrale}
+
+#### Courbe intégrale
 
 Le graphe d'une solution de \eqref{E1} s'appelle une **courbe intégrale** de
 \eqref{E1}.
@@ -349,6 +357,8 @@ du demi-plan $t>0$ passe une unique courbe intégrale.
 ## Systèmes différentiels linéaires homogènes à coefficients constants {#sec-07-systemes}
 
 ::: {#def-systeme}
+
+#### Système différentiel linéaire homogène à coefficients constants
 
 Un **système différentiel linéaire homogène à coefficients constants** est un
 système du type
@@ -663,6 +673,8 @@ $$
 
 ::: {#def-edl2}
 
+#### Équation différentielle linéaire d'ordre $2$
+
 Une **équation différentielle linéaire d'ordre $2$** est une équation de la
 forme
 
@@ -675,6 +687,8 @@ où $a$, $b$ et $c$ sont des fonctions de $I$ dans $\mathbb{K}$.
 :::
 
 ::: {#def-h2}
+
+#### Équation homogène associée
 
 L'**équation homogène** associée à (E2) est l'équation
 
@@ -689,7 +703,7 @@ $$
 #### Théorème de Cauchy-Lipschitz
 
 Si les fonctions $a$, $b$ et $c$ sont continues sur $I$ alors, pour tout
-$t_0 \in I$ et pour tout $y_0, v_0 \in \mathbb{K}$, le *problème de Cauchy*
+$t_0 \in I$ et pour tout $y_0, v_0 \in \mathbb{K}$, le **problème de Cauchy**
 
 $$
 \begin{cases}

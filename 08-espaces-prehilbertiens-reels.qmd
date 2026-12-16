@@ -8,16 +8,16 @@ Dans ce chapitre, $E$ désigne un $\mathbb{R}$-espace vectoriel.
 
 #### Produit scalaire
 
-Un *produit scalaire* sur $E$ est une application
+Un **produit scalaire** sur $E$ est une application
 $\varphi : E \times E \to \mathbb{R}$ qui vérifie les propriétés suivantes :
 
-1. Pour tout $u,v \in E$, $\varphi(u,v) = \varphi(v,u)$ *(symétrie)*,
+1. Pour tout $u,v \in E$, $\varphi(u,v) = \varphi(v,u)$, **(symétrie)**
 
-2. $\varphi$ est linéaire par rapport à sa première variable, et par rapport
-   à sa deuxième variable *(bilinéarité)*,
+2. $\varphi$ est linéaire par rapport à chacune de ses variables,
+   **(bilinéarité)**
 
 3. Pour tout $v \in E$, on a $\varphi(v,v) \geqslant 0$, avec égalité si et
-   seulement si $v = 0_E$ *(défini positif)*.
+   seulement si $v = 0_E$. **(défini positif)**
 
 :::
 
@@ -26,10 +26,10 @@ $\varphi : E \times E \to \mathbb{R}$ qui vérifie les propriétés suivantes :
 #### Notations
 
 On note souvent $\langle u, v \rangle$ ou $u \cdot v$ le produit scalaire de
-$u$ et de $v$. Avec cette dernière notation, les deux premières propriétés d'un produit
-scalaire sont plus communément appelées *commutativité* et *distributivité* ;
-elles indiquent bien que l'on *calcule* avec un produit scalaire comme l'on
-calcule avec le produit usuel des réels.
+$u$ et de $v$. Avec cette dernière notation, les deux premières propriétés d'un
+produit scalaire sont plus communément appelées **commutativité** et
+**distributivité** ; elles indiquent bien que l'on *calcule* avec un produit
+scalaire comme l'on calcule avec le produit usuel des réels.
 
 :::
 
@@ -38,18 +38,18 @@ calcule avec le produit usuel des réels.
 
 #### Produit scalaire euclidien sur $\mathbb{R}^{n}$
 
-Le produit scalaire le plus important est le produit scalaire *euclidien* ou
-*canonique* usuel
+Le produit scalaire le plus important est le produit scalaire **euclidien** ou
+**canonique** usuel
 sur $\mathbb{R}^{n}$ :
 
 $$
-    \forall x,y \in \mathbb{R}^{n},\ \langle x,y\rangle = \sum_{i=1}^{n}x_{i}y_{i}.
+    \forall u,v \in \mathbb{R}^{n},\ \langle u,v\rangle = \sum_{i=1}^{n}u_{i}v_{i}.
 $$
 
 Pour $n=2$, on dispose de la formule bien connue 
 
 $$
-    \langle x,y \rangle = \lVert x \rVert \cdot \lVert y \rVert \cos
+    \langle u,v \rangle = \lVert u \rVert \cdot \lVert v \rVert \cos
     \theta,
 $$
 
@@ -66,8 +66,8 @@ Produit scalaire dans le plan.
 
 :::
 
-Il existe de nombreux autres produits scalaires sur $\mathbb{R}^{n}$, et sur des
-espaces vectoriels plus abstraits. L'aspect défini positif de ceux-ci est
+Il existe de nombreux autres produits scalaires sur $\mathbb{R}^{n}$, et sur
+des espaces vectoriels plus abstraits. L'aspect défini positif de ceux-ci est
 toujours basé sur l'un des deux résultats suivants.
 
 ::: {#prp-ps}
@@ -75,12 +75,11 @@ toujours basé sur l'un des deux résultats suivants.
 #### La somme et l'intégrale sont définies positives
 
 1. Une somme (finie ou non) de termes *positifs ou nuls* est positive, et elle
-   est nulle ssi chaque
-   terme de la somme est nul,
+   est nulle ssi chaque terme de la somme est nul,
 
 2. l'intégrale (classique ou généralisée) sur un intervalle $I$ d'une fonction
-   $f$ *positive ou nulle* et *continue* sur $I$ est positive ou nulle, et est nulle ssi $f$ est
-   identiquement nulle sur $I$.
+   $f$ *positive ou nulle* et *continue* sur $I$ est positive ou nulle, et est
+nulle ssi $f$ est identiquement nulle sur $I$.
 
 :::
 
@@ -95,7 +94,8 @@ Pour $P,Q \in \mathbb{R}[X]$, la fonction $t \mapsto P(t)Q(t)$ est continue sur
 le segment $[0,1]$, donc $\varphi(P,Q)$ est bien défini et est réel.
 
 1. *Symétrie.* Pour tout $P,Q \in \mathbb{R}[X]$, $\varphi(P,Q) = \int_0^1
-   P(t)Q(t)\,dt = \int_0^1 Q(t)P(t)\,dt = \varphi(Q,P)$. Donc $\varphi$ est symétrique. 
+   P(t)Q(t)\,dt = \int_0^1 Q(t)P(t)\,dt = \varphi(Q,P)$. Donc $\varphi$ est
+symétrique. 
 
 2. *Bilinéarité.* Pour $P,Q ,R\in \mathbb{R}[X]$ et
    $\lambda \in \mathbb{R}$, la linéarité de l'intégrale donne
@@ -107,14 +107,14 @@ le segment $[0,1]$, donc $\varphi(P,Q)$ est bien défini et est réel.
    = \lambda\, \varphi(P,R) + \varphi(Q,R).
    $$
 
-   Donc $\varphi$ est linéaire par rapport à sa première variable, donc bilinéaire par symétrie.
+   Donc $\varphi$ est linéaire par rapport à sa première variable, donc
+   bilinéaire par symétrie.
 
-3. *Caractère défini positif.* Soit $P \in \mathbb{R}[X]$. La fonction
-   $t \mapsto P(t)^2$ est continue et positive sur $[0,1]$, donc
-   $\varphi(P,P) = \int_0^1 P(t)^2\,dt \geqslant 0$. Si de plus
-   $\varphi(P,P) = 0$, alors d'après la @prp-ps, $P(t)^2 = 0$ pour tout
-   $t \in [0,1]$. Le polynôme $P$ possède alors une infinité de racines ; c'est
-   le polynôme nul.
+3. *Caractère défini positif.* Soit $P \in \mathbb{R}[X]$. La fonction $t
+   \mapsto P(t)^2$ est continue et positive sur $[0,1]$, donc $\varphi(P,P) =
+   \int_0^1 P(t)^2\,dt \geqslant 0$. Si de plus $\varphi(P,P) = 0$, alors
+d'après la @prp-ps, $P(t)^2 = 0$ pour tout $t \in [0,1]$. Le polynôme $P$
+possède alors une infinité de racines ; c'est le polynôme nul.
 
 Donc $\varphi$ définit bien un produit scalaire sur $\mathbb{R}[X]$.
 
@@ -123,6 +123,8 @@ Donc $\varphi$ définit bien un produit scalaire sur $\mathbb{R}[X]$.
 :::
 
 ::: {#def-espace-prehilbertien}
+
+#### Espace préhilbertien réel, espace euclidien
 
 Un **espace préhilbertien réel** est un couple $(E,\varphi)$ où $E$ est un
 $\mathbb{R}$-espace vectoriel et $\varphi$ est un produit scalaire sur $E$.
@@ -133,7 +135,10 @@ Un **espace euclidien** est un espace préhilbertien réel de dimension finie.
 
 ::: {#def-norme}
 
-Soit $(E,\varphi)$ un espace préhilbertien réel. La **norme** (associée au produit scalaire $\varphi$) d'un vecteur $v \in E$ est la quantité 
+#### Norme
+
+Soit $(E,\varphi)$ un espace préhilbertien réel. La **norme** (associée au
+produit scalaire $\varphi$) d'un vecteur $v \in E$ est la quantité 
 
 $$\lVert v \rVert = \sqrt{\varphi(v,v)}.$$
 
@@ -141,7 +146,8 @@ $$\lVert v \rVert = \sqrt{\varphi(v,v)}.$$
 
 ::: {#rem-norme-euclidienne}
 
-La norme d'un vecteur $v$ généralise la notion de *longueur* : pour le produit scalaire euclidien classique du plan, on retrouve la formule usuelle 
+La norme d'un vecteur $v$ généralise la notion de *longueur* : pour le produit
+scalaire euclidien classique du plan, on retrouve la formule usuelle 
 
 $$
     \lVert (x_1,x_2)\lVert = \sqrt{x_1^{2}+x_{2}^{2}}.
@@ -160,10 +166,12 @@ $$
     |\langle u,v \rangle| = \lVert u \rVert \cdot \lVert v \rVert|\cos \theta| \leqslant \lVert u \rVert \cdot \lVert v \rVert,
 $$
 
-avec égalité ssi $|\cos \theta =1|$ i.e. ssi $u$ est $v$ sont *colinéaires*.
+avec égalité ssi $|\cos \theta| = 1$ i.e. ssi $u$ et $v$ sont *colinéaires*.
 
-Cette propriété semble découler de la *formule* donnant le produit scalaire
-de $u$ et de $v$ ; il n'en est rien. Elle résulte en fait uniquement de la *symétrie*, de la *bilinéarité* et de l'aspect *défini positif* d'un produit scalaire. Il en sera de même de toutes les propriétés des produits scalaires.
+Cette propriété semble découler de la *formule* donnant le produit scalaire de
+$u$ et de $v$ ; il n'en est rien. Elle résulte en fait uniquement de la
+*symétrie*, de la *bilinéarité* et de l'aspect *défini positif* d'un produit
+scalaire. Il en sera de même de toutes les propriétés des produits scalaires.
 
 :::
 
@@ -171,8 +179,8 @@ de $u$ et de $v$ ; il n'en est rien. Elle résulte en fait uniquement de la *sym
 
 #### Inégalité de Cauchy-Schwarz
 
-Soit $(E,\varphi)$ un espace préhilbertien réel, de norme associée $\lVert \cdot
-\rVert$. Pour tout $u,v \in E$, on a
+Soit $(E,\varphi)$ un espace préhilbertien réel, de norme associée $\lVert
+\cdot \rVert$. Pour tout $u,v \in E$, on a
 
 $$|\varphi(u,v)| \leqslant \lVert u \rVert \cdot \lVert v \rVert,$$
 
@@ -194,11 +202,13 @@ Alors
 
 3. pour tout $u,v \in E$,
    $\lVert u+v \rVert \leqslant \lVert u \rVert + \lVert v \rVert$
-   *(inégalité triangulaire, ou de Minkowski)*.
+   **(inégalité triangulaire, ou de Minkowski)**.
 
 :::
 
 ::: {#def-distance}
+
+#### Distance entre deux vecteurs
 
 Si $u,v \in E$, la **distance** entre $u$ et $v$ est la quantité
 $d(u,v) = \lVert u - v \rVert$.
@@ -211,7 +221,9 @@ $d(u,v) = \lVert u - v \rVert$.
 
 ![](./tikz/svg/08-3b.svg)
 
-Distance entre deux vecteurs. Lorsqu'on parle de distance entre $u$ et $v$, il est plus clair de ne pas représenter l'origine, et de voir $u$ et $v$ comme des « points ».
+Distance entre deux vecteurs. Lorsqu'on parle de distance entre $u$ et $v$, il
+est plus clair de ne pas représenter l'origine, et de voir $u$ et $v$ comme des
+« points ».
 
 :::
 
@@ -233,17 +245,15 @@ $$
 
 #### Propriété de la distance
 
-Soit $(E,\varphi)$ un espace préhilbertien réel, de distance associée $d$. Alors
+Soit $(E,\varphi)$ un espace préhilbertien réel, de distance associée $d$.
+Alors
 
 1. pour tout $u,v \in E$, $d(u,v)=d(v,u)$,
 
 2. pour tout $u, v \in E$, $d(u,v)=0 \Longleftrightarrow u=v$,
 
-3. pour tout $u,v,w \in E$,
-
-   $$
-    d(u,v) \leqslant d(u,w)+ d(w,v).
-   $$
+3. pour tout $u,v,w \in E$, $d(u,v) \leqslant d(u,w)+ d(w,v)$
+   **(inégalité triangulaire)**.
 
 ::: {#fig-08-inegalite-triangulaire}
 
@@ -261,6 +271,8 @@ Inégalité triangulaire.
 
 ::: {#def-vecteurs-orthogonaux}
 
+#### Vecteurs orthogonaux
+
 Deux vecteurs $u,v \in E$ sont **orthogonaux** si et seulement si
 $\langle u,v \rangle = 0$. On note alors $u \perp v$.
 
@@ -277,6 +289,8 @@ $$\lVert u+v \rVert^2 = \lVert u \rVert^2 + \lVert v \rVert^2.$$
 :::
 
 ::: {#def-sev-orthogonaux}
+
+#### Sous-espaces orthogonaux
 
 Deux sous-espaces vectoriels $F$ et $G$ de $E$ sont **orthogonaux** si et
 seulement si pour tout $u \in F$ et $v \in G$, on a $\langle u,v \rangle = 0$.
@@ -304,7 +318,8 @@ $\mathbb{R}^{3}$.
 
 #### Somme directe et orthogonalité
 
-Si $F \perp G$, la somme $F+G$ est nécessairement directe i.e.  $F \cap G = \{0_E\}$.
+Si $F \perp G$, la somme $F+G$ est nécessairement directe i.e.  $F \cap G =
+\{0_E\}$.
 
 :::
 
@@ -325,8 +340,10 @@ Deux plans de l'espace ne sont jamais orthogonaux.
 
 ::: {#def-orthogonal-sev}
 
-Soit $F$ un sous-espace vectoriel de $E$. L'**orthogonal** de $F$, noté $F^{\perp}$,
-est l'ensemble
+#### Orthogonal d'un sous-espace vectoriel
+
+Soit $F$ un sous-espace vectoriel de $E$. L'**orthogonal** de $F$, noté
+$F^{\perp}$, est l'ensemble
 
 $$F^{\perp} = \{ v \in E \mid \forall u \in F,\ \langle u,v \rangle = 0 \}.$$
 
@@ -355,7 +372,8 @@ Soit $F$ un sous-espace vectoriel de $(E,\varphi)$. Alors
 
 ![](./tikz/svg/08-7.svg)
 
-L'orthogonal de $F$ est le plus grand sous-espace vectoriel orthogonal à $F$ (au sens de l'inclusion).
+L'orthogonal de $F$ est le plus grand sous-espace vectoriel orthogonal à $F$
+(au sens de l'inclusion).
 
 :::
 
@@ -393,7 +411,7 @@ Orthogonal de la droite $D = \operatorname{Vect}(n)$.
 
 #### Somme directe 
 
-Si $F$ est un sous esapce vectoriel de *dimendion finie* de $(E,\varphi)$,
+Si $F$ est un sous-espace vectoriel de *dimension finie* de $(E,\varphi)$,
 alors 
 
 $$
@@ -431,7 +449,8 @@ vectoriel $F$ de $E$, on a $F = (F^{\perp})^{\perp}$.
 
 ::: {#rem-cas-general}
 
-Dans le cas général, on dispose seulement de l'inclusion $F \subset (F^{\perp})^{\perp}$. 
+Dans le cas général, on dispose seulement de l'inclusion $F \subset
+(F^{\perp})^{\perp}$. 
 
 :::
 
@@ -442,10 +461,11 @@ Dans le cas général, on dispose seulement de l'inclusion $F \subset (F^{\perp}
 
 ::: {#def-projection-orthogonale}
 
-#### Projection orthogonale sur un sous-esapce de dimension finie
+#### Projection orthogonale sur un sous-espace de dimension finie
 
-Soit $F$ un sous-esapce vectoriel de *dimension finie* de $(E,\varphi)$. Le
-projecteur orthogonal sur $F$ est le projecteur sur $F$ parallèlement à $F^{\perp}$.
+Soit $F$ un sous-espace vectoriel de *dimension finie* de $(E,\varphi)$. Le
+**projecteur orthogonal sur $F$** est le projecteur sur $F$ parallèlement à
+$F^{\perp}$.
 
 ::: {#fig-08-projection-orthogonale}
 
@@ -477,28 +497,29 @@ Lien entre $p$ et $q$ : $u - p(u) = q(u)$.
 
 #### Projecteur orthogonal
 
-Un projecteur $p$ de $(E,\varphi)$ est un projecteur orthogonal si
+Un projecteur $p$ de $(E,\varphi)$ est un **projecteur orthogonal** si
 $\operatorname{im} p \perp \ker p$.
 
 :::
 
 ::: {#rem-projecteur-ortho}
 
-Un projecteur orthogonal est donc un projeteur dont les sous-espaces propres
+Un projecteur orthogonal est donc un projecteur dont les sous-espaces propres
 $E_{0}(p)= \ker p$ et $E_{1}(p) = \operatorname{im} p$ sont *orthogonaux*. On a
 alors $\operatorname{im}(p) = \ker(p)^{\perp}$ et $p$ est le *projecteur
 orthogonal* sur $\operatorname{im}(p)$.
 
 :::
 
-Les projecteurs orthogonaux sont important car ils permettent de calculer des distances, et donc de résoudre des problèmes d'*optimisatoin*. 
+Les projecteurs orthogonaux sont importants car ils permettent de calculer des
+distances, et donc de résoudre des problèmes d'*optimisation*.
 
 ::: {#def-distance-sev}
 
 #### Distance à un sous-espace vectoriel de dimension finie
 
 Soit $F$ un sous-espace vectoriel de *dimension finie* de $(E,\varphi)$ et $v
-\in E$. La *distance* de $v$ à $F$ est le scalaire
+\in E$. La **distance** de $v$ à $F$ est le scalaire
 
 $$
     d(v,F) = \inf_{u \in F} d(u,v) = \inf_{u \in F} \lVert u-v \lVert.
@@ -533,9 +554,9 @@ $$
    \forall f,g \in E,\ \langle f,g \rangle = \int_{0}^{\pi} f(t)g(t)dt.
 $$
 
-Puisque $\sqrt{\int_{0}^{\pi}(\sin t - a - bt - ct^{2})^{2}dt}= \lVert \sin - P \rVert$ avec
-$P(t)=a+bt+ct^{2}$. Il s'agit donc de calculer $d(\sin,F)$ avec $F =
-\operatorname{Vect}(t \mapsto 1,\ t \mapsto t, t \mapsto t^{2})$.
+Puisque $\sqrt{\int_{0}^{\pi}(\sin t - a - bt - ct^{2})^{2}dt}= \lVert \sin - P
+\rVert$ avec $P(t)=a+bt+ct^{2}$. Il s'agit donc de calculer $d(\sin,F)$ avec $F
+= \operatorname{Vect}(t \mapsto 1,\ t \mapsto t, t \mapsto t^{2})$.
 
 :::
 :::
@@ -549,7 +570,8 @@ projeté orthogonal.
 
 Soit $F$ un sous-espace vectoriel de dimension *finie* de $(E,\varphi)$ et $v
 \in E$. Alors l'$\inf$ définissant la distance de $v$ à $F$ est un $\min$,
-atteint en un *unique* point qui est le projeté orthogonal $p(v)$ de $v$ sur $F$. 
+atteint en un *unique* point qui est le projeté orthogonal $p(v)$ de $v$ sur
+$F$. 
 
 ::: {#fig-08-theoreme-projection}
 
@@ -714,10 +736,10 @@ plt.show()
 
 ### Familles orthogonales, orthonormées
 
-Les problèmes de projection orthogonales deviennent vite gourmands en calcul. Il
-peut donc être intéressant de construire des bases qui *facilitent les calculs*; c'est
-le principe des bases *orthonormées*. Celle-ci rendent trivial trois problèmes
-calculatoires importants:
+Les problèmes de projection orthogonales deviennent vite gourmands en calcul.
+Il peut donc être intéressant de construire des bases qui *facilitent les
+calculs*; c'est le principe des bases *orthonormées*. Celles-ci rendent
+triviaux trois problèmes calculatoires importants:
 
 - calculer les coordonnées d'un vecteur dans une base,
 - calculer des produits scalaires et des normes,
@@ -725,9 +747,11 @@ calculatoires importants:
 
 ::: {#def-famille-orthonormee}
 
+#### Famille orthogonale, famille orthonormée
+
 Une famille $\mathcal{F}$ de vecteurs de $E$ est **orthogonale** si ses
-éléments sont deux à deux orthogonaux. Elle est **orthonormée** si ses
-éléments sont de plus deux à deux *unitaires*, c'est-à-dire de norme $1$.
+éléments sont deux à deux orthogonaux. Elle est **orthonormée** si ses éléments
+sont de plus deux à deux **unitaires**, c'est-à-dire de norme $1$.
 
 :::
 
@@ -786,8 +810,9 @@ $v = v_1 \varepsilon_1 + \dots + v_n \varepsilon_n$, alors
 #### Projection en base orthonormée 
 
 Si $F$ est un sous-espace vectoriel de $E$ de dimension finie, et si
-$\mathcal{B} = (\varepsilon_1, \dots, \varepsilon_r)$ est une base *orthonormée*
-de $F$, alors le projeté orthogonal d'un vecteur $u \in E$ sur $F$ est
+$\mathcal{B} = (\varepsilon_1, \dots, \varepsilon_r)$ est une base
+*orthonormée* de $F$, alors le projeté orthogonal d'un vecteur $u \in E$ sur
+$F$ est
 
 $$ p(u)= \sum_{i=1}^r \langle u, \varepsilon_i \rangle \, \varepsilon_i.$$
 
@@ -818,15 +843,17 @@ $$\forall i \in \{1,\dots,n\},\quad
 
 #### Procédé de Gram-Schmidt
 
-Le procédé de Gram-Schmidt se résume simplement : l'itération consite à retirer
-au vecteur suivant sa projection orthogonale sur l'espace vectoriel engendré
-par les vecteurs précédent, puis à normer le résultat.
+Le procédé de Gram-Schmidt se résume simplement : l'itération consiste à
+retirer au vecteur suivant sa projection orthogonale sur l'espace vectoriel
+engendré par les vecteurs précédent, puis à normer le résultat.
 
 ::: {#fig-08-gram-schmidt}
 
 ![](./tikz/svg/08-13.svg)
 
-Procédé de Gram-Schmidt : on « redresse » le vecteur $e_{k+1}$ en lui retirant sa projection orthogonale sur $\operatorname{Vect}(\varepsilon_1,\dots,\varepsilon_k)$.
+Procédé de Gram-Schmidt : on « redresse » le vecteur $e_{k+1}$ en lui retirant
+sa projection orthogonale sur
+$\operatorname{Vect}(\varepsilon_1,\dots,\varepsilon_k)$.
 
 :::
 
@@ -841,12 +868,12 @@ $v = (2,1,1)$ à l'aide du procédé de Gram-Schmidt.
 
 On munit $\mathbb{R}^{3}$ de son produit scalaire canonique.
 
-1. *Etape 1: normer $u$.* On a $\lVert u \rVert = \sqrt{2}$, donc
+1. *Étape 1 : normer $u$.* On a $\lVert u \rVert = \sqrt{2}$, donc
    $$\varepsilon_1 = \frac{u}{\lVert u \rVert} = \frac{1}{\sqrt{2}}(1,-1,0).$$
 
-2. *Etape 2:* On retire à $v$ sa projection orthogonale sur
-   $\operatorname{Vect}(\varepsilon_1)$. Comme
-   $\langle v, \varepsilon_1 \rangle = \frac{2-1}{\sqrt{2}} = \frac{1}{\sqrt{2}}$, on obtient
+2. *Étape 2 :* On retire à $v$ sa projection orthogonale sur
+   $\operatorname{Vect}(\varepsilon_1)$. Comme $\langle v, \varepsilon_1
+   \rangle = \frac{2-1}{\sqrt{2}} = \frac{1}{\sqrt{2}}$, on obtient
 
    $$
    \varepsilon_2^{*} = v - \langle v, \varepsilon_1 \rangle\, \varepsilon_1
@@ -862,8 +889,9 @@ On munit $\mathbb{R}^{3}$ de son produit scalaire canonique.
    = \frac{1}{\sqrt{22}}(3,3,2).
    $$
 
-La famille $\left(\frac{1}{\sqrt{2}}(1,-1,0),\ \frac{1}{\sqrt{22}}(3,3,2)\right)$
-est orthonormée et engendre le même plan que $(u,v)$.
+La famille $\left(\frac{1}{\sqrt{2}}(1,-1,0),\
+\frac{1}{\sqrt{22}}(3,3,2)\right)$ est orthonormée et engendre le même plan que
+$(u,v)$.
 
 :::
 

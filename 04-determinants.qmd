@@ -23,6 +23,8 @@ l'objectif en TSI.
 
 ::: {#def-determinant}
 
+#### Déterminant d'une matrice
+
 Il existe une unique application $\det :\mathcal{M}_{n}(\mathbb{K}) \to
 \mathbb{K}$, appelée **déterminant**, telle que :
 
@@ -360,6 +362,8 @@ Deux matrices semblables ont même déterminant.
 
 ::: {#def-determinant-endomorphisme}
 
+#### Déterminant d'un endomorphisme
+
 Soit $E$ un espace vectoriel de dimension finie et $f \in \mathcal{L}(E)$. Le
 **déterminant** de $f$, noté $\det f$, est le déterminant de n'importe quelle
 matrice représentant $f$ dans une base $\mathcal{B}$ de $E$.
@@ -390,6 +394,8 @@ base permet de se ramener à des tableaux de nombres (des matrices). On
 l'utilise pour définir le déterminant d'une famille de vecteurs. 
 
 ::: {#def-famille}
+
+#### Déterminant d'une famille de vecteurs dans une base
 
 Soit $E$ un $\mathbb{K}$-espace vectoriel de dimension finie $n$ et
 $\mathcal{B}$ une base de $E$. Soient $(v_{1},\dots,v_{n})$ une famille de $n$

@@ -32,6 +32,8 @@ possible.
 
 ::: {#def-matrice}
 
+#### Matrice d'un endomorphisme dans une base
+
 Soit $\mathcal{B}=(e_{1},\dots,e_{n})$ une base de $E$ et $f \in
 \mathcal{L}(E)$. La **matrice de $f$ dans la base $\mathcal{B}$** est la
 matrice dont les colonnes sont constituées de *coordonnées* des images
@@ -51,6 +53,8 @@ $$
 :::
 
 ::: {#def-matrice-passage}
+
+#### Matrice de passage
 
 Soit $\mathcal{B}=(e_1,\dots,e_n)$ et
 $\mathcal{B}'=(\varepsilon_1,\dots,\varepsilon_n)$ deux bases de $E$. La
@@ -108,6 +112,8 @@ $\mathcal{M}_{\mathcal{B}'}(f)$ motive la définition suivante :
 
 ::: {#def-matrice-semblable}
 
+#### Matrices semblables
+
 Deux matrices $A,B \in \mathcal{M}_{n}(\mathbb{K})$ sont dites **semblables**
 s'il existe une matrice inversible $P \in \operatorname{GL}_{n}(\mathbb{K})$
 telle que 
@@ -131,12 +137,12 @@ propriétés communes à l'*endomorphisme* sous-jacent
 
 La relation d'équivalence est 
 
-1. *réflexive* ; $A$ est semblable à elle même,
+1. **réflexive** ; $A$ est semblable à elle même,
 
-2. *symétrique* ; si $A$ est semblable à $B$, alors $B$ est semblable à $A$ et
+2. **symétrique** ; si $A$ est semblable à $B$, alors $B$ est semblable à $A$ et
    réciproquement,
 
-3. *transitive* ; si $A$ est semblable à $B$ est si $B$ est semblable à $C$,
+3. **transitive** ; si $A$ est semblable à $B$ et si $B$ est semblable à $C$,
    alors $A$ est semblable à $C$.
 
 :::
@@ -146,6 +152,8 @@ réciproquement se poser la question suivante : existe-t-il un endomorphisme
 *naturel* dont la matrice serait $A$ ? La réponse est positive, et d'usage constant :
 
 ::: {#def-endomorphisme-canoniquement-associe}
+
+#### Endomorphisme canoniquement associé à une matrice
 
 Soit $A \in \mathcal{M}_{n}(\mathbb{K})$. L'endomorphisme **canoniquement
 associé à $A$** est l'endomorphisme
@@ -186,8 +194,10 @@ $A$.
 
 ::: {#def-valeur-propre}
 
+#### Valeur propre
+
 Soit $f \in \mathcal{L}(E)$ et $\lambda \in \mathbb{K}$. On dit que $\lambda$
-est une **valeur propre** de $f$ s'il existe un vecteur *non nul* v de $E$ tel
+est une **valeur propre** de $f$ s'il existe un vecteur *non nul* $v$ de $E$ tel
 que $f(v) = \lambda v$.
 
 :::
@@ -203,6 +213,8 @@ elle, peut tout à fait être nulle.
 
 ::: {#def-vecteur-propre}
 
+#### Vecteur propre
+
 Soit $f \in \mathcal{L}(E)$. On dit que $v$ est un **vecteur propre** de $f$
 *associé* à la valeur propre $\lambda \in \mathbb{K}$ si 
 
@@ -214,15 +226,19 @@ Soit $f \in \mathcal{L}(E)$. On dit que $v$ est un **vecteur propre** de $f$
 
 ::: {#def-spectre}
 
+#### Spectre
+
 Le **spectre** d'un endomorphisme $f \in \mathcal{L}(E)$ est l'ensemble de ses
-valeurs propres. On ne note $\operatorname{Sp}f$.
+valeurs propres. On le note $\operatorname{Sp}f$.
 
 :::
 
 ::: {#def-sous-espace-propre}
 
-Soit $f \in \mathcal{L}(E)$ et $\lambda \in \operatorname{Sp}(f)$. Le **sous
-espace propre** associé à la valeur propre $\lambda$ est l'ensemble
+#### Sous-espace propre
+
+Soit $f \in \mathcal{L}(E)$ et $\lambda \in \operatorname{Sp}(f)$. Le **sous-espace
+propre** associé à la valeur propre $\lambda$ est l'ensemble
 
 $$
     E_{\lambda}(f) = \{v \in E,\ f(v) = \lambda v\} = \ker (f- \lambda
@@ -507,6 +523,8 @@ mathématicien norvégien Niels Henrik Abel, en 1824].
 
 ::: {#def-polynome-caracteristique-matrice}
 
+#### Polynôme caractéristique d'une matrice
+
 Soit $A \in \mathcal{M}_{n}(\mathbb{K})$. Le **polynôme caractéristique** de
 $A$ est le polynôme
 
@@ -612,6 +630,8 @@ Deux matrices semblables ont même polynôme caractéristique.
 
 ::: {#def-polynome-caractéristique-endomorphisme}
 
+#### Polynôme caractéristique d'un endomorphisme
+
 Le **polynôme caractéristique** d'un *endomorphisme* $f \in \mathcal{L}(E)$ est
 le polynôme caractéristique de n'importe quelle matrice représentant $f$ dans
 une base $\mathcal{B}$ de $E$. On le note $P_{f}(X)$.
@@ -665,6 +685,8 @@ $0$.
 
 
 ::: {#def-multiplicite}
+
+#### Ordre de multiplicité d'une valeur propre
 
 Si $\lambda\in \operatorname{Sp}f$, l'**ordre de multiplicité** de $\lambda$
 est l'ordre de multiplicité de $\lambda$ en tant que racine de $P_{f}(X)$ i.e.
@@ -806,9 +828,9 @@ caractéristique est $(X-1)(X-3)^{2}$.
 
 :::
 
-La multiplicité d'une valeur propre est de nature *algébrique* -- elle est
+La multiplicité d'une valeur propre est de nature **algébrique** -- elle est
 définie à l'aide d'un polynôme. On peut aussi lui associer une multiplicité
-*géométrique* égale à la dimension du sous-espace propre associé. La
+**géométrique** égale à la dimension du sous-espace propre associé. La
 proposition suivante stipule que la multiplicité géométrique est toujours
 inférieure à la multiplicité algébrique. Le cas d'égalité sera étudié en détail
 dans la section suivante.
@@ -839,6 +861,8 @@ une *droite vectorielle*.
 ### Le cas des endomorphismes
 
 ::: {#def-endomorphisme-diag}
+
+#### Endomorphisme diagonalisable
 
 Un endomorphisme $f \in \mathcal{L}(E)$ est **diagonalisable** s'il existe une
 base $\mathcal{B}$ de $E$ dans laquelle la matrice de $f$ est diagonale. Une
@@ -960,6 +984,8 @@ référence à l'endomorphisme canoniquement associé. On effectue ensuite le li
 entre matrices et endomorphismes (via la formule de changement de base.)
 
 ::: {#def-matrice-diag}
+
+#### Matrice diagonalisable
 
 Une matrice $A \in \mathcal{M}_{n}(\mathbb{K})$ est **diagonalisable** si $A$ est
 semblable à une matrice diagonale.
@@ -1126,6 +1152,8 @@ notamment de relier la trace et le déterminant d'une matrice à son spectre
 
 ::: {#def-endo-trig}
 
+#### Endomorphisme trigonalisable
+
 Un endomorphisme $f \in \mathcal{L}(E)$ est dit **trigonalisable** s'il existe
 une base $\mathcal{B}$ de $E$ dans laquelle la matrice de $f$ est triangulaire
 (supérieure). Une telle base s'appelle une **base de trigonalisation** de $f$.
@@ -1156,6 +1184,8 @@ caractéristique est scindé sur $\mathbb{K}$.
 ### Matrices trigonalisables
 
 ::: {#def-matrice-trig}
+
+#### Matrice trigonalisable
 
 Une matrice $A \in \mathcal{M}_{n}(\mathbb{K})$ est **trigonalisable** si elle
 est semblable à une matrice triangulaire.
@@ -1220,6 +1250,8 @@ spectre.
 
 ::: {#def-polynome}
 
+#### Polynôme en une matrice
+
 Pour tout polynôme $P= \sum_{k=0}^{n}a_{k}X^{k}\in \mathbb{K}[X]$, et toute matrice $A \in
 \mathcal{M}_{n}(\mathbb{K})$, on pose 
 
@@ -1243,6 +1275,8 @@ Pour tout polyôme $P,Q \in \mathbb{R}[X]$, pour toute matrice $A \in \mathcal{M
 :::
 
 ::: {#def-annulateur}
+
+#### Polynôme annulateur
 
 On dit que $P \in \mathbb{K}[X]$ est un **polynôme annulateur** de $A \in
 \mathcal{M}_{n}(\mathbb{K})$ si $P(A)=0_{\mathcal{M}_{n}(\mathbb{K})}$.
@@ -1284,7 +1318,7 @@ $p$ est le projecteur nul).
 #### Matrices nilpotentes
 
 S'il existe $k \in \mathbb{N}^{*}$ tel que $A^{k} = 0$, alors la seule valeur
-propre possible de $A$ est $0$ (une telle matrice est dite *nilpotente*).
+propre possible de $A$ est $0$ (une telle matrice est dite **nilpotente**).
 
 :::
 
@@ -1294,7 +1328,7 @@ propre possible de $A$ est $0$ (une telle matrice est dite *nilpotente*).
 
 S'il existe $k \in \mathbb{N}^{*}$ tel que $A^{k}=\operatorname{I}_{n}$, les
 valeurs propres de $A$ sont parmi les racines $k$-ème de l'unité. Une telle
-matrice est dite *unipotente*. 
+matrice est dite **unipotente**. 
 
 Par exemple, une matrice de symétrie est
 unipotente car $A^{2} = \operatorname{I}_{n}$ ; on retrouve le fait que les
@@ -1398,7 +1432,7 @@ $$
 
 et un $\mathbb{C}$-espace vectoriel de dimension $2$. 
 
-De plus, si $b \neq 0$, en notant $(e)$ l'*équation caractéristique*
+De plus, si $b \neq 0$, en notant $(e)$ l'**équation caractéristique**
 
 $$
     X^{2}+aX+b = 0

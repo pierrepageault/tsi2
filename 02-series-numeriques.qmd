@@ -31,6 +31,8 @@ dans une section à part.
 
 ::: {#def-serie}
 
+#### Série numérique
+
 Soit $(u_n)_{n\geqslant n_0}$ une suite de $\mathbb{K}$. On appelle **série de
 terme général $u_n$, $n\geqslant n_0$**, et on note $\displaystyle
 \sum_{n\geqslant n_0}u_n$ la suite $(S_n)_{n\geqslant n_0}$ des **sommes
@@ -123,7 +125,7 @@ on peut se contenter de la noter $\sum u_n$, sans préciser son point de départ
 :::
 
 Dans le cas des séries, il existe un lien simple entre le terme général et les
-sommes partielles, qui s'obtient par *telescopage*^[On peut de même
+sommes partielles, qui s'obtient par *télescopage*^[On peut de même
 reconstruire l'intégrande par *dérivation* de l'intégrale partielle; c'est
 l'analogue continue de ce résultat.]: 
 
@@ -154,7 +156,9 @@ bien que $\frac{1}{n}$ tende vers $0$.
 
 ::: {#def-grosierement-divergente}
 
-On dit qu'une série est *grossièrement divergente* si son terme général ne
+#### Série grossièrement divergente
+
+On dit qu'une série est **grossièrement divergente** si son terme général ne
 tend pas vers $0$.
 
 :::
@@ -182,8 +186,10 @@ différence entre la somme totale et une somme partielle porte le nom de
 
 ::: {#def-reste}
 
+#### Reste d'une série convergente
+
 Soit $\sum_{n\geqslant n_0} u_n$ une série convergente, de somme $S$. Pour tout 
-$n \geqslant n_{0}$, on appelle *reste d'ordre $n$* de la série
+$n \geqslant n_{0}$, on appelle **reste d'ordre $n$** de la série
 $\sum_{n\geqslant n_0}u_n$ la quantité
 
 $$
@@ -275,7 +281,9 @@ somme en cas de convergence.
 
 ::: {#def-serie-geometrique}
 
-On appelle *série géométrique* de *raison* $q \in \mathbb{K}$ la série de terme général $q^{n}$.
+#### Série géométrique
+
+On appelle **série géométrique** de **raison** $q \in \mathbb{K}$ la série de terme général $q^{n}$.
 
 :::
 
@@ -381,12 +389,14 @@ $$
 
 :::
 
-Les *séries telescopiques* sont un autre exemple -- fréquent en pratique -- de
+Les *séries télescopiques* sont un autre exemple -- fréquent en pratique -- de
 séries dont on sait calculer les sommes partielles. 
 
 ::: {#def-serie-telescopique}
 
-Une **série telescopique** est une série de la forme $\sum (u_{n+1}-u_n)$, où
+#### Série télescopique
+
+Une **série télescopique** est une série de la forme $\sum (u_{n+1}-u_n)$, où
 $(u_{n})$ est une suite de $\mathbb{K}$.
 
 :::
@@ -474,6 +484,8 @@ Comme pour les intégrales, le théorème de comparaison que nous allons démont
 repose sur le théorème de la limite monotone, via le @lem-croissante-majore.
 
 ::: {#def-serie-terme-positif}
+
+#### Série à termes positifs
 
 On dit qu'une série est à **termes positifs** si son terme général est positif
 ou nul. 
@@ -580,7 +592,7 @@ $\sim$). Des exemples seront vus en TD.
 Pour pouvoir appliquer efficacement les théorèmes de comparaison, il faut un
 certain nombre de séries de référence. Les séries géométriques et télescopiques
 ne permettent pas de couvrir suffisamment de cas en pratique; il faut pouvoir
-dire quelque chose de la nature des *séries de Riemann* de la forme $\sum
+dire quelque chose de la nature des **séries de Riemann** de la forme $\sum
 \frac{1}{n^\alpha}$. 
 
 Contrairement au cas des intégrales, on ne peut pas calculer explicitement les
@@ -650,7 +662,7 @@ converge ssi $\alpha>1$.
 
 ::: {#exm-harmonique}
 
-La série *harmonique* $\sum \frac{1}{n}$ diverge, mais la série $\sum
+La **série harmonique** $\sum \frac{1}{n}$ diverge, mais la série $\sum
 \frac{1}{n^{2}}$ converge.
 
 :::
@@ -663,6 +675,8 @@ signe constant au voisinage de $+\infty$.
 Le remède est le même que pour les intégrales via la notion d'*absolument convergentes*. 
 
 ::: {#def-serie-absolument-convergente}
+
+#### Série absolument convergente
 
 On dit que la série $\sum u_{n}$ est **absolument convergente** si la série
 $\sum |u_{n}|$ converge.

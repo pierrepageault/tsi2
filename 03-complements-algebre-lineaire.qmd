@@ -38,6 +38,8 @@ on est amené à introduire la notion de famille à support *fini*.
 
 ::: {#def-support-fini}
 
+#### Support d'une famille de scalaires
+
 Le **support** d'une famille $(\lambda_{i})_{i \in I}$ de $\mathbb{K}$ est
 l'ensemble des $i \in I$ pour lesquels $\lambda_{i}$ est non nul. On dit que la
 famille $(\lambda_{i})_{i \in I}$ est à support **fini** si son support est un
@@ -46,6 +48,8 @@ sous-ensemble *fini* de $I$.
 :::
 
 ::: {#def-combinaison-lineaire} 
+
+#### Combinaison linéaire
 
 Soit $E$ un $\mathbb{K}$-espace vectoriel et $\mathcal{F}=(v_{i})_{i \in I}$
 une famille d'éléments de $E$. Une **combinaison linéaire** de $\mathcal{F}$
@@ -81,6 +85,8 @@ Dans $E=\mathbb{K}[X]$, une combinaison linéaire de $\{ X^{k}, k\in
 
 ::: {#def-famille-libre}
 
+#### Famille libre
+
 Une famille $\mathcal{F}=(v_{i})_{i \in I}$ de $E$ est **libre** si la seule
 combinaison linéaire nulle de $\mathcal{F}$ est la combinaison linéaire
 triviale i.e. pour toute famille $(\lambda_{i})_{i \in I}$ de $\mathbb{K}$ à
@@ -109,6 +115,8 @@ Toute sous-famille d'une famille libre est libre.
 
 ::: {#def-famille-generatrice}
 
+#### Famille génératrice
+
 On dit qu'une famille $\mathcal{G}$  de $E$ est **génératrice** ou qu'elle
 **engendre** $E$ si tout élément de $E$ est combinaison linéaire de
 $\mathcal{G}$.
@@ -126,8 +134,10 @@ $E=\mathbb{K}[X]$.
 
 ::: {#def-base}
 
+#### Base
+
 Une famille $\mathcal{B}$ de $E$ est une **base** de $E$ si elle est à la fois
-libre est génératrice.
+libre et génératrice.
 
 :::
 
@@ -166,7 +176,7 @@ une famille de $E$. Alors
 
 #### Bases canoniques
 
-Les bases suivantes, dites *canoniques*, sont à connaître :
+Les bases suivantes, dites **canoniques**, sont à connaître :
 
 1. la base canonique de $\mathcal{M}_n(\mathbb{K})$ est $\{E_{ij},\
    i\,j\in\{1,\dots,j\}\}$ où $E_{ij}$ est la matrice contenant uniquement des
@@ -216,6 +226,8 @@ On montre toujours que $F$ est non vide en montrant que $0_{E}\in F$.
 
 ::: {#def-sous-espace-engendre}
 
+#### Sous-espace vectoriel engendré
+
 Soit $\mathcal{G}$ une partie non vide de $E$. On note
 $\mathrm{Vect}(\mathcal{G})$ l'ensemble des combinaisons linéaires de
 $\mathcal{G}$. Alors $\mathrm{Vect}(\mathcal{G})$ est un sous espace vectoriel
@@ -264,6 +276,8 @@ par la notion de *somme*.
 
 ::: {#def-somme}
 
+#### Somme de sous-espaces vectoriels
+
 Soient $F_{1},\dots,F_{n}$ des sous espaces vectoriel de $E$. On appelle
 **somme** des sous espaces $F_1,\dots,F_{n}$ le sous ensemble 
 
@@ -272,7 +286,7 @@ $$
 $$
 
 On la note $F_{1}+ \dots + F_{n}$ ou $\displaystyle \sum_{i=1}^{n}F_{i}$. Les
-sous espaces vectoriels $F_{1},\dots,F_{n}$ s'appellent les *facteurs* de la
+sous espaces vectoriels $F_{1},\dots,F_{n}$ s'appellent les **facteurs** de la
 somme. 
 
 :::
@@ -295,6 +309,8 @@ somme d'élément de $F_{1},\dots,F_{n}$. Lorsque cette écriture est unique, on
 dit que la somme est *directe*. 
 
 ::: {#def-somme-directe}
+
+#### Somme directe
 
 On dit que la somme $F = F_{1}+ \dots + F_{n}$ est **directe** si tout élément
 de $F$ s'écrit *de manière unique* comme somme d'éléments de
@@ -340,6 +356,8 @@ droites coplanaires).
 
 ::: {#def-supplementaire}
 
+#### Sous-espaces supplémentaires
+
 Deux sous-espaces vectoriels $F$ et $G$ de $E$ sont **supplémentaires** dans $E$
 si $E=F \oplus G$. 
 
@@ -366,6 +384,8 @@ déterminée par ses *restrictions* aux facteurs d'une somme directe, résumées
 par une matrice *par blocs*.
 
 ::: {#def-restriction}
+
+#### Restriction d'une application linéaire
 
 Soit $F$ un sous espace vectoriel de $E$ et $f$ une application linéaire de $E$
 dans $E'$.  La **restriction** de $f$ à $F$ est l'application linéaire
@@ -416,6 +436,8 @@ directe (ce qui est en général plus simple que de la définir partout).
 
 ::: {#def-base-adapte}
 
+#### Base adaptée à une somme directe
+
 Si $E=\bigoplus_{i=1}^{n} F_{i}$ et si $\mathcal{B}_i$ est une base de $F_{i}$
 pour $i=1,\dots,n$, alors la famille
 $\mathcal{B}=(\mathcal{B}_{1},\dots,\mathcal{B}_{n})$ obtenue en mettant bout à
@@ -428,6 +450,8 @@ La notion de base adaptée mêne à l'écriture des matrices d'applications
 linéaires par *blocs*, ce que nous expliquons maintenant. 
 
 ::: {#def-matrice-par-bloc}
+
+#### Matrice par blocs
 
 Une matrice est dite écrite par **blocs** si elle est divisée en *sous
 matrices* (les blocs) figurés à l'aide de lignes horizontales et/ou verticales.
@@ -528,6 +552,8 @@ la somme  directe $E = \bigoplus_{i=1}^{n} F_{i}$, alors la matrice de $f \in
 
 ::: {#def-sous-espace-stable}
 
+#### Sous-espace stable
+
 Soit $f \in \mathcal{L}(E)$ et $F$ un sous espace vectoriel de $E$. On dit que
 $F$ est **stable** par $f$ si 
 
@@ -571,6 +597,8 @@ Le plan d'une réflexion $s$ de $\mathbb{R}^{3}$ est stable par $s$.
 :::
 
 ::: {#def-endomorphisme-induit}
+
+#### Endomorphisme induit
 
 Si $F$ est un sous espace vectoriel de $E$ stable par un endomorphisme $f$ de
 $E$, alors la restriction de $f$ à $F$ définit un endomorphisme de $F$. On
@@ -651,8 +679,10 @@ interviennent dans de nombreux domaines.
 
 ::: {#def-projecteur-sur-F-parallelement-a-G}
 
-On suppose que $E=F \oplus G$. On appelle projecteur sur $F$ parallèlement à
-$G$ l'endomorphisme $p$ de $E$ défini par $p_{|F}=\id$ et
+#### Projecteur sur $F$ parallèlement à $G$
+
+On suppose que $E=F \oplus G$. On appelle **projecteur sur $F$ parallèlement à
+$G$** l'endomorphisme $p$ de $E$ défini par $p_{|F}=\id$ et
 $p_{|G}=0$.
 
 :::
@@ -754,6 +784,8 @@ observation suggère la définition suivante :
 
 ::: {#def-projecteur}
 
+#### Projecteur
+
 Un endomorphisme $p$ de $E$ est un **projecteur** si $p \circ p = p$.
 
 :::
@@ -780,8 +812,10 @@ et $p$ est le projecteur sur $\im p$ parallèlement à $\ker p$.
 
 ::: {#def-symetrie-F-parallelement-G}
 
-On suppose que $E=F \oplus G$. La symétrie par rapport à $F$ parallèlement à
-$G$ est l'endomorphisme $s$ de $E$ défini par $s_{|F}=\id$ et
+#### Symétrie par rapport à $F$ parallèlement à $G$
+
+On suppose que $E=F \oplus G$. La **symétrie par rapport à $F$ parallèlement à
+$G$** est l'endomorphisme $s$ de $E$ défini par $s_{|F}=\id$ et
 $s_{|G}=-\id$. 
 
 :::
@@ -849,6 +883,8 @@ sur $G$ car c'est le cas de $\pm \id$. Ceci motive la définition suivante :
 
 ::: {#def-symetrie}
 
+#### Symétrie
+
 Un endomorphisme $s$ de $E$ est une **symétrie** de $E$ si $s \circ s = \id$.
 
 :::
@@ -882,6 +918,8 @@ endomorphismes et dans le chapitre sur les espaces préhilbertiens réels.
 
 ::: {#def-transpose}
 
+#### Transposée d'une matrice
+
 Soit $A \in \mathcal{M}_{n,p}(\mathbb{R})$, $n,p \geqslant 1$. La
 **transposée** de $A$ est la matrice $A^{T}\in \mathcal{M}_{p,n}(\mathbb{R})$
 obtenue en échangeant les lignes et les colonnes de $A$ i.e. définie par 
@@ -907,6 +945,8 @@ transposition. Elles interviendront notamment dans l'énoncé du théorème
 spectral dans le cours sur les espaces préhilbertiens réels.  
 
 ::: {#def-matrice-symetrique-antisymetrique}
+
+#### Matrice symétrique, matrice antisymétrique
 
 Une matrice $A\in\mathcal{M}_n(\mathbb{R})$ est dite **symétrique** si
 $A^T=A$ et **antisymétrique** si $A^T=-A$. On note
@@ -980,6 +1020,8 @@ $(A^{T})^{-1}=(A^{-1})^{T}$.
 
 ::: {#def-trace}
 
+#### Trace d'une matrice
+
 Soit $A = (a_{ij})_{1 \leqslant i,j \leqslant n}\in
 \mathcal{M}_{n}(\mathbb{K})$. La **trace** de $A$ est le scalaire 
 
@@ -1001,9 +1043,9 @@ $\mathbb{K}$.
 ::: {#nte-forme .callout-note}
 
 Si $E$ est un $\mathbb{K}$-espace vectoriel, une application linéaire de $E$
-dans $\mathbb{K}$ s'appelle une *forme linéaire* sur $E$. L'ensemble des formes
+dans $\mathbb{K}$ s'appelle une **forme linéaire** sur $E$. L'ensemble des formes
 linéaires sur $E$ (c'est à dire l'ensemble $\mathcal{L}(E,\mathbb{K})$)
-s'appelle le *dual* de $E$.
+s'appelle le **dual** de $E$.
 
 :::
 
@@ -1030,7 +1072,7 @@ $$
 :::
 
 Cette propriété est très importante car elle implique que la trace est un
-*invariant de similitude*, c'est à dire que deux matrices semblables ont même
+**invariant de similitude**, c'est à dire que deux matrices semblables ont même
 trace. 
 
 ::: {#prp-matrice-semblable}
@@ -1044,6 +1086,8 @@ en dimension finie, de définir la trace d'un *endomorphisme* comme la trace de
 n'importe quelle matrice le représentant.
 
 ::: {#def-trace-endo}
+
+#### Trace d'un endomorphisme
 
 Si $E$ est de dimension finie et si $f \in \mathcal{L}(E)$, la **trace** de $f$
 est par définition égale à la trace de n'importe quelle matrice représentant $f$.
