@@ -285,7 +285,7 @@ window.Quarto = {
   <ul class="collapse">
   <li><a href="#produit-scalaire-et-norme" id="toc-produit-scalaire-et-norme" class="nav-link" data-scroll-target="#produit-scalaire-et-norme"><span class="header-section-number">8.3.3</span> Produit scalaire et norme</a></li>
   <li><a href="#orthogonalité" id="toc-orthogonalité" class="nav-link" data-scroll-target="#orthogonalité"><span class="header-section-number">8.3.4</span> Orthogonalité</a></li>
-  <li><a href="#projection-orthogonale-sur-un-sous-espace-de-dimension-finie" id="toc-projection-orthogonale-sur-un-sous-espace-de-dimension-finie" class="nav-link" data-scroll-target="#projection-orthogonale-sur-un-sous-espace-de-dimension-finie"><span class="header-section-number">8.3.5</span> Projection orthogonale sur un sous-espace de dimension finie</a></li>
+  <li><a href="#projection-orthogonale-sur-un-sous-espace-de-dimension-finie-1" id="toc-projection-orthogonale-sur-un-sous-espace-de-dimension-finie-1" class="nav-link" data-scroll-target="#projection-orthogonale-sur-un-sous-espace-de-dimension-finie-1"><span class="header-section-number">8.3.5</span> Projection orthogonale sur un sous-espace de dimension finie</a></li>
   <li><a href="#problèmes-divers" id="toc-problèmes-divers" class="nav-link" data-scroll-target="#problèmes-divers"><span class="header-section-number">8.3.6</span> Problèmes divers</a></li>
   </ul></li>
   </ul>
@@ -317,11 +317,11 @@ window.Quarto = {
 <section id="sec-08-produit-scalaire" class="level2" data-number="8.1">
 <h2 data-number="8.1" class="anchored" data-anchor-id="sec-08-produit-scalaire"><span class="header-section-number">8.1</span> Produit scalaire et norme</h2>
 <div id="def-produit-scalaire" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 8.1 (Produit scalaire)</strong></span> Un <em>produit scalaire</em> sur <span class="math inline">\(E\)</span> est une application <span class="math inline">\(\varphi : E \times E \to \mathbb{R}\)</span> qui vérifie les propriétés suivantes :</p>
+<p><span class="theorem-title"><strong>Définition 8.1 (Produit scalaire)</strong></span> Un <strong>produit scalaire</strong> sur <span class="math inline">\(E\)</span> est une application <span class="math inline">\(\varphi : E \times E \to \mathbb{R}\)</span> qui vérifie les propriétés suivantes :</p>
 <ol type="1">
-<li><p>Pour tout <span class="math inline">\(u,v \in E\)</span>, <span class="math inline">\(\varphi(u,v) = \varphi(v,u)\)</span> <em>(symétrie)</em>,</p></li>
-<li><p><span class="math inline">\(\varphi\)</span> est linéaire par rapport à sa première variable, et par rapport à sa deuxième variable <em>(bilinéarité)</em>,</p></li>
-<li><p>Pour tout <span class="math inline">\(v \in E\)</span>, on a <span class="math inline">\(\varphi(v,v) \geqslant 0\)</span>, avec égalité si et seulement si <span class="math inline">\(v = 0_E\)</span> <em>(défini positif)</em>.</p></li>
+<li><p>Pour tout <span class="math inline">\(u,v \in E\)</span>, <span class="math inline">\(\varphi(u,v) = \varphi(v,u)\)</span>, <strong>(symétrie)</strong></p></li>
+<li><p><span class="math inline">\(\varphi\)</span> est linéaire par rapport à chacune de ses variables, <strong>(bilinéarité)</strong></p></li>
+<li><p>Pour tout <span class="math inline">\(v \in E\)</span>, on a <span class="math inline">\(\varphi(v,v) \geqslant 0\)</span>, avec égalité si et seulement si <span class="math inline">\(v = 0_E\)</span>. <strong>(défini positif)</strong></p></li>
 </ol>
 </div>
 <div id="nte-notation" class="callout callout-style-default callout-note callout-titled">
@@ -334,17 +334,17 @@ Note&nbsp;8.1: Notations
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>On note souvent <span class="math inline">\(\langle u, v \rangle\)</span> ou <span class="math inline">\(u \cdot v\)</span> le produit scalaire de <span class="math inline">\(u\)</span> et de <span class="math inline">\(v\)</span>. Avec cette dernière notation, les deux premières propriétés d’un produit scalaire sont plus communément appelées <em>commutativité</em> et <em>distributivité</em> ; elles indiquent bien que l’on <em>calcule</em> avec un produit scalaire comme l’on calcule avec le produit usuel des réels.</p>
+<p>On note souvent <span class="math inline">\(\langle u, v \rangle\)</span> ou <span class="math inline">\(u \cdot v\)</span> le produit scalaire de <span class="math inline">\(u\)</span> et de <span class="math inline">\(v\)</span>. Avec cette dernière notation, les deux premières propriétés d’un produit scalaire sont plus communément appelées <strong>commutativité</strong> et <strong>distributivité</strong> ; elles indiquent bien que l’on <em>calcule</em> avec un produit scalaire comme l’on calcule avec le produit usuel des réels.</p>
 </div>
 </div>
 <div id="exm-ps-canoniques" class="theorem example">
-<p><span class="theorem-title"><strong>Exemple 8.1 (Produit scalaire euclidien sur <span class="math inline">\(\mathbb{R}^{n}\)</span>)</strong></span> Le produit scalaire le plus important est le produit scalaire <em>euclidien</em> ou <em>canonique</em> usuel sur <span class="math inline">\(\mathbb{R}^{n}\)</span> :</p>
+<p><span class="theorem-title"><strong>Exemple 8.1 (Produit scalaire euclidien sur <span class="math inline">\(\mathbb{R}^{n}\)</span>)</strong></span> Le produit scalaire le plus important est le produit scalaire <strong>euclidien</strong> ou <strong>canonique</strong> usuel sur <span class="math inline">\(\mathbb{R}^{n}\)</span> :</p>
 <p><span class="math display">\[
-    \forall x,y \in \mathbb{R}^{n},\ \langle x,y\rangle = \sum_{i=1}^{n}x_{i}y_{i}.
+    \forall u,v \in \mathbb{R}^{n},\ \langle u,v\rangle = \sum_{i=1}^{n}u_{i}v_{i}.
 \]</span></p>
 <p>Pour <span class="math inline">\(n=2\)</span>, on dispose de la formule bien connue</p>
 <p><span class="math display">\[
-    \langle x,y \rangle = \lVert x \rVert \cdot \lVert y \rVert \cos
+    \langle u,v \rangle = \lVert u \rVert \cdot \lVert v \rVert \cos
     \theta,
 \]</span></p>
 <p>qui contient toute l’intuition d’un produit scalaire général (Cauchy-Schwarz, orthogonalité,…)</p>
@@ -383,17 +383,19 @@ P(t)Q(t)\,dt = \int_0^1 Q(t)P(t)\,dt = \varphi(Q,P)\)</span>. Donc <span class="
 = \lambda\, \varphi(P,R) + \varphi(Q,R).
 \]</span></p>
 <p>Donc <span class="math inline">\(\varphi\)</span> est linéaire par rapport à sa première variable, donc bilinéaire par symétrie.</p></li>
-<li><p><em>Caractère défini positif.</em> Soit <span class="math inline">\(P \in \mathbb{R}[X]\)</span>. La fonction <span class="math inline">\(t \mapsto P(t)^2\)</span> est continue et positive sur <span class="math inline">\([0,1]\)</span>, donc <span class="math inline">\(\varphi(P,P) = \int_0^1 P(t)^2\,dt \geqslant 0\)</span>. Si de plus <span class="math inline">\(\varphi(P,P) = 0\)</span>, alors d’après la <a href="#prp-ps" class="quarto-xref">Proposition&nbsp;<span>8.1</span></a>, <span class="math inline">\(P(t)^2 = 0\)</span> pour tout <span class="math inline">\(t \in [0,1]\)</span>. Le polynôme <span class="math inline">\(P\)</span> possède alors une infinité de racines ; c’est le polynôme nul.</p></li>
+<li><p><em>Caractère défini positif.</em> Soit <span class="math inline">\(P \in \mathbb{R}[X]\)</span>. La fonction <span class="math inline">\(t
+\mapsto P(t)^2\)</span> est continue et positive sur <span class="math inline">\([0,1]\)</span>, donc <span class="math inline">\(\varphi(P,P) =
+\int_0^1 P(t)^2\,dt \geqslant 0\)</span>. Si de plus <span class="math inline">\(\varphi(P,P) = 0\)</span>, alors d’après la <a href="#prp-ps" class="quarto-xref">Proposition&nbsp;<span>8.1</span></a>, <span class="math inline">\(P(t)^2 = 0\)</span> pour tout <span class="math inline">\(t \in [0,1]\)</span>. Le polynôme <span class="math inline">\(P\)</span> possède alors une infinité de racines ; c’est le polynôme nul.</p></li>
 </ol>
 <p>Donc <span class="math inline">\(\varphi\)</span> définit bien un produit scalaire sur <span class="math inline">\(\mathbb{R}[X]\)</span>.</p>
 </div>
 </details>
 </div>
 <div id="def-espace-prehilbertien" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 8.2</strong></span> Un <strong>espace préhilbertien réel</strong> est un couple <span class="math inline">\((E,\varphi)\)</span> où <span class="math inline">\(E\)</span> est un <span class="math inline">\(\mathbb{R}\)</span>-espace vectoriel et <span class="math inline">\(\varphi\)</span> est un produit scalaire sur <span class="math inline">\(E\)</span>. Un <strong>espace euclidien</strong> est un espace préhilbertien réel de dimension finie.</p>
+<p><span class="theorem-title"><strong>Définition 8.2 (Espace préhilbertien réel, espace euclidien)</strong></span> Un <strong>espace préhilbertien réel</strong> est un couple <span class="math inline">\((E,\varphi)\)</span> où <span class="math inline">\(E\)</span> est un <span class="math inline">\(\mathbb{R}\)</span>-espace vectoriel et <span class="math inline">\(\varphi\)</span> est un produit scalaire sur <span class="math inline">\(E\)</span>. Un <strong>espace euclidien</strong> est un espace préhilbertien réel de dimension finie.</p>
 </div>
 <div id="def-norme" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 8.3</strong></span> Soit <span class="math inline">\((E,\varphi)\)</span> un espace préhilbertien réel. La <strong>norme</strong> (associée au produit scalaire <span class="math inline">\(\varphi\)</span>) d’un vecteur <span class="math inline">\(v \in E\)</span> est la quantité</p>
+<p><span class="theorem-title"><strong>Définition 8.3 (Norme)</strong></span> Soit <span class="math inline">\((E,\varphi)\)</span> un espace préhilbertien réel. La <strong>norme</strong> (associée au produit scalaire <span class="math inline">\(\varphi\)</span>) d’un vecteur <span class="math inline">\(v \in E\)</span> est la quantité</p>
 <p><span class="math display">\[\lVert v \rVert = \sqrt{\varphi(v,v)}.\]</span></p>
 </div>
 <div id="rem-norme-euclidienne" class="proof remark">
@@ -416,13 +418,13 @@ Note&nbsp;8.2: L’inégalité de Cauchy-Schwarz dans le plan
 <p><span class="math display">\[
     |\langle u,v \rangle| = \lVert u \rVert \cdot \lVert v \rVert|\cos \theta| \leqslant \lVert u \rVert \cdot \lVert v \rVert,
 \]</span></p>
-<p>avec égalité ssi <span class="math inline">\(|\cos \theta =1|\)</span> i.e.&nbsp;ssi <span class="math inline">\(u\)</span> est <span class="math inline">\(v\)</span> sont <em>colinéaires</em>.</p>
+<p>avec égalité ssi <span class="math inline">\(|\cos \theta| = 1\)</span> i.e.&nbsp;ssi <span class="math inline">\(u\)</span> et <span class="math inline">\(v\)</span> sont <em>colinéaires</em>.</p>
 <p>Cette propriété semble découler de la <em>formule</em> donnant le produit scalaire de <span class="math inline">\(u\)</span> et de <span class="math inline">\(v\)</span> ; il n’en est rien. Elle résulte en fait uniquement de la <em>symétrie</em>, de la <em>bilinéarité</em> et de l’aspect <em>défini positif</em> d’un produit scalaire. Il en sera de même de toutes les propriétés des produits scalaires.</p>
 </div>
 </div>
 <div id="prp-cauchy-schwarz" class="theorem proposition">
-<p><span class="theorem-title"><strong>Proposition 8.2 (Inégalité de Cauchy-Schwarz)</strong></span> Soit <span class="math inline">\((E,\varphi)\)</span> un espace préhilbertien réel, de norme associée <span class="math inline">\(\lVert \cdot
-\rVert\)</span>. Pour tout <span class="math inline">\(u,v \in E\)</span>, on a</p>
+<p><span class="theorem-title"><strong>Proposition 8.2 (Inégalité de Cauchy-Schwarz)</strong></span> Soit <span class="math inline">\((E,\varphi)\)</span> un espace préhilbertien réel, de norme associée <span class="math inline">\(\lVert
+\cdot \rVert\)</span>. Pour tout <span class="math inline">\(u,v \in E\)</span>, on a</p>
 <p><span class="math display">\[|\varphi(u,v)| \leqslant \lVert u \rVert \cdot \lVert v \rVert,\]</span></p>
 <p>avec égalité si et seulement si <span class="math inline">\(u\)</span> et <span class="math inline">\(v\)</span> sont liés.</p>
 </div>
@@ -431,11 +433,11 @@ Note&nbsp;8.2: L’inégalité de Cauchy-Schwarz dans le plan
 <ol type="1">
 <li><p>pour tout <span class="math inline">\(v \in E\)</span>, <span class="math inline">\(\lVert v \rVert \geqslant 0\)</span>, avec égalité si et seulement si <span class="math inline">\(v = 0_E\)</span>,</p></li>
 <li><p>pour tout <span class="math inline">\(\lambda \in \mathbb{R}\)</span> et <span class="math inline">\(v \in E\)</span>, <span class="math inline">\(\lVert \lambda v \rVert = |\lambda| \cdot \lVert v \rVert\)</span>,</p></li>
-<li><p>pour tout <span class="math inline">\(u,v \in E\)</span>, <span class="math inline">\(\lVert u+v \rVert \leqslant \lVert u \rVert + \lVert v \rVert\)</span> <em>(inégalité triangulaire, ou de Minkowski)</em>.</p></li>
+<li><p>pour tout <span class="math inline">\(u,v \in E\)</span>, <span class="math inline">\(\lVert u+v \rVert \leqslant \lVert u \rVert + \lVert v \rVert\)</span> <strong>(inégalité triangulaire, ou de Minkowski)</strong>.</p></li>
 </ol>
 </div>
 <div id="def-distance" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 8.4</strong></span> Si <span class="math inline">\(u,v \in E\)</span>, la <strong>distance</strong> entre <span class="math inline">\(u\)</span> et <span class="math inline">\(v\)</span> est la quantité <span class="math inline">\(d(u,v) = \lVert u - v \rVert\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 8.4 (Distance entre deux vecteurs)</strong></span> Si <span class="math inline">\(u,v \in E\)</span>, la <strong>distance</strong> entre <span class="math inline">\(u\)</span> et <span class="math inline">\(v\)</span> est la quantité <span class="math inline">\(d(u,v) = \lVert u - v \rVert\)</span>.</p>
 </div>
 <div id="fig-08-distance-vecteurs" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig figure">
@@ -466,10 +468,7 @@ d(A,B) = \lVert B-A \rVert = \lVert \overrightarrow{AB} \rVert =
 <ol type="1">
 <li><p>pour tout <span class="math inline">\(u,v \in E\)</span>, <span class="math inline">\(d(u,v)=d(v,u)\)</span>,</p></li>
 <li><p>pour tout <span class="math inline">\(u, v \in E\)</span>, <span class="math inline">\(d(u,v)=0 \Longleftrightarrow u=v\)</span>,</p></li>
-<li><p>pour tout <span class="math inline">\(u,v,w \in E\)</span>,</p>
-<p><span class="math display">\[
-d(u,v) \leqslant d(u,w)+ d(w,v).
-\]</span></p></li>
+<li><p>pour tout <span class="math inline">\(u,v,w \in E\)</span>, <span class="math inline">\(d(u,v) \leqslant d(u,w)+ d(w,v)\)</span> <strong>(inégalité triangulaire)</strong>.</p></li>
 </ol>
 <div id="fig-08-inegalite-triangulaire" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -486,14 +485,14 @@ Figure&nbsp;8.3: Inégalité triangulaire.
 <section id="sec-08-orthogonalite" class="level2" data-number="8.2">
 <h2 data-number="8.2" class="anchored" data-anchor-id="sec-08-orthogonalite"><span class="header-section-number">8.2</span> Orthogonalité</h2>
 <div id="def-vecteurs-orthogonaux" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 8.5</strong></span> Deux vecteurs <span class="math inline">\(u,v \in E\)</span> sont <strong>orthogonaux</strong> si et seulement si <span class="math inline">\(\langle u,v \rangle = 0\)</span>. On note alors <span class="math inline">\(u \perp v\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 8.5 (Vecteurs orthogonaux)</strong></span> Deux vecteurs <span class="math inline">\(u,v \in E\)</span> sont <strong>orthogonaux</strong> si et seulement si <span class="math inline">\(\langle u,v \rangle = 0\)</span>. On note alors <span class="math inline">\(u \perp v\)</span>.</p>
 </div>
 <div id="thm-pythagore" class="theorem">
 <p><span class="theorem-title"><strong>Théorème 8.1 (Théorème de Pythagore)</strong></span> Deux vecteurs <span class="math inline">\(u\)</span> et <span class="math inline">\(v\)</span> de <span class="math inline">\(E\)</span> sont orthogonaux si et seulement si</p>
 <p><span class="math display">\[\lVert u+v \rVert^2 = \lVert u \rVert^2 + \lVert v \rVert^2.\]</span></p>
 </div>
 <div id="def-sev-orthogonaux" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 8.6</strong></span> Deux sous-espaces vectoriels <span class="math inline">\(F\)</span> et <span class="math inline">\(G\)</span> de <span class="math inline">\(E\)</span> sont <strong>orthogonaux</strong> si et seulement si pour tout <span class="math inline">\(u \in F\)</span> et <span class="math inline">\(v \in G\)</span>, on a <span class="math inline">\(\langle u,v \rangle = 0\)</span>. On note alors <span class="math inline">\(F \perp G\)</span> et on les représente à l’aide d’un angle droit.</p>
+<p><span class="theorem-title"><strong>Définition 8.6 (Sous-espaces orthogonaux)</strong></span> Deux sous-espaces vectoriels <span class="math inline">\(F\)</span> et <span class="math inline">\(G\)</span> de <span class="math inline">\(E\)</span> sont <strong>orthogonaux</strong> si et seulement si pour tout <span class="math inline">\(u \in F\)</span> et <span class="math inline">\(v \in G\)</span>, on a <span class="math inline">\(\langle u,v \rangle = 0\)</span>. On note alors <span class="math inline">\(F \perp G\)</span> et on les représente à l’aide d’un angle droit.</p>
 <div id="fig-08-sev-orthogonaux" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-08-sev-orthogonaux-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -509,7 +508,8 @@ Figure&nbsp;8.4: Deux sous-espaces orthogonaux.
 <p><span class="theorem-title"><strong>Exemple 8.4</strong></span> Droites et plans orthogonaux dans l’espace euclidien usuel <span class="math inline">\(\mathbb{R}^{2}\)</span> ou <span class="math inline">\(\mathbb{R}^{3}\)</span>.</p>
 </div>
 <div id="prp-intersection-orthogonaux" class="theorem proposition">
-<p><span class="theorem-title"><strong>Proposition 8.5 (Somme directe et orthogonalité)</strong></span> Si <span class="math inline">\(F \perp G\)</span>, la somme <span class="math inline">\(F+G\)</span> est nécessairement directe i.e.&nbsp;<span class="math inline">\(F \cap G = \{0_E\}\)</span>.</p>
+<p><span class="theorem-title"><strong>Proposition 8.5 (Somme directe et orthogonalité)</strong></span> Si <span class="math inline">\(F \perp G\)</span>, la somme <span class="math inline">\(F+G\)</span> est nécessairement directe i.e.&nbsp;<span class="math inline">\(F \cap G =
+\{0_E\}\)</span>.</p>
 </div>
 <div id="exm-plans-non-orthogonaux" class="theorem example">
 <p><span class="theorem-title"><strong>Exemple 8.5</strong></span> Deux plans de l’espace ne peuvent pas être orthogonaux (car leur intersection contient au moins une droite).</p>
@@ -525,7 +525,7 @@ Figure&nbsp;8.5: Deux plans de l’espace ne sont jamais orthogonaux.
 </div>
 </div>
 <div id="def-orthogonal-sev" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 8.7</strong></span> Soit <span class="math inline">\(F\)</span> un sous-espace vectoriel de <span class="math inline">\(E\)</span>. L’<strong>orthogonal</strong> de <span class="math inline">\(F\)</span>, noté <span class="math inline">\(F^{\perp}\)</span>, est l’ensemble</p>
+<p><span class="theorem-title"><strong>Définition 8.7 (Orthogonal d’un sous-espace vectoriel)</strong></span> Soit <span class="math inline">\(F\)</span> un sous-espace vectoriel de <span class="math inline">\(E\)</span>. L’<strong>orthogonal</strong> de <span class="math inline">\(F\)</span>, noté <span class="math inline">\(F^{\perp}\)</span>, est l’ensemble</p>
 <p><span class="math display">\[F^{\perp} = \{ v \in E \mid \forall u \in F,\ \langle u,v \rangle = 0 \}.\]</span></p>
 <div id="fig-08-orthogonal-sev" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -573,7 +573,7 @@ Figure&nbsp;8.8: Orthogonal de la droite <span class="math inline">\(D = \operat
 </div>
 </div>
 <div id="prp-somme-directe-orthogonal" class="theorem proposition">
-<p><span class="theorem-title"><strong>Proposition 8.8 (Somme directe)</strong></span> Si <span class="math inline">\(F\)</span> est un sous esapce vectoriel de <em>dimendion finie</em> de <span class="math inline">\((E,\varphi)\)</span>, alors</p>
+<p><span class="theorem-title"><strong>Proposition 8.8 (Somme directe)</strong></span> Si <span class="math inline">\(F\)</span> est un sous-espace vectoriel de <em>dimension finie</em> de <span class="math inline">\((E,\varphi)\)</span>, alors</p>
 <p><span class="math display">\[
     E = F \oplus F^{\perp}.
 \]</span></p>
@@ -600,7 +600,8 @@ Note&nbsp;8.3: Matrice de Gram
 <p><span class="theorem-title"><strong>Corollaire 8.1 (Double orthogonal)</strong></span> Si <span class="math inline">\((E,\varphi)\)</span> est de <em>dimension finie</em>, alors pour tout sous-espace vectoriel <span class="math inline">\(F\)</span> de <span class="math inline">\(E\)</span>, on a <span class="math inline">\(F = (F^{\perp})^{\perp}\)</span>.</p>
 </div>
 <div id="rem-cas-general" class="proof remark">
-<p><span class="proof-title"><em>Remarque 8.2</em>. </span>Dans le cas général, on dispose seulement de l’inclusion <span class="math inline">\(F \subset (F^{\perp})^{\perp}\)</span>.</p>
+<p><span class="proof-title"><em>Remarque 8.2</em>. </span>Dans le cas général, on dispose seulement de l’inclusion <span class="math inline">\(F \subset
+(F^{\perp})^{\perp}\)</span>.</p>
 </div>
 </section>
 <section id="sec-08-projection" class="level2" data-number="8.3">
@@ -608,7 +609,7 @@ Note&nbsp;8.3: Matrice de Gram
 <section id="projection-orthogonale" class="level3" data-number="8.3.1">
 <h3 data-number="8.3.1" class="anchored" data-anchor-id="projection-orthogonale"><span class="header-section-number">8.3.1</span> Projection orthogonale</h3>
 <div id="def-projection-orthogonale" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 8.8 (Projection orthogonale sur un sous-esapce de dimension finie)</strong></span> Soit <span class="math inline">\(F\)</span> un sous-esapce vectoriel de <em>dimension finie</em> de <span class="math inline">\((E,\varphi)\)</span>. Le projecteur orthogonal sur <span class="math inline">\(F\)</span> est le projecteur sur <span class="math inline">\(F\)</span> parallèlement à <span class="math inline">\(F^{\perp}\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 8.8 (Projection orthogonale sur un sous-espace de dimension finie)</strong></span> Soit <span class="math inline">\(F\)</span> un sous-espace vectoriel de <em>dimension finie</em> de <span class="math inline">\((E,\varphi)\)</span>. Le <strong>projecteur orthogonal sur <span class="math inline">\(F\)</span></strong> est le projecteur sur <span class="math inline">\(F\)</span> parallèlement à <span class="math inline">\(F^{\perp}\)</span>.</p>
 <div id="fig-08-projection-orthogonale" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-08-projection-orthogonale-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -644,15 +645,15 @@ Figure&nbsp;8.10: Lien entre <span class="math inline">\(p\)</span> et <span cla
 </div>
 </div>
 <div id="def-projecteur-orthogonal" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 8.9 (Projecteur orthogonal)</strong></span> Un projecteur <span class="math inline">\(p\)</span> de <span class="math inline">\((E,\varphi)\)</span> est un projecteur orthogonal si <span class="math inline">\(\operatorname{im} p \perp \ker p\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 8.9 (Projecteur orthogonal)</strong></span> Un projecteur <span class="math inline">\(p\)</span> de <span class="math inline">\((E,\varphi)\)</span> est un <strong>projecteur orthogonal</strong> si <span class="math inline">\(\operatorname{im} p \perp \ker p\)</span>.</p>
 </div>
 <div id="rem-projecteur-ortho" class="proof remark">
-<p><span class="proof-title"><em>Remarque 8.3</em>. </span>Un projecteur orthogonal est donc un projeteur dont les sous-espaces propres <span class="math inline">\(E_{0}(p)= \ker p\)</span> et <span class="math inline">\(E_{1}(p) = \operatorname{im} p\)</span> sont <em>orthogonaux</em>. On a alors <span class="math inline">\(\operatorname{im}(p) = \ker(p)^{\perp}\)</span> et <span class="math inline">\(p\)</span> est le <em>projecteur orthogonal</em> sur <span class="math inline">\(\operatorname{im}(p)\)</span>.</p>
+<p><span class="proof-title"><em>Remarque 8.3</em>. </span>Un projecteur orthogonal est donc un projecteur dont les sous-espaces propres <span class="math inline">\(E_{0}(p)= \ker p\)</span> et <span class="math inline">\(E_{1}(p) = \operatorname{im} p\)</span> sont <em>orthogonaux</em>. On a alors <span class="math inline">\(\operatorname{im}(p) = \ker(p)^{\perp}\)</span> et <span class="math inline">\(p\)</span> est le <em>projecteur orthogonal</em> sur <span class="math inline">\(\operatorname{im}(p)\)</span>.</p>
 </div>
-<p>Les projecteurs orthogonaux sont important car ils permettent de calculer des distances, et donc de résoudre des problèmes d’<em>optimisatoin</em>.</p>
+<p>Les projecteurs orthogonaux sont importants car ils permettent de calculer des distances, et donc de résoudre des problèmes d’<em>optimisation</em>.</p>
 <div id="def-distance-sev" class="theorem definition">
 <p><span class="theorem-title"><strong>Définition 8.10 (Distance à un sous-espace vectoriel de dimension finie)</strong></span> Soit <span class="math inline">\(F\)</span> un sous-espace vectoriel de <em>dimension finie</em> de <span class="math inline">\((E,\varphi)\)</span> et <span class="math inline">\(v
-\in E\)</span>. La <em>distance</em> de <span class="math inline">\(v\)</span> à <span class="math inline">\(F\)</span> est le scalaire</p>
+\in E\)</span>. La <strong>distance</strong> de <span class="math inline">\(v\)</span> à <span class="math inline">\(F\)</span> est le scalaire</p>
 <p><span class="math display">\[
     d(v,F) = \inf_{u \in F} d(u,v) = \inf_{u \in F} \lVert u-v \lVert.
 \]</span></p>
@@ -679,8 +680,9 @@ Figure&nbsp;8.11: Distance à un sous-espace vectoriel de dimension finie.
 <p><span class="math display">\[
    \forall f,g \in E,\ \langle f,g \rangle = \int_{0}^{\pi} f(t)g(t)dt.
 \]</span></p>
-<p>Puisque <span class="math inline">\(\sqrt{\int_{0}^{\pi}(\sin t - a - bt - ct^{2})^{2}dt}= \lVert \sin - P \rVert\)</span> avec <span class="math inline">\(P(t)=a+bt+ct^{2}\)</span>. Il s’agit donc de calculer <span class="math inline">\(d(\sin,F)\)</span> avec <span class="math inline">\(F =
-\operatorname{Vect}(t \mapsto 1,\ t \mapsto t, t \mapsto t^{2})\)</span>.</p>
+<p>Puisque <span class="math inline">\(\sqrt{\int_{0}^{\pi}(\sin t - a - bt - ct^{2})^{2}dt}= \lVert \sin - P
+\rVert\)</span> avec <span class="math inline">\(P(t)=a+bt+ct^{2}\)</span>. Il s’agit donc de calculer <span class="math inline">\(d(\sin,F)\)</span> avec <span class="math inline">\(F
+= \operatorname{Vect}(t \mapsto 1,\ t \mapsto t, t \mapsto t^{2})\)</span>.</p>
 </div>
 </details>
 </div>
@@ -781,7 +783,7 @@ Astuce&nbsp;8.1
 <p>et la distance cherchée vaut <span class="math inline">\(d(\sin,F) = \lVert \sin - P \rVert \approx
 0{,}0306\)</span>.</p>
 <p>Ces calculs se mènent aussi numériquement en Python. On calcule les produits scalaires avec <code>quad</code>, puis on résout le système avec <code>np.linalg.solve</code>.</p>
-<div id="18dd5e6b" class="cell" data-execution_count="1">
+<div id="0618d9cc" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> scipy.integrate <span class="im">as</span> integr</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
@@ -831,14 +833,14 @@ Figure&nbsp;8.13: La fonction <span class="math inline">\(\sin\)</span> et sa me
 </section>
 <section id="familles-orthogonales-orthonormées" class="level3" data-number="8.3.2">
 <h3 data-number="8.3.2" class="anchored" data-anchor-id="familles-orthogonales-orthonormées"><span class="header-section-number">8.3.2</span> Familles orthogonales, orthonormées</h3>
-<p>Les problèmes de projection orthogonales deviennent vite gourmands en calcul. Il peut donc être intéressant de construire des bases qui <em>facilitent les calculs</em>; c’est le principe des bases <em>orthonormées</em>. Celle-ci rendent trivial trois problèmes calculatoires importants:</p>
+<p>Les problèmes de projection orthogonales deviennent vite gourmands en calcul. Il peut donc être intéressant de construire des bases qui <em>facilitent les calculs</em>; c’est le principe des bases <em>orthonormées</em>. Celles-ci rendent triviaux trois problèmes calculatoires importants:</p>
 <ul>
 <li>calculer les coordonnées d’un vecteur dans une base,</li>
 <li>calculer des produits scalaires et des normes,</li>
 <li>calculer des projetés orthogonaux.</li>
 </ul>
 <div id="def-famille-orthonormee" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 8.11</strong></span> Une famille <span class="math inline">\(\mathcal{F}\)</span> de vecteurs de <span class="math inline">\(E\)</span> est <strong>orthogonale</strong> si ses éléments sont deux à deux orthogonaux. Elle est <strong>orthonormée</strong> si ses éléments sont de plus deux à deux <em>unitaires</em>, c’est-à-dire de norme <span class="math inline">\(1\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 8.11 (Famille orthogonale, famille orthonormée)</strong></span> Une famille <span class="math inline">\(\mathcal{F}\)</span> de vecteurs de <span class="math inline">\(E\)</span> est <strong>orthogonale</strong> si ses éléments sont deux à deux orthogonaux. Elle est <strong>orthonormée</strong> si ses éléments sont de plus deux à deux <strong>unitaires</strong>, c’est-à-dire de norme <span class="math inline">\(1\)</span>.</p>
 </div>
 <div id="exm-bases-canoniques" class="theorem example">
 <p><span class="theorem-title"><strong>Exemple 8.10</strong></span> Les bases canoniques de <span class="math inline">\(\mathbb{R}^n\)</span>, <span class="math inline">\(\mathcal{M}_{n,1}(\mathbb{R})\)</span> et <span class="math inline">\(\mathcal{M}_{n,p}(\mathbb{R})\)</span> sont orthonormées pour leurs produits scalaires canoniques. Attention, la base canonique de <span class="math inline">\(\mathbb{R}[X]\)</span> n’est en général pas orthonormée pour les produits scalaires rencontrés en pratique.</p>
@@ -892,7 +894,7 @@ Astuce&nbsp;8.3: Procédé de Gram-Schmidt
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Le procédé de Gram-Schmidt se résume simplement : l’itération consite à retirer au vecteur suivant sa projection orthogonale sur l’espace vectoriel engendré par les vecteurs précédent, puis à normer le résultat.</p>
+<p>Le procédé de Gram-Schmidt se résume simplement : l’itération consiste à retirer au vecteur suivant sa projection orthogonale sur l’espace vectoriel engendré par les vecteurs précédent, puis à normer le résultat.</p>
 <div id="fig-08-gram-schmidt" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-08-gram-schmidt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
@@ -911,8 +913,9 @@ Figure&nbsp;8.14: Procédé de Gram-Schmidt : on « redresse » le vecteur <span
 <div>
 <p>On munit <span class="math inline">\(\mathbb{R}^{3}\)</span> de son produit scalaire canonique.</p>
 <ol type="1">
-<li><p><em>Etape 1: normer <span class="math inline">\(u\)</span>.</em> On a <span class="math inline">\(\lVert u \rVert = \sqrt{2}\)</span>, donc <span class="math display">\[\varepsilon_1 = \frac{u}{\lVert u \rVert} = \frac{1}{\sqrt{2}}(1,-1,0).\]</span></p></li>
-<li><p><em>Etape 2:</em> On retire à <span class="math inline">\(v\)</span> sa projection orthogonale sur <span class="math inline">\(\operatorname{Vect}(\varepsilon_1)\)</span>. Comme <span class="math inline">\(\langle v, \varepsilon_1 \rangle = \frac{2-1}{\sqrt{2}} = \frac{1}{\sqrt{2}}\)</span>, on obtient</p>
+<li><p><em>Étape 1 : normer <span class="math inline">\(u\)</span>.</em> On a <span class="math inline">\(\lVert u \rVert = \sqrt{2}\)</span>, donc <span class="math display">\[\varepsilon_1 = \frac{u}{\lVert u \rVert} = \frac{1}{\sqrt{2}}(1,-1,0).\]</span></p></li>
+<li><p><em>Étape 2 :</em> On retire à <span class="math inline">\(v\)</span> sa projection orthogonale sur <span class="math inline">\(\operatorname{Vect}(\varepsilon_1)\)</span>. Comme <span class="math inline">\(\langle v, \varepsilon_1
+\rangle = \frac{2-1}{\sqrt{2}} = \frac{1}{\sqrt{2}}\)</span>, on obtient</p>
 <p><span class="math display">\[
 \varepsilon_2^{*} = v - \langle v, \varepsilon_1 \rangle\, \varepsilon_1
 = (2,1,1) - \frac{1}{2}(1,-1,0)
@@ -925,7 +928,8 @@ Figure&nbsp;8.14: Procédé de Gram-Schmidt : on « redresse » le vecteur <span
 = \frac{1}{\sqrt{22}}(3,3,2).
 \]</span></p></li>
 </ol>
-<p>La famille <span class="math inline">\(\left(\frac{1}{\sqrt{2}}(1,-1,0),\ \frac{1}{\sqrt{22}}(3,3,2)\right)\)</span> est orthonormée et engendre le même plan que <span class="math inline">\((u,v)\)</span>.</p>
+<p>La famille <span class="math inline">\(\left(\frac{1}{\sqrt{2}}(1,-1,0),\
+\frac{1}{\sqrt{22}}(3,3,2)\right)\)</span> est orthonormée et engendre le même plan que <span class="math inline">\((u,v)\)</span>.</p>
 </div>
 </details>
 </div>
@@ -1035,8 +1039,8 @@ a_{ij}b_{ij},\]</span></p>
 <p><span class="theorem-title"><strong>Exercice 8.13</strong></span> Déterminer l’orthogonal de l’hyperplan <span class="math inline">\(H\)</span> des matrices de trace nulle de <span class="math inline">\(\mathcal{M}_n(\mathbb{R})\)</span>.</p>
 </div>
 </section>
-<section id="projection-orthogonale-sur-un-sous-espace-de-dimension-finie" class="level3" data-number="8.3.5">
-<h3 data-number="8.3.5" class="anchored" data-anchor-id="projection-orthogonale-sur-un-sous-espace-de-dimension-finie"><span class="header-section-number">8.3.5</span> Projection orthogonale sur un sous-espace de dimension finie</h3>
+<section id="projection-orthogonale-sur-un-sous-espace-de-dimension-finie-1" class="level3" data-number="8.3.5">
+<h3 data-number="8.3.5" class="anchored" data-anchor-id="projection-orthogonale-sur-un-sous-espace-de-dimension-finie-1"><span class="header-section-number">8.3.5</span> Projection orthogonale sur un sous-espace de dimension finie</h3>
 <div id="exr-08-proj-droite" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercice 8.14</strong></span> (Projection orthogonale sur une droite). Soit <span class="math inline">\(u\)</span> un vecteur unitaire de <span class="math inline">\(\mathcal{M}_{n,1}(\mathbb{R})\)</span>. On note <span class="math inline">\(p\)</span> la projection orthogonale sur la droite engendrée par <span class="math inline">\(u\)</span>.</p>
 <ol type="1">

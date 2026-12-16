@@ -306,7 +306,7 @@ Figure&nbsp;1.1: La définition initiale de Riemann de l’intégrale à l’aid
 </div>
 <p>L’énoncé moderne correspondant est le suivant:</p>
 <div id="def-somme-riemann" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 1.1</strong></span> Soit <span class="math inline">\(f:[a,b] \to \mathbb{R}\)</span> une fonction continue sur <span class="math inline">\([a,b]\)</span>, avec <span class="math inline">\(a,b \in
+<p><span class="theorem-title"><strong>Définition 1.1 (Sommes de Riemann)</strong></span> Soit <span class="math inline">\(f:[a,b] \to \mathbb{R}\)</span> une fonction continue sur <span class="math inline">\([a,b]\)</span>, avec <span class="math inline">\(a,b \in
 \mathbb{R}\)</span>, <span class="math inline">\(a \leqslant b\)</span>. Pour tout <span class="math inline">\(n \geqslant 1\)</span>, on définit les <strong>sommes de Riemann</strong></p>
 <p><span class="math display">\[
     U_{n} = \frac{b-a}{n}\sum_{k=0}^{n-1}f \left(a + k \frac{b-a}{n}\right)
@@ -315,7 +315,7 @@ Figure&nbsp;1.1: La définition initiale de Riemann de l’intégrale à l’aid
 <p><span class="math display">\[
    V_{n} = \frac{b-a}{n} \sum_{k=1}^{n} f \left(a+ k \frac{b-a}{n}\right).
 \]</span></p>
-<p>Alors les suites <span class="math inline">\((U_{n})\)</span> et <span class="math inline">\((V_{n})\)</span> convergent vers une limite commune appelée intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\([a,b]\)</span> et notée <span class="math inline">\(\int_a^b f(t)dt\)</span>.</p>
+<p>Alors les suites <span class="math inline">\((U_{n})\)</span> et <span class="math inline">\((V_{n})\)</span> convergent vers une limite commune appelée <strong>intégrale</strong> de <span class="math inline">\(f\)</span> sur <span class="math inline">\([a,b]\)</span> et notée <span class="math inline">\(\int_a^b f(t)dt\)</span>.</p>
 </div>
 <p>On peut montrer alors que la fonction <span class="math inline">\(x \mapsto \int_a^x f(t)dt\)</span> est une <em>primitive</em> de <span class="math inline">\(f\)</span> sur <span class="math inline">\([a,b]\)</span> et on aboutit à la définition usuelle de l’intégrale donnée en première année : pour toute primitive <span class="math inline">\(F\)</span> de <span class="math inline">\(f\)</span> sur <span class="math inline">\([a,b]\)</span>,</p>
 <p><span class="math display">\[
@@ -337,7 +337,7 @@ Figure&nbsp;1.1: La définition initiale de Riemann de l’intégrale à l’aid
 <section id="intégrales-généralisées" class="level3" data-number="1.1.1">
 <h3 data-number="1.1.1" class="anchored" data-anchor-id="intégrales-généralisées"><span class="header-section-number">1.1.1</span> Intégrales généralisées</h3>
 <div id="def-integrale-generalisee" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 1.2</strong></span> Soit <span class="math inline">\(f:I \to \mathbb{K}\)</span> une fonction <em>continue</em> sur <span class="math inline">\(I\)</span> et <span class="math inline">\(\alpha\)</span> une extrémité de <span class="math inline">\(I\)</span>. On dit que l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(I\)</span> est <strong>généralisée en <span class="math inline">\(\boldsymbol{\alpha}\)</span></strong> si <span class="math inline">\(I\)</span> est <em>ouvert</em> en <span class="math inline">\(\alpha\)</span>. On dit que l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(I\)</span> est <strong>généralisée</strong> si elle est généralisée en au moins une des extrémités de <span class="math inline">\(I\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 1.2 (Intégrale généralisée)</strong></span> Soit <span class="math inline">\(f:I \to \mathbb{K}\)</span> une fonction <em>continue</em> sur <span class="math inline">\(I\)</span> et <span class="math inline">\(\alpha\)</span> une extrémité de <span class="math inline">\(I\)</span>. On dit que l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(I\)</span> est <strong>généralisée en <span class="math inline">\(\boldsymbol{\alpha}\)</span></strong> si <span class="math inline">\(I\)</span> est <em>ouvert</em> en <span class="math inline">\(\alpha\)</span>. On dit que l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(I\)</span> est <strong>généralisée</strong> si elle est généralisée en au moins une des extrémités de <span class="math inline">\(I\)</span>.</p>
 </div>
 <div id="nte-ambiguite" class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -378,7 +378,7 @@ Astuce
 <h3 data-number="1.1.2" class="anchored" data-anchor-id="convergence-dune-intégrale-généralisée"><span class="header-section-number">1.1.2</span> Convergence d’une intégrale généralisée</h3>
 <p>Jusqu’à présent, on s’est seulement entendu sur le sens de la phrase “l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(I\)</span> est généralisée”. Nous n’avons pas attribué de <em>valeur numérique</em> à cette “intégrale”. C’est le rôle de la notion de <em>convergence</em>.</p>
 <div id="def-cv-integrale-intervalle-semi-ouvert" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 1.3</strong></span> Soit <span class="math inline">\(f:[a,b[ \to \mathbb{K}\)</span> une fonction continue. On dit que l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\([a,b[\)</span> <strong>converge</strong> si l’intégrale partielle <span class="math inline">\(\int_{a}^{x}f(t)dt\)</span> admet une limite <em>finie</em> quand <span class="math inline">\(x \to b^-\)</span>. On pose alors <span class="math display">\[
+<p><span class="theorem-title"><strong>Définition 1.3 (Intégrale convergente sur un intervalle semi-ouvert)</strong></span> Soit <span class="math inline">\(f:[a,b[ \to \mathbb{K}\)</span> une fonction continue. On dit que l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\([a,b[\)</span> <strong>converge</strong> si l’intégrale partielle <span class="math inline">\(\int_{a}^{x}f(t)dt\)</span> admet une limite <em>finie</em> quand <span class="math inline">\(x \to b^-\)</span>. On pose alors <span class="math display">\[
 \boxed{
     \int_{a}^{b}f(t)dt \underset{\small \mathrm{def}}{=}\lim_{x \to b^-}
 \int_{a}^{x}f(t)dt}
@@ -507,7 +507,7 @@ Figure&nbsp;1.4: Intégrale partielle et intégrale généralisée dans le cas <
 </div>
 </details>
 </div>
-<p>On vient d’associer à certaines intégrales une valeur numérique. On va donc pouvoir commencer à <em>calculer</em> avec des intégrales généralisées. Ce point sera abordé plus en détail dans la <a href="#sec-01-calculer" class="quarto-xref"><span>Section 1.3</span></a> mais nous énonçons dès maintenant la <em>relation de Chasles</em>, attendue de toute théorie satisfaisante de l’intégration.</p>
+<p>On vient d’associer à certaines intégrales une valeur numérique. On va donc pouvoir commencer à <em>calculer</em> avec des intégrales généralisées. Ce point sera abordé plus en détail dans la <a href="#sec-01-calculer" class="quarto-xref"><span>Section 1.3</span></a> mais nous énonçons dès maintenant la <strong>relation de Chasles</strong>, attendue de toute théorie satisfaisante de l’intégration.</p>
 <div id="prp-Chasles-semi-ouvert-droite" class="theorem proposition">
 <p><span class="theorem-title"><strong>Proposition 1.1 (Relation de Chasles sur un intervalle semi ouvert)</strong></span> Soit <span class="math inline">\(f:[a,b[ \to \mathbb{K}\)</span> une fonction continue. Alors pour tout point <span class="math inline">\(c \in [a,b[\)</span>, les intégrales <span class="math inline">\(\int_{a}^{b}f(t)dt\)</span> et <span class="math inline">\(\int_{c}^{b}f(t)dt\)</span> ont <em>même nature</em> et, <em>en cas de convergence</em>, on a <span class="math display">\[
 \int_{a}^{b}f(t)dt = \int_{a}^{c}f(t)dt + \int_{c}^{b}f(t)dt.
@@ -531,7 +531,7 @@ Astuce&nbsp;1.1
 </div>
 <p>Une fois la convergence définie dans le cas d’intervalles semi ouverts, la relation de Chasles – que l’on veut valide pour les intégrales généralisées – suggère la définition suivante dans le cas d’un intervalle ouvert.</p>
 <div id="def-cv-intervalle-ouvert" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 1.4</strong></span> Soit <span class="math inline">\(f:]a,b[ \to \mathbb{K}\)</span> une fonction continue. On dit que l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(]a,b[\)</span> <strong>converge</strong> si elle converge <strong>en <span class="math inline">\(\boldsymbol{a}\)</span></strong> <em>et</em> en <strong>en <span class="math inline">\(\boldsymbol{b}\)</span></strong>, c.-à.d s’il existe un réel <span class="math inline">\(c \in ]a,b[\)</span>, tel que les <em>deux</em> intégrales <span class="math inline">\(\int_{a}^{c}f(t)dt\)</span> et <span class="math inline">\(\int_{c}^{b}f(t)dt\)</span> convergent. On pose alors</p>
+<p><span class="theorem-title"><strong>Définition 1.4 (Intégrale convergente sur un intervalle ouvert)</strong></span> Soit <span class="math inline">\(f:]a,b[ \to \mathbb{K}\)</span> une fonction continue. On dit que l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(]a,b[\)</span> <strong>converge</strong> si elle converge <strong>en <span class="math inline">\(\boldsymbol{a}\)</span></strong> <em>et</em> <strong>en <span class="math inline">\(\boldsymbol{b}\)</span></strong>, c.-à.d s’il existe un réel <span class="math inline">\(c \in ]a,b[\)</span>, tel que les <em>deux</em> intégrales <span class="math inline">\(\int_{a}^{c}f(t)dt\)</span> et <span class="math inline">\(\int_{c}^{b}f(t)dt\)</span> convergent. On pose alors</p>
 <p><span class="math display">\[
 \int_{a}^{b}f(t)dt \underset{\mathrm{def}}{=}
 \int_{a}^{c}f(t)dt + \int_{c}^{b}f(t)dt.
@@ -580,7 +580,7 @@ Astuce&nbsp;1.2
 <p>Nous traitons ici le cas des intégrales dites <em>faussement généralisées</em>, comme <span class="math inline">\(\int_{]0,1]}x^{2}dx\)</span> ou <span class="math inline">\(\int_{]0,1]}x\ln(x)dx\)</span>, très fréquentes en pratique.</p>
 <p>L’intuition voudrait que ces intégrales soient convergentes, et que la valeur de l’intégrale ne dépende pas de l’inclusion ou de l’exclusion des bornes de l’intégrale car “il n’y a pas d’aire sous un point”. La <a href="#prp-integrale-faussement-generalisee" class="quarto-xref">Proposition&nbsp;<span>1.2</span></a> montre que c’est effectivement le cas.</p>
 <div id="def-faussement-generalisee" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 1.5</strong></span> Soit <span class="math inline">\(f:I \to \mathbb{K}\)</span> une fonction continue et <span class="math inline">\(\alpha\)</span> une extrémité ouverte de <span class="math inline">\(I\)</span>. On dit que l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(I\)</span> est <strong>faussement généralisée en <span class="math inline">\(\boldsymbol{\alpha}\)</span></strong> si <span class="math inline">\(f\)</span> se prolonge par continuité en <span class="math inline">\(\alpha\)</span>. On dit que l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(I\)</span> est <strong>faussement généralisée</strong> si <span class="math inline">\(f\)</span> se prolonge par continuité en chaque extrémité ouverte de <span class="math inline">\(I\)</span>.</p>
+<p><span class="theorem-title"><strong>Définition 1.5 (Intégrale faussement généralisée)</strong></span> Soit <span class="math inline">\(f:I \to \mathbb{K}\)</span> une fonction continue et <span class="math inline">\(\alpha\)</span> une extrémité ouverte de <span class="math inline">\(I\)</span>. On dit que l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(I\)</span> est <strong>faussement généralisée en <span class="math inline">\(\boldsymbol{\alpha}\)</span></strong> si <span class="math inline">\(f\)</span> se prolonge par continuité en <span class="math inline">\(\alpha\)</span>. On dit que l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(I\)</span> est <strong>faussement généralisée</strong> si <span class="math inline">\(f\)</span> se prolonge par continuité en chaque extrémité ouverte de <span class="math inline">\(I\)</span>.</p>
 </div>
 <p>La note suivante est à comparer au <a href="#wrn-convergence-integrande" class="quarto-xref">Warning&nbsp;<span>1.1</span></a>.</p>
 <div id="nte-borne-finie" class="callout callout-style-default callout-note callout-titled">
@@ -686,7 +686,7 @@ Note&nbsp;1.5
 <h3 data-number="1.2.2" class="anchored" data-anchor-id="intégrales-absolument-convergentes-et-fonctions-intégrables"><span class="header-section-number">1.2.2</span> Intégrales absolument convergentes et fonctions intégrables</h3>
 <p>Le théorème de comparaison pour les fonctions positives permet déjà de démontrer la convergence (ou la divergence) de beaucoup d’intégrales, mais il ne s’applique qu’à des fonctions à valeurs <em>positives</em> ; il ne permet pas de traiter les fonctions à valeurs complexes, ou les fonctions dont le signe alterne. La notion d’intégrales <em>absolument convergentes</em> et de fonctions <em>intégrables</em> vient pallier efficacement cet inconvénient.</p>
 <div id="def-integrale-absolument-convergente" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 1.6</strong></span> On dit que l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(I\)</span> est <strong>absolument convergente</strong> si l’intégrale de <span class="math inline">\(|f|\)</span> sur <span class="math inline">\(I\)</span> converge.</p>
+<p><span class="theorem-title"><strong>Définition 1.6 (Intégrale absolument convergente)</strong></span> On dit que l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(I\)</span> est <strong>absolument convergente</strong> si l’intégrale de <span class="math inline">\(|f|\)</span> sur <span class="math inline">\(I\)</span> converge.</p>
 </div>
 <div id="prp-absolue-convergence" class="theorem proposition">
 <p><span class="theorem-title"><strong>Proposition 1.3</strong></span> Si l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(I\)</span> converge absolument, alors elle converge.</p>
@@ -713,7 +713,7 @@ Note&nbsp;1.5
 </div>
 <p>Une fonction dont l’intégrale sur <span class="math inline">\(I\)</span> est absolument convergente est dite <em>intégrable</em> sur <span class="math inline">\(I\)</span>.</p>
 <div id="def-fonction-integrable" class="theorem definition">
-<p><span class="theorem-title"><strong>Définition 1.7</strong></span> On dit qu’une fonction continue <span class="math inline">\(f:I \to \mathbb{K}\)</span> est <strong>intégrable</strong> sur <span class="math inline">\(I\)</span> si l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(I\)</span> est absolument convergente.</p>
+<p><span class="theorem-title"><strong>Définition 1.7 (Fonction intégrable)</strong></span> On dit qu’une fonction continue <span class="math inline">\(f:I \to \mathbb{K}\)</span> est <strong>intégrable</strong> sur <span class="math inline">\(I\)</span> si l’intégrale de <span class="math inline">\(f\)</span> sur <span class="math inline">\(I\)</span> est absolument convergente.</p>
 </div>
 <div id="wrn-integrable" class="callout callout-style-default callout-warning callout-titled">
 <div class="callout-header d-flex align-content-center">
