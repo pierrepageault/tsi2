@@ -567,9 +567,10 @@ $P$ de $\sin$ sur $F= \operatorname{Vect}(1,t,t^{2})$.
 
 :::
 
-Pour calculer des distances (et donc *minimiser* certaines quantités), on est donc amené à calculer des projetés orthogonaux sur des espaces de
-dimension finie. Puisque un projecteur orthogonal est avant tout un projecteur,
-on dispose de la caractérisation suivante :
+Pour calculer des distances (et donc *minimiser* certaines quantités), on est
+donc amené à calculer des projetés orthogonaux sur des espaces de dimension
+finie. Puisque un projecteur orthogonal est avant tout un projecteur, on
+dispose de la caractérisation suivante :
 
 ::: {#prp-caractérisation-projete}
 
@@ -596,9 +597,9 @@ $n$ *équations*, tandis que la deuxième condition fournit $n$ équations.
 
 ::: {#exm-calcul-sin}
 
-On reprend l'@exm-distance-sin. Il s'agit de calculer le projeté orthogonal 
-de $\sin$ sur $F=\operatorname{Vect}(1,t,t^{2})$. Notons $P= at^{2}+bt+c$ ce projeté
-orthogonal. 
+On reprend l'@exm-distance-sin. Il s'agit de calculer le projeté orthogonal de
+$\sin$ sur $F=\operatorname{Vect}(1,t,t^{2})$. Notons $P= at^{2}+bt+c$ ce
+projeté orthogonal. 
 
 ::: {.details}
 
@@ -681,11 +682,10 @@ def ps(f, g):
     """Produit scalaire de f et g sur [0, pi]."""
     return integr.quad(lambda t: f(t) * g(t), 0, np.pi)[0]
 
-inconnues = [lambda t: t**2, lambda t: t, lambda t: 1]  # coefficients a, b, c
-tests = [lambda t: 1, lambda t: t, lambda t: t**2]      # une équation par fonction
+base = [lambda t: 1, lambda t: t, lambda t: t**2]             # base de F
 
-G = np.array([[ps(f, g) for f in inconnues] for g in tests])  # matrice de Gram
-B = np.array([ps(np.sin, g) for g in tests])                  # second membre
+G = np.array([[ps(f, g) for f in base[::-1]] for g in base])  # matrice de Gram
+B = np.array([ps(np.sin, g) for g in base])                   # second membre
 a, b, c = np.linalg.solve(G, B)
 
 P = lambda t: a * t**2 + b * t + c
