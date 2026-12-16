@@ -29,7 +29,7 @@ On note souvent $\langle u, v \rangle$ ou $u \cdot v$ le produit scalaire de
 $u$ et de $v$. Avec cette dernière notation, les deux premières propriétés d'un produit
 scalaire sont plus communément appelées *commutativité* et *distributivité* ;
 elles indiquent bien que l'on *calcule* avec un produit scalaire comme l'on
-calcul avec le produit usuel des réels. 
+calcule avec le produit usuel des réels.
 
 :::
 
@@ -43,14 +43,14 @@ Le produit scalaire le plus important est le produit scalaire *euclidien* ou
 sur $\mathbb{R}^{n}$ :
 
 $$
-    \forall x,y \in \mathbb{R}^{n},\ \langle u,v\rangle = \sum_{i=1}^{n}x_{i}y_{i}.
+    \forall x,y \in \mathbb{R}^{n},\ \langle x,y\rangle = \sum_{i=1}^{n}x_{i}y_{i}.
 $$
 
 Pour $n=2$, on dispose de la formule bien connue 
 
 $$
     \langle x,y \rangle = \lVert x \rVert \cdot \lVert y \rVert \cos
-    \theta.
+    \theta,
 $$
 
 qui contient toute l'intuition d'un produit scalaire général (Cauchy-Schwarz,
@@ -101,9 +101,10 @@ le segment $[0,1]$, donc $\varphi(P,Q)$ est bien défini et est réel.
    $\lambda \in \mathbb{R}$, la linéarité de l'intégrale donne
 
    $$
-   \varphi(\lambda P + \lambda Q, R)
-   = \lambda \int_0^1 P(t)R(t)\,dt + \lambda \int_0^1 Q(t)R(t)\,dt
-   = \lambda\, \varphi(P,R) + \lambda\, \varphi(Q,R).
+   \varphi(\lambda P + Q, R)
+   = \int_0^1 \big(\lambda P(t) + Q(t)\big)R(t)\,dt
+   = \lambda \int_0^1 P(t)R(t)\,dt + \int_0^1 Q(t)R(t)\,dt
+   = \lambda\, \varphi(P,R) + \varphi(Q,R).
    $$
 
    Donc $\varphi$ est linéaire par rapport à sa première variable, donc bilinéaire par symétrie.
@@ -518,7 +519,7 @@ Distance à un sous-espace vectoriel de dimension finie.
 Minimiser la quantité 
 
 $$
-    \sqrt{\int_0^{\pi} (\sin t - at^{2} -bt-c)^{2}dt},
+    \sqrt{\int_0^{\pi} (\sin t - a - bt - ct^{2})^{2}dt},
 $$
 
 lorsque $a,b$ et $c$ parcourent $\mathbb{R}$ revient à calculer une distance. 
@@ -532,8 +533,8 @@ $$
    \forall f,g \in E,\ \langle f,g \rangle = \int_{0}^{\pi} f(t)g(t)dt.
 $$
 
-Puisque $\sqrt{\int_{0}^{\pi}(\sin t- at^{2}-bt-c)^{2}dt}= \lVert \sin - P \rVert$ avec
-$P(t)=at^{2}+bt+c$. Il s'agit donc de calculer $d(\sin,F)$ avec $F =
+Puisque $\sqrt{\int_{0}^{\pi}(\sin t - a - bt - ct^{2})^{2}dt}= \lVert \sin - P \rVert$ avec
+$P(t)=a+bt+ct^{2}$. Il s'agit donc de calculer $d(\sin,F)$ avec $F =
 \operatorname{Vect}(t \mapsto 1,\ t \mapsto t, t \mapsto t^{2})$.
 
 :::
@@ -598,7 +599,7 @@ $n$ *équations*, tandis que la deuxième condition fournit $n$ équations.
 ::: {#exm-calcul-sin}
 
 On reprend l'@exm-distance-sin. Il s'agit de calculer le projeté orthogonal de
-$\sin$ sur $F=\operatorname{Vect}(1,t,t^{2})$. Notons $P= at^{2}+bt+c$ ce
+$\sin$ sur $F=\operatorname{Vect}(1,t,t^{2})$. Notons $P= a+bt+ct^{2}$ ce
 projeté orthogonal. 
 
 ::: {.details}
@@ -617,12 +618,12 @@ i.e.
 
 $$
     \begin{cases}
-        a \langle t^{2},1\rangle + b \langle  t,1 \rangle + c
-        \langle 1,1 \rangle = \langle \sin,1 \rangle,\\
-        a \langle t^{2},t\rangle + b \langle t,t \rangle + c
-        \langle 1,t \rangle = \langle \sin,t \rangle,\\
-        a \langle t^{2},t^{2}\rangle + b \langle t,t^{2} \rangle + c
-        \langle 1,t^{2} \rangle = \langle \sin,t^{2} \rangle.
+        a \langle 1,1\rangle + b \langle t,1 \rangle + c
+        \langle t^{2},1 \rangle = \langle \sin,1 \rangle,\\
+        a \langle 1,t\rangle + b \langle t,t \rangle + c
+        \langle t^{2},t \rangle = \langle \sin,t \rangle,\\
+        a \langle 1,t^{2}\rangle + b \langle t,t^{2} \rangle + c
+        \langle t^{2},t^{2} \rangle = \langle \sin,t^{2} \rangle.
     \end{cases}
 $$
 
@@ -630,9 +631,9 @@ La matrice associée à ce système est la *matrice de Gram*
 
 $$
     G = \begin{pmatrix}
-       \langle t^{2},1 \rangle &\langle t,1 \rangle &\langle 1,1 \rangle\\
-\langle t^{2},t \rangle&\langle t,t \rangle&\langle 1,t \rangle\\
-\langle t^{2},t^{2} \rangle&\langle t,t^{2} \rangle&\langle 1,t^{2} \rangle
+        \langle 1,1 \rangle & \langle t,1 \rangle & \langle t^{2},1 \rangle\\
+        \langle 1,t \rangle & \langle t,t \rangle & \langle t^{2},t \rangle\\
+        \langle 1,t^{2} \rangle & \langle t,t^{2} \rangle & \langle t^{2},t^{2} \rangle
     \end{pmatrix} \in \mathcal{M}_{3}(\mathbb{R}).
 $$
 
@@ -662,9 +663,9 @@ $$
 On obtient
 
 $$
-    a = \frac{60}{\pi^{3}} - \frac{720}{\pi^{5}} \approx -0{,}4177,\quad
+    a = \frac{12}{\pi} - \frac{120}{\pi^{3}} \approx -0{,}0505,\quad
     b = -\frac{60}{\pi^{2}} + \frac{720}{\pi^{4}} \approx 1{,}3122,\quad
-    c = \frac{12}{\pi} - \frac{120}{\pi^{3}} \approx -0{,}0505,
+    c = \frac{60}{\pi^{3}} - \frac{720}{\pi^{5}} \approx -0{,}4177,
 $$
 
 et la distance cherchée vaut $d(\sin,F) = \lVert \sin - P \rVert \approx
@@ -682,13 +683,13 @@ def ps(f, g):
     """Produit scalaire de f et g sur [0, pi]."""
     return integr.quad(lambda t: f(t) * g(t), 0, np.pi)[0]
 
-base = [lambda t: 1, lambda t: t, lambda t: t**2]             # base de F
+base = [lambda t: 1, lambda t: t, lambda t: t**2]       # base de F
 
-G = np.array([[ps(f, g) for f in base[::-1]] for g in base])  # matrice de Gram
-B = np.array([ps(np.sin, g) for g in base])                   # second membre
+G = np.array([[ps(f, g) for f in base] for g in base])  # matrice de Gram
+B = np.array([ps(np.sin, g) for g in base])            # second membre
 a, b, c = np.linalg.solve(G, B)
 
-P = lambda t: a * t**2 + b * t + c
+P = lambda t: a + b * t + c * t**2
 d = np.sqrt(ps(lambda t: np.sin(t) - P(t), lambda t: np.sin(t) - P(t)))
 print(f"a = {a:.4f}, b = {b:.4f}, c = {c:.4f}, d(sin, F) = {d:.4f}")
 ```
